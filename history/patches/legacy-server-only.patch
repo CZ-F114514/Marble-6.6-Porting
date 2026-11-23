@@ -1,0 +1,54 @@
+--- a/smcinvoke/compat/smcinvoke.c
++++ b/smcinvoke/compat/smcinvoke.c
+@@ -50,6 +50,10 @@
+ #define CREATE_TRACE_POINTS
+ #include "trace_smcinvoke.h"
+ 
++/* The original vendor ABI passes only a 32-bit callback buffer length. */
++#define SMCINVOKE_IOCTL_LEGACY_SERVER_REQ \
++	_IOWR(SMCINVOKE_IOC_MAGIC, 3, __u32)
++
+ #define SMCINVOKE_DEV				"smcinvoke"
+ #define SMCINVOKE_TZ_ROOT_OBJ			1
+ #define SMCINVOKE_TZ_OBJ_NULL			0
+@@ -2557,15 +2561,23 @@
+ 	struct smcinvoke_server server_req = {0};
+ 	struct smcinvoke_server_info *server_info = NULL;
+ 
+-	if (_IOC_SIZE(cmd) != sizeof(server_req)) {
+-		pr_err("invalid command size received for server request\n");
+-		return -EINVAL;
+-	}
+-	ret = copy_from_user(&server_req, (void __user *)(uintptr_t)arg,
+-					sizeof(server_req));
+-	if (ret) {
+-		pr_err("copying server request from user failed\n");
+-		return -EFAULT;
++	if (cmd == SMCINVOKE_IOCTL_LEGACY_SERVER_REQ) {
++		__u32 legacy_cb_buf_size;
++
++		if (copy_from_user(&legacy_cb_buf_size, (void __user *)arg,
++				   sizeof(legacy_cb_buf_size)))
++			return -EFAULT;
++		server_req.cb_buf_size = legacy_cb_buf_size;
++	} else {
++		if (_IOC_SIZE(cmd) != sizeof(server_req)) {
++			pr_err("invalid command size received for server request\n");
++			return -EINVAL;
++		}
++		if (copy_from_user(&server_req, (void __user *)arg,
++				   sizeof(server_req))) {
++			pr_err("copying server request from user failed\n");
++			return -EFAULT;
++		}
+ 	}
+ 	server_info = kzalloc(sizeof(*server_info), GFP_KERNEL);
+ 	if (!server_info)
+@@ -3014,6 +3026,7 @@
+ 	case SMCINVOKE_IOCTL_ACCEPT_REQ:
+ 		ret = process_accept_req(filp, cmd, arg);
+ 		break;
++	case SMCINVOKE_IOCTL_LEGACY_SERVER_REQ:
+ 	case SMCINVOKE_IOCTL_SERVER_REQ:
+ 		ret = process_server_req(filp, cmd, arg);
+ 		break;

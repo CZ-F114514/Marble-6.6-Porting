@@ -1,0 +1,23 @@
+WSL ext4 source and ABI recheck
+Group E patch IDs match the two archived source commits in order:
+  033b921df1f2147a005eb545d2c4264b98311e0f
+  daba6d19f96b7e36e5fc01ef6f3e83dda192057a
+
+Independent Git indices loaded the pinned commits without modifying the source checkouts.
+PASS Group E series, Waipio platform changes, ALS hooks, Sixzone and CWB on the pinned module tree
+PASS UFS/ICE and common seccomp on the pinned kernel tree
+PASS Nova maintenance on the pinned Nova tree
+
+The original test harnesses ran against smcinvoke.c and the UAPI header exported from the final E commit.
+PASS actual decoder: 4B zero extension, native 16B field preservation, bounds and EFAULT
+PASS legacy 24/48 and vector 16, signed handles, bidirectional copying, EFAULT, native 32/56 and vector 24
+
+This recheck does not compile a new kernel or retest a device. The cold-build and device evidence is recorded separately.
+
+Public snapshot recheck
+PASS Waipio patch preserves the original Linux Foundation copyright
+and SPDX in the touch header. The other eight output files are identical.
+PASS IPA and video soft dependencies apply to the locked module tree
+with the historical modules/ prefix removed. The pinctrl tail applies
+to drivers/pinctrl/qcom/pinctrl-waipio.c in the locked kernel tree.
+PASS final Group E decoder and ABI tests on the same pinned sources.

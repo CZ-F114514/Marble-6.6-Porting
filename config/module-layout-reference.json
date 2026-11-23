@@ -1,0 +1,4187 @@
+{
+  "vendor_boot": [
+    {
+      "path": "lib/modules/adsp_sleepmon.ko",
+      "reference_base_sha256": "4642011e36613fb897b356ebddb1bde6b8f65f16905635555687901efc3e3045"
+    },
+    {
+      "path": "lib/modules/altmode-glink.ko",
+      "reference_base_sha256": "ffb502351a1e662da6da312283973b68b67a501036b805810c040bfeeee8e5d5"
+    },
+    {
+      "path": "lib/modules/arm_smmu.ko",
+      "payload_sha256": "b5d9ef02545e4a5f883da73c39d30eb33d954fffb1d7d22af73d8e60f16fcfc3",
+      "reference_base_sha256": "4b04724667c609d96a4fe31192f08da7977ba2b5112a3ec77fddf35dca4c5022"
+    },
+    {
+      "path": "lib/modules/atmel_mxt_ts.ko",
+      "reference_base_sha256": "387221306d9c9f6ea7b704f40d461d26e0eb0cde9bbe17a74686f08fbabdec50"
+    },
+    {
+      "path": "lib/modules/bam_dma.ko",
+      "reference_base_sha256": "011a8db9a7ca07a66d5e0ba0ef8fc526561b8327d1a3877ce7c6ec903e8d5bdb"
+    },
+    {
+      "path": "lib/modules/bcl_pmic5.ko",
+      "payload_sha256": "e8d856d651b7609e6a8a007e567d6c20a74c5dafb0d75ce69b8021d43c666783",
+      "reference_base_sha256": "3a5c753bd1c54d737991a10167dd289ec12a22e0334c5d26047ff983823ddf24"
+    },
+    {
+      "path": "lib/modules/bcl_soc.ko",
+      "reference_base_sha256": "dc67f0c1a13b8658c7b5bd8bdec7e6816f621ee597bffdfe13ef8001df8d9485"
+    },
+    {
+      "path": "lib/modules/binder_gki.ko",
+      "reference_base_sha256": "219f7354412690561311d0f83e6e69b8bfb475ee2d4d42171267da22549c711b"
+    },
+    {
+      "path": "lib/modules/binder_prio.ko",
+      "reference_base_sha256": "4777223dbc1356d601f2fbeea396ae1587e998c5f35448e042ac54a57a092184"
+    },
+    {
+      "path": "lib/modules/block2mtd.ko",
+      "reference_base_sha256": "256757b943cc52a90fa85c24d5b8f17bec428a402a187e2c03ba34ef3b8d2a9e"
+    },
+    {
+      "path": "lib/modules/boot_stats.ko",
+      "reference_base_sha256": "93ac62c4f68cee6dfa539c72256c3cdc18202815ac306c2e07160c6a893e2039"
+    },
+    {
+      "path": "lib/modules/bootinfo.ko",
+      "reference_base_sha256": "2e8814561623d9be2b38db323263de44daad186b3b930e3b09cf6c8044ec812a"
+    },
+    {
+      "path": "lib/modules/bt_fm_slim.ko",
+      "reference_base_sha256": "ad402ed55c716f104612d7f1b96fa794074d10d4f009fb6d9f1817acdb3f07b8"
+    },
+    {
+      "path": "lib/modules/btpower.ko",
+      "reference_base_sha256": "8177d4a9cb974dec55c15cd5c4e7f7714cd657c1001aa4c7b4583ba03feb0558"
+    },
+    {
+      "path": "lib/modules/bwmon.ko",
+      "payload_sha256": "ebd5bb5603fa02f913d7f42eccfb714bdfd58ce41f807c197e6d37789f7fb2ee",
+      "reference_base_sha256": "68111299be8d0a249079dbaf640c01b79f7cef4b6cfe22235fe90c53a63f8956"
+    },
+    {
+      "path": "lib/modules/c1dcvs_scmi.ko",
+      "reference_base_sha256": "bb66574c6e0d7ff9bb7ff292a6fd7ec2c88190429184cbaf4e517131eeea1909"
+    },
+    {
+      "path": "lib/modules/c1dcvs_vendor.ko",
+      "reference_base_sha256": "5f5a5bc713ddf8dc650a1d30c6e3971eebc67673a8549b8927c23371c80ebbce"
+    },
+    {
+      "path": "lib/modules/camcc-diwali.ko",
+      "reference_base_sha256": "648efdbba9f9da7ce3273f64391556053f2b01beda32c8e2b0ba69e530019792"
+    },
+    {
+      "path": "lib/modules/camcc-waipio.ko",
+      "reference_base_sha256": "92354f4492df349f179f580da93ac897e340173ffe48bd2d7ea826d86a1525a7"
+    },
+    {
+      "path": "lib/modules/cdsp-loader.ko",
+      "reference_base_sha256": "c91830c0e14084fd5cf0f7992b1e951d960c07373b7931592915ba3d0aa96ee2"
+    },
+    {
+      "path": "lib/modules/cdsprm.ko",
+      "reference_base_sha256": "d94f23a9716fc5e2b4753d14910bdf83f0cac00fab50c666a0ad1d6aae4126d8"
+    },
+    {
+      "path": "lib/modules/cfg80211.ko",
+      "payload_sha256": "a97e3397b755e40cbdbd4dea10c8f74573bb6cf358df658177413752512dbc83",
+      "reference_base_sha256": "3c0afd5fde171fb553a133077780b73936788a2a6a0d0ee5974d534eb899993c"
+    },
+    {
+      "path": "lib/modules/charger-ulog-glink.ko",
+      "reference_base_sha256": "c5d5366c90603d050669aeca820846deeab19bb4c37e3a65b9c8ad6b11c01801"
+    },
+    {
+      "path": "lib/modules/chipreg.ko",
+      "reference_base_sha256": "2301c7d1cab5bc5507c66bae61caa9dd459ead7e8684088991efc45eb61036b9"
+    },
+    {
+      "path": "lib/modules/clk-dummy.ko",
+      "payload_sha256": "bda2b8b2b736790d3a3c072fba963d8802443510a3070f706c6c6cd910876451",
+      "reference_base_sha256": "cdd8776667293f82a708ed7e978cb2b81a78d6b4893ffa04aab3b293e59aaee2"
+    },
+    {
+      "path": "lib/modules/clk-qcom.ko",
+      "payload_sha256": "4fe52c6695ea670079b9324b3ef4e2b3b41dede3619a6c430ae7bffc31ba6880",
+      "reference_base_sha256": "2ee0aca646c4696d4f56da9580ab1b58ca469b677515f923dc1eb175e5b4c805"
+    },
+    {
+      "path": "lib/modules/clk-rpmh.ko",
+      "payload_sha256": "f5604874a1a01e996da5a73365e10e61b72356bad922bd5e84000d7ab5235cac",
+      "reference_base_sha256": "a94987f005738a3317f1fd498b07d13c3187fde725d04a29d74178501ac8cd51"
+    },
+    {
+      "path": "lib/modules/cmd-db.ko",
+      "payload_sha256": "cb6cb19f6606a860e9b15858cedfe83296bbd984a402ace088fed623d98c4615",
+      "reference_base_sha256": "81f2401f0b8ec7f08d638f10f3f8e34dcc78ea2a6959fdabaf19ab94058180cc"
+    },
+    {
+      "path": "lib/modules/cnss2.ko",
+      "reference_base_sha256": "7bc82feda1ab82fd64f101233a04f904ad9d865dea421695bc622ad3dbc412b7"
+    },
+    {
+      "path": "lib/modules/cnss_nl.ko",
+      "reference_base_sha256": "b6ddb00e386c0a10589bf2010a430860203fcf27dfaf2ca1f2801a7ef0672d2b"
+    },
+    {
+      "path": "lib/modules/cnss_plat_ipc_qmi_svc.ko",
+      "reference_base_sha256": "035a3addbe4d962a61e185f3c058263e4bbba42e288758dcf1c1d928286a4779"
+    },
+    {
+      "path": "lib/modules/cnss_prealloc.ko",
+      "reference_base_sha256": "c7e445bc763db359e2e41656aac6bff182a28b79da2c5d6263c864e40b40668c"
+    },
+    {
+      "path": "lib/modules/cnss_utils.ko",
+      "reference_base_sha256": "bf0896a980c611a16a428f3714359c1784a04ba015d1a35a5eeff2a0ecb1dd33"
+    },
+    {
+      "path": "lib/modules/core_hang_detect.ko",
+      "reference_base_sha256": "6cd93d3073b5527597b0addf13513f59417266bcd7b07c5feba9a1dd6230b5e9"
+    },
+    {
+      "path": "lib/modules/coresight-csr.ko",
+      "reference_base_sha256": "cc76ecddb32f96a9d40829cb1e5b184e7b64e28f61ef8dd0c6f7998558c58d0b"
+    },
+    {
+      "path": "lib/modules/coresight-cti.ko",
+      "reference_base_sha256": "058fbed9b3180ac1247dcf704de57025027772f158487a2a80c6150fdfd7952e"
+    },
+    {
+      "path": "lib/modules/coresight-dummy.ko",
+      "reference_base_sha256": "2ff06604381b7db83fe8ac4d0ced7c80da2d77f4474936f0b41e3b45381ba7ed"
+    },
+    {
+      "path": "lib/modules/coresight-funnel.ko",
+      "reference_base_sha256": "8fbf8556a85456350dc64e6560d940d6a90366a0122216acdeb8b7e9d9718943"
+    },
+    {
+      "path": "lib/modules/coresight-hwevent.ko",
+      "reference_base_sha256": "86aaad292f50c930de1a41a0790f0381b609b6a1586774a4a1d8bdb021ca5661"
+    },
+    {
+      "path": "lib/modules/coresight-remote-etm.ko",
+      "reference_base_sha256": "05280258a054618b94c504745e6bd2a6e83e935062cdadd13716457567f1a5e9"
+    },
+    {
+      "path": "lib/modules/coresight-replicator.ko",
+      "reference_base_sha256": "5fc1dbac58769529a4b533f84fa3072da780464ef3a502cc6eadf2bda6eb2270"
+    },
+    {
+      "path": "lib/modules/coresight-stm.ko",
+      "reference_base_sha256": "d5f0ac86a7e4dd8044bcf00249d4e2fd2f6f2e85fa53856c4364231931a9d221"
+    },
+    {
+      "path": "lib/modules/coresight-tgu.ko",
+      "reference_base_sha256": "d0102d0222aac5fad0701bf72fc1f4878fdc660d31b360bceb2a2ac9cab23279"
+    },
+    {
+      "path": "lib/modules/coresight-tmc.ko",
+      "reference_base_sha256": "97c6538621d86227bc4ddc6e147d689fb711cb972285220f61fe4d16a26f1c39"
+    },
+    {
+      "path": "lib/modules/coresight-tpda.ko",
+      "reference_base_sha256": "a9cf06e87aef9f8c6fd7067bdffca4f72f5c52cc817994661a55ea6b9c5b18bc"
+    },
+    {
+      "path": "lib/modules/coresight-tpdm.ko",
+      "reference_base_sha256": "2aed9757e3e9b5bb68469a26749cfc70c5ade388e3bc100e8fab1feea7674529"
+    },
+    {
+      "path": "lib/modules/coresight.ko",
+      "reference_base_sha256": "c6343764ba5e0708bdcefa7d50e6429a1179d06d40c2de93f48e23be9c457558"
+    },
+    {
+      "path": "lib/modules/cpq.ko",
+      "reference_base_sha256": "5aaf21840a7c06c55e5b61163152ea40f13946e4b02143c6efb5b970bcae7c5b"
+    },
+    {
+      "path": "lib/modules/cpu_hotplug.ko",
+      "payload_sha256": "88c8f5408f005a4620cb7b95f2b783bd878954d33accc09c9e637f20d1f17683",
+      "reference_base_sha256": "09b9b591aebc7326b0d62d73118f6372290a04158d8f1ec64ca48d319eb6ba98"
+    },
+    {
+      "path": "lib/modules/cpu_voltage_cooling.ko",
+      "reference_base_sha256": "513925bb2ba83ea952d633243023a4f74f97b645af4048e7c2ae2f7192d49629"
+    },
+    {
+      "path": "lib/modules/cqhci.ko",
+      "payload_sha256": "0803c7c241a81e07b9bb000e4ee8c0c87ad7ac36a2642b31dda1ab7c899e280d",
+      "reference_base_sha256": "a6ca4fd6cc8c976466550064404d289a2bfc63ca00ea0b6c553b42233e5a9bc6"
+    },
+    {
+      "path": "lib/modules/crypto-qti-common.ko",
+      "reference_base_sha256": "505cfc5164e66a02b7eaa3060788ff0862a333094ca45918fd960537089164cb"
+    },
+    {
+      "path": "lib/modules/crypto-qti-hwkm.ko",
+      "reference_base_sha256": "05373ec9032d8477f891af921033b3efcf3724ca902afca2c853c14238336bf2"
+    },
+    {
+      "path": "lib/modules/dcc_v2.ko",
+      "reference_base_sha256": "70bcae9935d75f543105a6da3c7013804d3d714cb594bd13825ecde7dcddefb8"
+    },
+    {
+      "path": "lib/modules/dcvs_fp.ko",
+      "payload_sha256": "4ca0ff65f9dd4618bbe9d335423e8448fbbc1d61f8fbe32ca07f1707fa400c70",
+      "reference_base_sha256": "95844556b6c54e83656c2a46b7f5f447f169725497c21795b5354c3f96bb79ca"
+    },
+    {
+      "path": "lib/modules/ddr_cdev.ko",
+      "reference_base_sha256": "a80ac3fdada8ef9637ae9f18c05bd6d7ff8b0f9dd19f9c9e8ae357853b7141c0"
+    },
+    {
+      "path": "lib/modules/debug-regulator.ko",
+      "payload_sha256": "51896ce24d1d8358d4146eebe50bdfe35c7e08d9854ef8ddb28e658933828a11",
+      "reference_base_sha256": "9382ae597daef272f2734233eba02459bae6bf4e2c396ce2deed4d84765e5f70"
+    },
+    {
+      "path": "lib/modules/debug_ext.ko",
+      "reference_base_sha256": "8a6c931bf1aad1795f0b20c81a3f3a327b348565bbd64c5d249e00f10b4d9832"
+    },
+    {
+      "path": "lib/modules/debug_symbol.ko",
+      "payload_sha256": "43956fa8c92027d9a9d9c4d0fdaaa6df863431a2a8119a58ef57585bd2258159",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/debugcc-diwali.ko",
+      "reference_base_sha256": "1b85054c90232fb3c979047243579fe66b3090086f00cbbaff3b5a21771403dd"
+    },
+    {
+      "path": "lib/modules/debugcc-waipio.ko",
+      "reference_base_sha256": "85e3c3b7ec1dbfc81627dbcb5ef273a1e95b00948bd520fd2ff3adb0af803ac8"
+    },
+    {
+      "path": "lib/modules/dispcc-diwali.ko",
+      "reference_base_sha256": "44a82b58f41a890253b340fa37086294ef0819eabca3edd620d781394f83f086"
+    },
+    {
+      "path": "lib/modules/dispcc-waipio.ko",
+      "payload_sha256": "83675b1fb36d544fb54a564fd8383d3be37da0311a586daef9a51b67588c052d",
+      "reference_base_sha256": "fc44f2fa8108905a69ab42ec01b00e510ee020293ea5684476e346a06514653b"
+    },
+    {
+      "path": "lib/modules/dwc3-msm.ko",
+      "reference_base_sha256": "e7e603d3a2a1b56211b35ea27a734bedd5bbcce092692c30b79be76a248a8b6e"
+    },
+    {
+      "path": "lib/modules/ehset.ko",
+      "reference_base_sha256": "b3be6aaa9533a131b82174bf8dc1735c90eecd7abf711d58ee67e232bf7d0a4f"
+    },
+    {
+      "path": "lib/modules/ep_pcie_drv.ko",
+      "reference_base_sha256": "df1a8fa20ccd37ab413915d787c6bc75328c99c9ec4cd74bc9b78f798bd9af80"
+    },
+    {
+      "path": "lib/modules/eud.ko",
+      "reference_base_sha256": "c56c34d19c12789a82eddcbd7b00a7e9e9e8e1bf65a3b5db7a1f16e78bc03bfe"
+    },
+    {
+      "path": "lib/modules/extend_reclaim.ko",
+      "reference_base_sha256": "dd70f3bde0bf69d0573618a3a20fcd12a8ee3d105231f498a018efa1992e2df7"
+    },
+    {
+      "path": "lib/modules/f_fs_ipc_log.ko",
+      "reference_base_sha256": "1de04e9b14080250c7042d893bc8428e7e7eca4b9e603cd97aaa27a012c6b521"
+    },
+    {
+      "path": "lib/modules/focaltech_fts.ko",
+      "reference_base_sha256": "be64d16610bbaa0127493dd86e54a61b41a08989e9c73dcd55dfacfee63d4aed"
+    },
+    {
+      "path": "lib/modules/fpc1540.ko",
+      "reference_base_sha256": "561d39c75dad6c91e4fb970989f56235d61d103ae7b97ea1ce9e86ac02101550"
+    },
+    {
+      "path": "lib/modules/frpc-adsprpc.ko",
+      "reference_base_sha256": "28a251ee18c7e42daf99d882578163805fdd1c3bbb0dced217e87a79624f5767"
+    },
+    {
+      "path": "lib/modules/fsa4480-i2c.ko",
+      "reference_base_sha256": "a375957542574ea7ed47bb84eaba02a708b988762c19bda5bc2a2cf944d9a6a9"
+    },
+    {
+      "path": "lib/modules/gcc-diwali.ko",
+      "reference_base_sha256": "3002355e72e50c59e3724acdfabbbb2d47673fe73f28d638d1c776c8a1d5f3ab"
+    },
+    {
+      "path": "lib/modules/gcc-waipio.ko",
+      "payload_sha256": "be879ebd986211aa85931d2ff99ac9cd7db5cf898bf340859a62ca815cee71d5",
+      "reference_base_sha256": "2610b7de8467265b088088b4ae983334c23def8eba35728097267938d6a78507"
+    },
+    {
+      "path": "lib/modules/gdsc-regulator.ko",
+      "payload_sha256": "bea5d2745047486aa1956b8331bf48d0d601ca707ffa0ee4bf36a47d7f63b33b",
+      "reference_base_sha256": "d86b9087a185e7c13fdcdd8d260a27e183eaf8f5c8786a626c5b26e364246b00"
+    },
+    {
+      "path": "lib/modules/gh_arm_drv.ko",
+      "payload_sha256": "26761da1fbb11e6986b905de45a27e2da3faa188523c2152b771952324c54e3a",
+      "reference_base_sha256": "85e0350dd929034701c5fea50e2a5272949d9f0fb8def5e8da3161168f13130f"
+    },
+    {
+      "path": "lib/modules/gh_ctrl.ko",
+      "payload_sha256": "ea1874ba83574253eea88e6a70c8b18dd8aeaa6da43e9a72056ba83076795c2c",
+      "reference_base_sha256": "7e5dda66de69d0c664e3f7e5b94c67493d3715f2f125b15894244f50e26e5e20"
+    },
+    {
+      "path": "lib/modules/gh_dbl.ko",
+      "payload_sha256": "c7a48e538aae60bb8d81f71397c0478533a8208f427289ee650ecf47a848461c",
+      "reference_base_sha256": "1cab5b333054c7d1a0797078071ad2e22357625e095f41f9df5cd274c4ffdb92"
+    },
+    {
+      "path": "lib/modules/gh_irq_lend.ko",
+      "reference_base_sha256": "d154b3305e135c8d18c4b5728e6a4867a30f4d952bf387d5e5d7386b3858a5a0"
+    },
+    {
+      "path": "lib/modules/gh_mem_notifier.ko",
+      "reference_base_sha256": "f3bfff2bcdec77a203c5f0b761daa56dff6460a20bb1aa44f918360291583640"
+    },
+    {
+      "path": "lib/modules/gh_msgq.ko",
+      "payload_sha256": "d7b98da34fcaab0e6168047ff9e352f403faf9b6d5ce43a3c47deeee69c43cd4",
+      "reference_base_sha256": "a449ddf7ec5c92ba0760d532a523d71cb5496e0ddf6d89839271cb4fc0717e28"
+    },
+    {
+      "path": "lib/modules/gh_rm_drv.ko",
+      "payload_sha256": "33534b2f1b482f7fd2dce797c050370701027e0e3c9e3eaeaf781f43031435ed",
+      "reference_base_sha256": "ffe04b8cb2f21ee40ae3520a8907e1634eee0fc81da0d0f029cd01110cda16f2"
+    },
+    {
+      "path": "lib/modules/gh_virt_wdt.ko",
+      "payload_sha256": "1cd9254766a0b876e0c5ba51d485c8272e17ad4eba154c66096b836ad2c51bb7",
+      "reference_base_sha256": "18a567fdbb40231d63fda2aa4d686d1f3d4a4ddab82e4758b672f85bd73ad9b0"
+    },
+    {
+      "path": "lib/modules/gh_virtio_backend.ko",
+      "reference_base_sha256": "19f1a22f10e9b896ec56e3f4299565598ced19aa6495547ab43fe4f2001ba4bf"
+    },
+    {
+      "path": "lib/modules/glink_pkt.ko",
+      "reference_base_sha256": "66db6a808b99d02a13a5f0c27d293839b84e6ae4cd6c2389346bcd9d9993faae"
+    },
+    {
+      "path": "lib/modules/glink_probe.ko",
+      "reference_base_sha256": "fc4ca330284f669231a852d33a988dde3977931d3d8968dfd079946d4c65f5c8"
+    },
+    {
+      "path": "lib/modules/goodix_3626.ko",
+      "reference_base_sha256": "64499afe11d14f88e94686785632c8898838f667dc859fe5bd20acdaa988a34a"
+    },
+    {
+      "path": "lib/modules/goodix_core.ko",
+      "reference_base_sha256": "84e2c9d5c6594cd399ae1075d79dccb97f80c5cf1b2c2a896cc60f9bafe68d7c"
+    },
+    {
+      "path": "lib/modules/goodix_health.ko",
+      "reference_base_sha256": "c38128f3c59e1c709b5d8c909adf58131867efeef34b5add644dbbe32461d53a"
+    },
+    {
+      "path": "lib/modules/gpi.ko",
+      "reference_base_sha256": "e23f8e25faef0639a157bf38b7da57aaf6b65b49b37add5595102369af3f403c"
+    },
+    {
+      "path": "lib/modules/gplaf_scmi.ko",
+      "reference_base_sha256": "ae2c086810a85ef0ee0076ae0bf83da76b8c291fe2818ff0029872efb887e8cb"
+    },
+    {
+      "path": "lib/modules/gplaf_vendor.ko",
+      "reference_base_sha256": "bb6b0d6fe5653fe34580b5ae75787e1ba1642c1632cb8f05208ea0c8283fe7af"
+    },
+    {
+      "path": "lib/modules/gpucc-diwali.ko",
+      "reference_base_sha256": "385de9c1225bb8189bd51b34b1dc904a1796b4357701fe8cd22a4cf28e44b3bc"
+    },
+    {
+      "path": "lib/modules/gpucc-waipio.ko",
+      "reference_base_sha256": "537806d8805ec7ce41181aa9c801d4ee8be11326d2ccdc552c775f61e639f913"
+    },
+    {
+      "path": "lib/modules/guestvm_loader.ko",
+      "reference_base_sha256": "2c766c6c04be1f5bc057120b3625e2769a5f8eb75df6dc5eeb2037c729e88d65"
+    },
+    {
+      "path": "lib/modules/hdcp_qseecom.ko",
+      "reference_base_sha256": "35d98e46e6fd916fc352d23f0f288b8b1f80c33d0336b093edff16ee270a27c6"
+    },
+    {
+      "path": "lib/modules/heap_mem_ext_v01.ko",
+      "reference_base_sha256": "95bd9fcc87c89c7a9ec5fe60bef9dafbcdc6e0c1c5210d85ac0051eb35bbe18a"
+    },
+    {
+      "path": "lib/modules/hung_task_enh.ko",
+      "reference_base_sha256": "6a2102382b35016389e2b179f18a16f01fc90bd8d2725703f60bc8467534298f"
+    },
+    {
+      "path": "lib/modules/hvc_gunyah.ko",
+      "reference_base_sha256": "2560d56d08a3a731caae168e5ebf909151ffdc8ceaa5d868273c914f66909337"
+    },
+    {
+      "path": "lib/modules/hwid.ko",
+      "payload_sha256": "e53bf7ba5dd34f29276e477d4d61a0a8b50045e0137f844e7e587d19ecdd8794",
+      "reference_base_sha256": "0cf768dd0148368e30cf6c8634560021d58daa6a356eeed323e01f453dbeaf1b"
+    },
+    {
+      "path": "lib/modules/hwkm.ko",
+      "reference_base_sha256": "20d65c7e44cfd75b9028f1a807de087936e0068f9c5daeb0e51f067cb68e651a"
+    },
+    {
+      "path": "lib/modules/hwmon.ko",
+      "reference_base_sha256": "0bb666c2a0ba071e86006769d81028efedea31370712cd0a73e0fd8a2715b1b9"
+    },
+    {
+      "path": "lib/modules/hyp_core_ctl.ko",
+      "reference_base_sha256": "0f144f7725724e5cedb46b69a1beed51229d4b80aa93bb5dd63710961e98def9"
+    },
+    {
+      "path": "lib/modules/i2c-msm-geni.ko",
+      "reference_base_sha256": "60bba23d2a8f2be12f03b3c14021d6eb960a12fde4626e816bcb31e5ca566454"
+    },
+    {
+      "path": "lib/modules/i3c-master-msm-geni.ko",
+      "reference_base_sha256": "ff823699cf1bf47ac26ca85e496eef9a673031fb848cdcb2616c183997c7c632"
+    },
+    {
+      "path": "lib/modules/icc-bcm-voter.ko",
+      "payload_sha256": "0f82a63c6d6990a4ffa50dd92bf22f96f7187af8ea03d6de0884ced62607a4ec",
+      "reference_base_sha256": "1b42e9570473a693af4bc17e3cc44f945f9f12a6ebbd99e4ca1bb2e5a95acfc4"
+    },
+    {
+      "path": "lib/modules/icc-debug.ko",
+      "payload_sha256": "46a4b303bd4fe4611f5b3e729ecdb648468dacfde2a969052c0f6a0e9533f9ea",
+      "reference_base_sha256": "ae3ba572675d93bd2ba1a9188ea8731f5d547eae724767ef093d55552c7fa8a0"
+    },
+    {
+      "path": "lib/modules/icc-rpmh.ko",
+      "payload_sha256": "753dc5b649c9c77fdf9a9c6b98bab0c6b7c6946d1a5a149ec2f7f20bcfeb1ccc",
+      "reference_base_sha256": "db434b6b1a209c63ac6e27ace1a15023249ebf2b53784aa290741e669c9107da"
+    },
+    {
+      "path": "lib/modules/icc-test.ko",
+      "reference_base_sha256": "0264696d86f0830a2a99fbb76f89c125ae36c71f2303e4e81074159742722545"
+    },
+    {
+      "path": "lib/modules/icnss2.ko",
+      "reference_base_sha256": "e5cc6eb1e3c0ce02f294201d401a079da3e9f2e0615e421671d0cf33d0dfe6aa"
+    },
+    {
+      "path": "lib/modules/iommu-logger.ko",
+      "payload_sha256": "c8f2f20dc530d860305897c6992f455978272bd2a878c2ea307ee7d41eab335e",
+      "reference_base_sha256": "5d84175bd7b2981f5210b7a55e64aeb9532b611b0bcf5e90a33185bb77a857a0"
+    },
+    {
+      "path": "lib/modules/ipa_fmwk.ko",
+      "reference_base_sha256": "ba03f609045f177244ac3b0d2fa61d87f387d4ad3e570e325a9b404fe94201b8"
+    },
+    {
+      "path": "lib/modules/ir-spi.ko",
+      "reference_base_sha256": "0a30c156cb98fc27d6d128f53ab6584ba3977de241cecb1021f6221f253c493c"
+    },
+    {
+      "path": "lib/modules/kryo_arm64_edac.ko",
+      "reference_base_sha256": "a9523ec4b9796ab48072f904bb2b1668c1d6a27c4f81fe8f1f01b0e340d74610"
+    },
+    {
+      "path": "lib/modules/leds-qpnp-vibrator-ldo.ko",
+      "reference_base_sha256": "ecc15f4ba929559278f4f31b09ed1f0e4040df317a0f1aefc7604aa109609a78"
+    },
+    {
+      "path": "lib/modules/leds-qti-flash.ko",
+      "reference_base_sha256": "184675656ca6fd3a6394e2efe8e58d37d86a10c3a79610d7ef2ebd60c74b8a5b"
+    },
+    {
+      "path": "lib/modules/leds-qti-tri-led.ko",
+      "reference_base_sha256": "d749d3164c266423f1232a53301d592a92e1812c8141f8b227ccdbe5f13780c9"
+    },
+    {
+      "path": "lib/modules/libarc4.ko",
+      "payload_sha256": "7649bb95f74d7a0daa638619c5075682703c789e5798e853fba62f03c6aa4aba",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/llcc-qcom.ko",
+      "payload_sha256": "cc13bab531e0973d33f18379ad3ada5839b784b4a217f5bc649f193053095479",
+      "reference_base_sha256": "e0350b80866837bb413f11d346c47b4d5eb7999fa9b07150a7e28f6eb1fd1d7a"
+    },
+    {
+      "path": "lib/modules/llcc_perfmon.ko",
+      "reference_base_sha256": "9dfde9b3a11df57e70336b9f54effc8923b0f0790efd1c49687b6d6c875f8dff"
+    },
+    {
+      "path": "lib/modules/lt9611uxc.ko",
+      "reference_base_sha256": "8d40cd416981ae2e07c15ff128ec9a99d2f86e68289da6ddcdbdf98067a3a063"
+    },
+    {
+      "path": "lib/modules/lvstest.ko",
+      "reference_base_sha256": "f7766029e876cd1f37b9c287323fe9dbe46d2d2ac53be91e5622964b33621ae0"
+    },
+    {
+      "path": "lib/modules/lzo-rle.ko",
+      "reference_base_sha256": "728f2cae4d40e3501c7ce9329c6ee39b5e6927a100e085a9ca71108047a19889"
+    },
+    {
+      "path": "lib/modules/lzo.ko",
+      "reference_base_sha256": "9071f2582eb89c465bcaa445d2ffbfa51b6d79382a7a406d03cb58145e5c00af"
+    },
+    {
+      "path": "lib/modules/mac80211.ko",
+      "payload_sha256": "e0b12682d76bfd181af2e99bcc961f47cc8c2ddde7087be7077a9a74ae2c2f65",
+      "reference_base_sha256": "27c040864952ba56e69503b25b27880369e6a14bbedac31cf02250be6cc5205d"
+    },
+    {
+      "path": "lib/modules/mdt_loader.ko",
+      "reference_base_sha256": "ac049d64458f0dd5a0f59376ebaab281bd0abe3972f829342bf6c6f552992669"
+    },
+    {
+      "path": "lib/modules/mem-hooks.ko",
+      "payload_sha256": "8a8e5730455ff7c237a1d12c91e8454b94672da0aca0a9f57feafce593c95ab0",
+      "reference_base_sha256": "9c008c10b0ca103b68d7d12704778e9a4064d8a7074ece9d9e945b75d8403294"
+    },
+    {
+      "path": "lib/modules/mem_buf.ko",
+      "payload_sha256": "8c8ccf41a9a10da3426b2da814156506ddf0e462f3f6f2e6604bc4d9438d31f8",
+      "reference_base_sha256": "5bca76750e4304e0d18cc7891ffbb86f701629a5d3e7a6d8f85af7e5df81910b"
+    },
+    {
+      "path": "lib/modules/mem_buf_dev.ko",
+      "payload_sha256": "87c4f84fa52c8004dd3644a49cfaf48332902141f6e9720a52e1d0146d97b259",
+      "reference_base_sha256": "4c3d0247c9be0cb2e48e5830dcc98dc74be7e33221f67d7859e7045deaca1bf2"
+    },
+    {
+      "path": "lib/modules/memlat.ko",
+      "reference_base_sha256": "26c1c5aa6570dde3ba0f1576ffc06adb6ae6394416d49fd66322abea6464ff0f"
+    },
+    {
+      "path": "lib/modules/memory_dump_v2.ko",
+      "payload_sha256": "782afed5aa2c64ba7ce3ddaa0576e519ea04a79fd45077d37ffc0d5a4edec617",
+      "reference_base_sha256": "5a87214a92ebf174eb50afe806ce1ddc478aafd82e1833a5eed156605f75211f"
+    },
+    {
+      "path": "lib/modules/metis.ko",
+      "reference_base_sha256": "436248820777c5112c8caac96a71b6fde083f70d8aaa5edbfec3fd96b8952d44"
+    },
+    {
+      "path": "lib/modules/mhi.ko",
+      "reference_base_sha256": "4c550dbff23ac0e2d9ec24e751ba4c3f1b53e477e3c1158e5f4f4e9780fa52cf"
+    },
+    {
+      "path": "lib/modules/mhi_cntrl_qcom.ko",
+      "reference_base_sha256": "67c8817da70e2bd0b5d2048c70d1d2445e2368eb3543f1384e4dac40590147c0"
+    },
+    {
+      "path": "lib/modules/mhi_dev_drv.ko",
+      "reference_base_sha256": "a72b362bb2fb233380527cf441f55ff5ecd7ba078ce4a2d769f12cacead6a0f3"
+    },
+    {
+      "path": "lib/modules/mhi_dev_dtr.ko",
+      "reference_base_sha256": "72e0857802becc829ce6400f8cf92209ca13732c85b6ec9b59f74697c9d99526"
+    },
+    {
+      "path": "lib/modules/mhi_dev_net.ko",
+      "reference_base_sha256": "41aeaf90caea188e8d1795c40c79b2760492b2b66556e04f25e59fffa37fe289"
+    },
+    {
+      "path": "lib/modules/mhi_dev_netdev.ko",
+      "reference_base_sha256": "c5d968291da543fc911f4a3f5d3a4980cc43152675db6563a2eab874829951e9"
+    },
+    {
+      "path": "lib/modules/mhi_dev_uci.ko",
+      "reference_base_sha256": "1b8a219941aad4d642741d14100d1a6b45932a3a17e80e39737509bd7b423e26"
+    },
+    {
+      "path": "lib/modules/mi_cnss_statistic.ko",
+      "reference_base_sha256": "f38ef283c48a07b7aea081ce7e83ab6eaf6f010dd9dca6b416ff99e165701100"
+    },
+    {
+      "path": "lib/modules/mi_freqwdg.ko",
+      "reference_base_sha256": "a4ba9309827bedf0672caeaeaa4b196fcd26eac76658678acb830d0f86fc99cb"
+    },
+    {
+      "path": "lib/modules/mi_memory.ko",
+      "reference_base_sha256": "f1eb7c7df8bf19f306d56d19d60b27f58d6cc72647c36940da7ead4ddbba49c0"
+    },
+    {
+      "path": "lib/modules/mi_power.ko",
+      "reference_base_sha256": "a33c9f720f9cb709a44e822955260e0fb54c098fb4d90235ce333d2049f08efa"
+    },
+    {
+      "path": "lib/modules/mi_schedule.ko",
+      "reference_base_sha256": "eb0a8f835b08373cc21ffd82305ff20d1ed42fd10e42197ef5038ac406253b97"
+    },
+    {
+      "path": "lib/modules/mi_thermal_interface.ko",
+      "reference_base_sha256": "ab1aab59b8834cd0aaf3ba76ae7f8df5041fc675d804386b9ab8af6f2c201add"
+    },
+    {
+      "path": "lib/modules/microdump_collector.ko",
+      "reference_base_sha256": "239419683442531239d28fb1b7b942ba5b5d3fdeb802b65cbe97193ee090d277"
+    },
+    {
+      "path": "lib/modules/miev.ko",
+      "reference_base_sha256": "a864a31355cc536fa3eecbc07290e20cfb51d56853a1036be1e866f7b05c24bd"
+    },
+    {
+      "path": "lib/modules/migt.ko",
+      "reference_base_sha256": "2ffa1ca0cb6928c13483b989b434a7c89772d7a4fa582a5c1460695eee2441b8"
+    },
+    {
+      "path": "lib/modules/millet_binder.ko",
+      "reference_base_sha256": "ff6b8147f2c98f42d7ae2a387c6f91c3035d7455ab2eef53b4b94ab262bb2010"
+    },
+    {
+      "path": "lib/modules/millet_core.ko",
+      "reference_base_sha256": "94472b9f34fa9492ec159b3fbb081cf0ced5d3f3d429302eae77ec83ab0fcee5"
+    },
+    {
+      "path": "lib/modules/millet_hs.ko",
+      "reference_base_sha256": "3891df61cf54c38a100edcf1b67971580233f8a6f77d1623544c7b0ee6d47269"
+    },
+    {
+      "path": "lib/modules/millet_oem_cgroup.ko",
+      "reference_base_sha256": "c921b9d024ffdf34e74dd0340f9cebe955f713e6ada9cecfea2fe5b4dabb6efc"
+    },
+    {
+      "path": "lib/modules/millet_pkg.ko",
+      "reference_base_sha256": "0b2694c70f8ddb250822c5d803a9bd85901f12278ce7eaf0b2df9dd53f56f490"
+    },
+    {
+      "path": "lib/modules/millet_sig.ko",
+      "reference_base_sha256": "67712216d69c151ba38dd96885be7f16e6374b416846bc128bb3f5b1ce0edc2b"
+    },
+    {
+      "path": "lib/modules/minidump.ko",
+      "payload_sha256": "e86ade69a8a2e872abe09326b0032ba567ccdf7ed991f3b075df2714cec0cd02",
+      "reference_base_sha256": "df4ded2ef4fbb860b332da2f2e80b9501a5bea6b9b98f1ff230a8da30bca0c4e"
+    },
+    {
+      "path": "lib/modules/modules.alias",
+      "payload_sha256": "44c35e806c5a7b15883f1f5cc2700e8ae797de08f6421500ba75cab44d9970fe",
+      "reference_base_sha256": "9abfe07e4421fd97bcd48bee3ef94518f8758292abfcf4ac5aebb21ffaae736f"
+    },
+    {
+      "path": "lib/modules/modules.dep",
+      "payload_sha256": "540a6ed6a91b8bb3cbb1b8f253282f755912fc6208a59084a49b8ea1a3f66794",
+      "reference_base_sha256": "4c5cd1f0c3aa55eab9f2932f76a15f74f23a9096d1bca67d23cfea5ef8f14c0d"
+    },
+    {
+      "path": "lib/modules/modules.load",
+      "payload_sha256": "79425d5a2d38fab40415769ccd286d0735db9acaeb06f73d5d6abe74251b9c1a",
+      "reference_base_sha256": "288ad8199740f71e55789e87254ab651f9b62e268996c75ae1fbbf1ba6f2b01b"
+    },
+    {
+      "path": "lib/modules/modules.softdep",
+      "payload_sha256": "f5cfe126a69a75cc6f98dee0850e6a3ea78a5713807c0fcc1aa51b93c5de3464",
+      "reference_base_sha256": "1f21e901932b7aa16ee498d69ac01b7bb329534cd2bdcc75f1a5fc44054fbee2"
+    },
+    {
+      "path": "lib/modules/msm-geni-se.ko",
+      "reference_base_sha256": "c06bd4f4cf5251e0800389f25da5e9a5eba4587cc1cc036ca13c541f83a4ea4f"
+    },
+    {
+      "path": "lib/modules/msm-mmrm.ko",
+      "reference_base_sha256": "ad085462226f6cfab44610cf2eea538747bb5caa922c6a7f062ac23c43a58beb"
+    },
+    {
+      "path": "lib/modules/msm_dma_iommu_mapping.ko",
+      "payload_sha256": "1373c36e456e7b0e8639895ed40480844f19594ad3fe8bb01c035860dd1a84e4",
+      "reference_base_sha256": "fd230f07d41e4fdadbd0ce6ac5d9c7536cd09f56d822e0b5015b8c483d8465e3"
+    },
+    {
+      "path": "lib/modules/msm_drm.ko",
+      "reference_base_sha256": "ddfc9e55e8dd8a7931fbd7067ea95bb76445f8b81011d8eb1e4e0b22f68fb735"
+    },
+    {
+      "path": "lib/modules/msm_ext_display.ko",
+      "reference_base_sha256": "5819509d977acd55f4c56836822c11053ffcac811487551a8ba002b02b3c761f"
+    },
+    {
+      "path": "lib/modules/msm_geni_serial.ko",
+      "payload_sha256": "7deecfba2a92d06b81e82aef77866aa07cb53611dfc740728e6d4758411af9dd",
+      "reference_base_sha256": "2fad46d42327cbd1c2232f4d51321b3c01da2296dc3ac49f685b750fe63aa5c6"
+    },
+    {
+      "path": "lib/modules/msm_kgsl.ko",
+      "reference_base_sha256": "debf973e8ca6704bb840310d3026d64a38e8aaf09935cd0c465f4eee0c87980b"
+    },
+    {
+      "path": "lib/modules/msm_lmh_dcvs.ko",
+      "reference_base_sha256": "9ec4f3fe169e82797d7410ee44e27366e0ccecfb26b73df1e238d103230a1185"
+    },
+    {
+      "path": "lib/modules/msm_memshare.ko",
+      "reference_base_sha256": "554b006cb00bf559de457b8edfcd86bbadd01ca72505af8b70d8f231538b87e5"
+    },
+    {
+      "path": "lib/modules/msm_performance.ko",
+      "reference_base_sha256": "9ff77e33a081b8e16ff0ca399a463a4593ed16129b0fe4a12467625fd1c8795c"
+    },
+    {
+      "path": "lib/modules/msm_qmp.ko",
+      "payload_sha256": "59beee55dfb7b455555ae16120fa5ab25e4ec2d95569b066868711f47d26cfc8",
+      "reference_base_sha256": "c5217c92c05eb3b9248f3d44e7ccac7baa3bb3ce1c49225be1c6eb070bec5eaa"
+    },
+    {
+      "path": "lib/modules/msm_rng.ko",
+      "reference_base_sha256": "67a8bb352cf3526dacf8e96a58b70cd47872d415d854e75e32f9f69796192c2a"
+    },
+    {
+      "path": "lib/modules/msm_sharedmem.ko",
+      "reference_base_sha256": "1e5303be2f15d79d2087cb60795a37027f0a8308595de34b5de02b8a56e132dd"
+    },
+    {
+      "path": "lib/modules/msm_show_epoch.ko",
+      "reference_base_sha256": "183ce39d30f67bc34bc98cfabb84835d51ac156fdd779e69522db09f65fba93b"
+    },
+    {
+      "path": "lib/modules/msm_show_resume_irq.ko",
+      "reference_base_sha256": "f4206a6e40eab64b9c0a8be77d5c96e7097cc84ed52de64b7a2bb5620056bb1b"
+    },
+    {
+      "path": "lib/modules/msm_sysstats.ko",
+      "reference_base_sha256": "125f466ddebc475f34377b1913482ae5d3dfd8fbca7393b6cda7e1bb2cac27b4"
+    },
+    {
+      "path": "lib/modules/mtd.ko",
+      "reference_base_sha256": "15c297690de6ec5b70226c8409320c5fd983a50c6e61561f4d12e8e19713d226"
+    },
+    {
+      "path": "lib/modules/mtd_blkdevs.ko",
+      "reference_base_sha256": "3c2ca9ea728b5265fa52763350bb65a74c00b141763fe70ff084ab6b99487b8f"
+    },
+    {
+      "path": "lib/modules/mtdblock.ko",
+      "reference_base_sha256": "df052f70631913a9d330705d8d8bb441612b72b13ec8692c50dcc779d0aef428"
+    },
+    {
+      "path": "lib/modules/mtdoops.ko",
+      "reference_base_sha256": "d4a76fc2fee70041519f90f5a4a5673bae5ddda535856078fcf69bd7261ed030"
+    },
+    {
+      "path": "lib/modules/nb7vpq904m.ko",
+      "reference_base_sha256": "221f9fff305ab394da8957cd642ab4cf0f0bfc3a8b192755581fea180c2ff721"
+    },
+    {
+      "path": "lib/modules/nfc_i2c.ko",
+      "reference_base_sha256": "4ee47cf8462dff2b7ebef67c6dd77a6135517948126ab36bec2426c3874a4f46"
+    },
+    {
+      "path": "lib/modules/nt36xxx-i2c.ko",
+      "reference_base_sha256": "be3eba7f244d8b7f41138659e3632e8848db9b7104889f6d64f7b3ab25078377"
+    },
+    {
+      "path": "lib/modules/nt36xxx-spi.ko",
+      "reference_base_sha256": "8b9e97a7ea4a95422506d3e238602c2eb83bb47e144a433491c5f9a330a83d15"
+    },
+    {
+      "path": "lib/modules/nvmem_qcom-spmi-sdam.ko",
+      "payload_sha256": "004deaa836cbf3df10339d81bcaee98c04c189ed7b20afb97b94bf4ede4187dd",
+      "reference_base_sha256": "f221c6fb481280081b2dfcb1210588d3f1671602d9ba9c1962b4b7414c97951c"
+    },
+    {
+      "path": "lib/modules/nvmem_qfprom.ko",
+      "reference_base_sha256": "67402941d9d9fd0bd18636060ef4cee07a826c02b8cd2f4dc646a4c0177930aa"
+    },
+    {
+      "path": "lib/modules/ofpart.ko",
+      "reference_base_sha256": "e421ba59655e15202378aaf3139f71e85a39df62c9c3f2d5e103630b20b2a89a"
+    },
+    {
+      "path": "lib/modules/panel_event_notifier.ko",
+      "reference_base_sha256": "744314425df0670eec0d00e311534eb3df71f50b4f205e57fe170dd1c2286312"
+    },
+    {
+      "path": "lib/modules/pci-edma.ko",
+      "reference_base_sha256": "bbd8971e51ea24c7fc0caefb1b80c2d99b5e6981439db6fc67f98221a6085dcd"
+    },
+    {
+      "path": "lib/modules/pci-msm-drv.ko",
+      "reference_base_sha256": "0812197d8c15db8178e72403b0133c3d2787f62d7a3c10ffc6c0be6b810d5e16"
+    },
+    {
+      "path": "lib/modules/pdr_interface.ko",
+      "reference_base_sha256": "bb3efa881da28d0cc84dab4f378ecd5756a5ba2dc2f1515bb235a7156031ddfd"
+    },
+    {
+      "path": "lib/modules/perf_helper.ko",
+      "reference_base_sha256": "e968530a96cd0d8233ec599bdd134f2e0b2b353d7267ff2a4eb098e7a767218f"
+    },
+    {
+      "path": "lib/modules/phy-generic.ko",
+      "payload_sha256": "8aea7d7d3062f73e17d529c3f2359bdf1831bf2d6ef8f1438994434eb575b03d",
+      "reference_base_sha256": "b3ecb131b2e7f14a5ca4ad35cd2f36c9d926831577a9809172d4447c1fcb7fb7"
+    },
+    {
+      "path": "lib/modules/phy-msm-snps-eusb2.ko",
+      "reference_base_sha256": "ab549c921d48e099343c402329426ffcd3d5533f7fc409163167096c118fe92a"
+    },
+    {
+      "path": "lib/modules/phy-msm-snps-hs.ko",
+      "reference_base_sha256": "8657a91f3639bad6f852ac6dae769bd5e6fb238c451b3c25243bbb6555884535"
+    },
+    {
+      "path": "lib/modules/phy-msm-ssusb-qmp.ko",
+      "reference_base_sha256": "4213b315369fe6b564d0e750b71b91c25302f32c7661eb656e33813c00e03432"
+    },
+    {
+      "path": "lib/modules/phy-qcom-emu.ko",
+      "reference_base_sha256": "cf8f3919ecbfc531e8e65468c8400ffefe2e8566fdc1df5dc9e2754a9478eece"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-14nm.ko",
+      "reference_base_sha256": "c3589527789ec6fd48dbc226bf2cc2e8d4825ecea8d938875751f674d23ac0ea"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v3.ko",
+      "reference_base_sha256": "22b8dbb5cab5e1ce079107a504bbced986dfa40ec9549baa8bda1e27ce12812c"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-anarok.ko",
+      "reference_base_sha256": "a2ff95528ed7fd84bcdd1c2998421323c444d2f8c2ee2336bc61d331c57bc8c1"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-cape.ko",
+      "payload_sha256": "7dad259489c62796e7ed07b2c9fb7b6e45d560f605821f087ec8f502ef24ce0e",
+      "reference_base_sha256": "787268e4214a62ce7bb09d953a65ea2834c2afc0c08ae08377894f5b3243e5ec"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-diwali.ko",
+      "reference_base_sha256": "0240c1dd9f61e518a9b2214103f644d78ed588740b3f0c2895ece648714e1255"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-lahaina.ko",
+      "reference_base_sha256": "acb2c7e1bdbf6d3f5a8a0d1e99a51ee75a423f28afa795d04b73f8e7d34eeee0"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-parrot.ko",
+      "reference_base_sha256": "1ab5ee4a87c0d2492e92b61226def9d49dea85d4173155cea7e6ca81eccad853"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-waipio.ko",
+      "reference_base_sha256": "222b6cc7563bcebb9570ee8d1ba33777b37f405c5a0a4da4b48de39730878ea6"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs.ko",
+      "payload_sha256": "ca2e10ce3c06d4a39cf90699ee46becc51d223039f89911609fd37f25a63a29d",
+      "reference_base_sha256": "36dc124427e4a5df14d0afddf65bd246fc76f6422be10416272a1c16c49d5330"
+    },
+    {
+      "path": "lib/modules/pinctrl-cape.ko",
+      "reference_base_sha256": "37e9aa8894d8de03da545aeb39a7c2e9af0d2231c5715a7a5bb45c00c9c2fcaa"
+    },
+    {
+      "path": "lib/modules/pinctrl-diwali.ko",
+      "reference_base_sha256": "aabbb0a5d3af7a4842c5ae7b06622fcdbc3fb1a340561d3157579ee5b1ea96bf"
+    },
+    {
+      "path": "lib/modules/pinctrl-msm.ko",
+      "payload_sha256": "698d6c114c1f60cab8a992875b929e524d78e28268b18bfec8e6b541ae1f74b0",
+      "reference_base_sha256": "e13d69558c6a9e39e4c559d37c5acf50dc31ec2566b26d8573b748656f46f16f"
+    },
+    {
+      "path": "lib/modules/pinctrl-spmi-gpio.ko",
+      "reference_base_sha256": "c9ae05ae94d825d17b98c4431ed573f8a6677f7977ea2039a291d2f2d3859dd0"
+    },
+    {
+      "path": "lib/modules/pinctrl-spmi-mpp.ko",
+      "reference_base_sha256": "50811d1a68ea1a565a54850396067eef065199ce28337df326c82f933e2e1e99"
+    },
+    {
+      "path": "lib/modules/pinctrl-waipio.ko",
+      "payload_sha256": "2c288668f3f6dc15bee96347f1b17f3e70b3b70e996be3f0640eedff74d81a9c",
+      "reference_base_sha256": "bcd4a9e1e009534f64a7d68e7b678a518ca0184695d34689c22ddcdcad466fb1"
+    },
+    {
+      "path": "lib/modules/plh_scmi.ko",
+      "reference_base_sha256": "66204ab15023e2f70eb1b8632c4a1b52581a794292139d2592b287e9f8f3045f"
+    },
+    {
+      "path": "lib/modules/plh_vendor.ko",
+      "reference_base_sha256": "53fb2d2a04b5617d7fdbeaa1bcef348860c9660b617149626b177db0713273c6"
+    },
+    {
+      "path": "lib/modules/pm8941-pwrkey.ko",
+      "reference_base_sha256": "81d090f8c827b8219e067994cdffa68dbdf0b3f6a90637ba7219668c08d0f1a3"
+    },
+    {
+      "path": "lib/modules/pmic-pon-log.ko",
+      "reference_base_sha256": "85a6817b1370baeb0eae4436af6a0083810b502f5445dfd7d0b22e140c37dd15"
+    },
+    {
+      "path": "lib/modules/pmic_glink.ko",
+      "reference_base_sha256": "605da7bc207d94a6fea778deef552b0cb95ee402da60f4a88d20bd81b99bacf7"
+    },
+    {
+      "path": "lib/modules/pmu_scmi.ko",
+      "reference_base_sha256": "ecbcdbde10c29de16932bd09e3b0b4ae301e05803c6729d9a7afcc7547b05964"
+    },
+    {
+      "path": "lib/modules/pmu_vendor.ko",
+      "reference_base_sha256": "b039ca47be7adff40e99acece31da5bf37af807b08b97c3e8de24f047930df4b"
+    },
+    {
+      "path": "lib/modules/policy_engine.ko",
+      "reference_base_sha256": "6690c3d4af2311aee99796b95811636a4029fab0a7cd6fc65d7c2f299cee43a5"
+    },
+    {
+      "path": "lib/modules/proxy-consumer.ko",
+      "payload_sha256": "529e828346e7af6945a4c31eff6ba34ca8163993b3bdedb416cd2a3909e3644a",
+      "reference_base_sha256": "1c5398246227bdc96c6abddc0f9e833b6ed73cc83bf34e2de040b6ede02304d2"
+    },
+    {
+      "path": "lib/modules/pwm-qti-lpg.ko",
+      "reference_base_sha256": "861144282bb25a408a6abf2fe6184519075ac2c38196258702805e686a195d5c"
+    },
+    {
+      "path": "lib/modules/qbt_handler.ko",
+      "reference_base_sha256": "b311a5c9493b624e118323e91bf9a2f6e7a9e2d3083d9fec2e5f72b247ce705c"
+    },
+    {
+      "path": "lib/modules/qce50.ko",
+      "reference_base_sha256": "d51bb32dce564db0446afbe10f0c6f1309c5c09372c3be5e5748801aa6e58382"
+    },
+    {
+      "path": "lib/modules/qcedev-mod.ko",
+      "reference_base_sha256": "c44b64efdd6fa2897e1882a22458b24d7ccade85fee0a89b1ed036d5bae697fa"
+    },
+    {
+      "path": "lib/modules/qcom-cpufreq-hw-debug.ko",
+      "reference_base_sha256": "4b8fbc4b150d58b25cd68b768996d8320a1ac07510eefbe8c83bceac0b645f66"
+    },
+    {
+      "path": "lib/modules/qcom-cpufreq-hw.ko",
+      "payload_sha256": "4083a4ab1434d54498a219a3543580f0977789d9dd6e17bd4804ae76c9514bd3",
+      "reference_base_sha256": "1893321a10cfb46a25acb7d6e89a10dd2ebaf233b926bd39ea4c2f90b38f4737"
+    },
+    {
+      "path": "lib/modules/qcom-dcvs.ko",
+      "payload_sha256": "471de351ec8c284c86bbb07a6801bef5995e811a9bd30a496460ba7dc7db6072",
+      "reference_base_sha256": "0cf075387fccac27c69fbfc409285ad5b050b174895bc03d3314c1b4befd0b7f"
+    },
+    {
+      "path": "lib/modules/qcom-dload-mode.ko",
+      "payload_sha256": "a27963cbaf3634ba27fb219c7d3d9a619a31c912dfdf1deb1576633a19235e21",
+      "reference_base_sha256": "2dd5a232553bdec71ed41744cc348aa19e89a2f0396cc6399b0a39f7ef8937e7"
+    },
+    {
+      "path": "lib/modules/qcom-hv-haptics.ko",
+      "reference_base_sha256": "495fc9014430bd92ad4a4626399f1e89671325b634f19c6f5cf8ae0165baf08a"
+    },
+    {
+      "path": "lib/modules/qcom-i2c-pmic.ko",
+      "reference_base_sha256": "e5541e79eb4a86ebbcbacf5e9bf0ceae68580fa4c519e3e6992fa2c4fb8a4774"
+    },
+    {
+      "path": "lib/modules/qcom-ipcc.ko",
+      "payload_sha256": "4b5d2fd6cbe9650742260ea9b7650801a8f5292b9131c502c3fc53a0af35b6ee",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-pdc.ko",
+      "payload_sha256": "4b82846395eb830df183f7b29c303b458dd1e2d71bc6508873b2cff77b896b4e",
+      "reference_base_sha256": "bf33dae83a93715c615c40f87f137c25cef087150ead863e4b39a09238499515"
+    },
+    {
+      "path": "lib/modules/qcom-pmu-lib.ko",
+      "payload_sha256": "83b1fed6ce38c4b5e66e98f5bc5bc664f166250ba16756405af1eea158c8605a",
+      "reference_base_sha256": "810c8eddf624b50fc530a6224673d0f03a9bb397096155dbd453fba4898a5b65"
+    },
+    {
+      "path": "lib/modules/qcom-pon.ko",
+      "reference_base_sha256": "62bfea72b3cbb6840c2ec0edafcb59a5cde55c624a9ac5df9adf2ef7729f870a"
+    },
+    {
+      "path": "lib/modules/qcom-reboot-reason.ko",
+      "payload_sha256": "0a9c3526b3d6eb46d2d856a544d76a3bf9a9eead3c5db53064593bc0a53e728b",
+      "reference_base_sha256": "2e601c06f6defe108beea65d825484e69dd69d83b3a209ad9b5a247171727e44"
+    },
+    {
+      "path": "lib/modules/qcom-rng.ko",
+      "payload_sha256": "654f67cb56fe71eace7d739fa540c02ebba095082f828e8bd9729072f631ca9a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-scm.ko",
+      "payload_sha256": "f0e73f7dc05ec92a04a285c68c82399031e413be8f879ab481d0fc23672c9112",
+      "reference_base_sha256": "56d20fc07864dd1350be3796b4334c81e71db9e3c4db14fdc86918dda3c7a836"
+    },
+    {
+      "path": "lib/modules/qcom-spmi-adc5.ko",
+      "reference_base_sha256": "90be4c958deeeaffb3368fb766c94fff244b3cc8741c9ccb35cf43db868b833d"
+    },
+    {
+      "path": "lib/modules/qcom-spmi-pmic.ko",
+      "payload_sha256": "50ffe941e6c08ab7b4ef4c8239ab94da93b2395103b12972ae1d2f7627fc2c66",
+      "reference_base_sha256": "9ffe1cc07b44eb1e6c5482e236126ff780cc3e5369da7489db931f0be5966531"
+    },
+    {
+      "path": "lib/modules/qcom-spmi-temp-alarm.ko",
+      "reference_base_sha256": "5d0a8c2a342de74007408f62b99a3a74ca82618e110f4f36b453a0d9b218e129"
+    },
+    {
+      "path": "lib/modules/qcom-vadc-common.ko",
+      "reference_base_sha256": "e7b7cca3a9f1eb8bf64222f6c16823e90feeb7d3d79fc367050fcb9dd5eacf64"
+    },
+    {
+      "path": "lib/modules/qcom_aoss.ko",
+      "payload_sha256": "7339be8459dfd1dda12a7580607a142bfea9f05b290f512e9c0eb02e76a0da82",
+      "reference_base_sha256": "5f5bd78a717e53deb1cdf7acc2e40512da229bcad25e296aab4b7fea358521ea"
+    },
+    {
+      "path": "lib/modules/qcom_cpu_vendor_hooks.ko",
+      "payload_sha256": "1b147d054400d1161236ca7259fa2cd2ec644bd2287dac20a2281e1ff609e58e",
+      "reference_base_sha256": "9e29e67ec05f7bfe50c52d4c03120ffbb6bd9ef246ce4d9a88cae9d5fb1276bc"
+    },
+    {
+      "path": "lib/modules/qcom_cpucp.ko",
+      "payload_sha256": "3b23cd0ebf7bc49c9ee25e9e51c1a038421c9e9bf5488e55d83342b43204aafe",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_cpuss_sleep_stats.ko",
+      "reference_base_sha256": "cf72bf2587602478ec98c845187725501e512a3c78fc9e3e9b53c52b87c0a7c8"
+    },
+    {
+      "path": "lib/modules/qcom_dma_heaps.ko",
+      "payload_sha256": "a4dd101f9a8a53ace548f33e7e1b595ec4c5849377ec174c333d564eedfaad25",
+      "reference_base_sha256": "eef171bfe3115c474b73cd83fd48f883fd624f1292097637790870723ede5219"
+    },
+    {
+      "path": "lib/modules/qcom_edac.ko",
+      "reference_base_sha256": "04dd6f421c095e5338d6894eb48b1bcbfc1fff2f80083d6f0d2f9e1a8874bf00"
+    },
+    {
+      "path": "lib/modules/qcom_esoc.ko",
+      "reference_base_sha256": "f462e02af5ab059d0a37d539b70f8101dcc22b38644a516e3d4acfea8b6ca13d"
+    },
+    {
+      "path": "lib/modules/qcom_gic_intr_routing.ko",
+      "reference_base_sha256": "92b9fdc3afb3db79edbb7fc1f42e67a3803beb964fa94dcba235cfe87dd219fb"
+    },
+    {
+      "path": "lib/modules/qcom_glink.ko",
+      "reference_base_sha256": "03196dc94717922fc1c09b1ef9a6c90425fc9c2dcd7cf581d3959317aa727f0c"
+    },
+    {
+      "path": "lib/modules/qcom_glink_smem.ko",
+      "reference_base_sha256": "4113c35607f9ae018a5667298f3ae80d5ea09dd29380069b0308fca37a2670d4"
+    },
+    {
+      "path": "lib/modules/qcom_hwspinlock.ko",
+      "payload_sha256": "f2e0f14d3ee2381041ee6510f467fafae011c6ba71709d9bd802466c04ebe64b",
+      "reference_base_sha256": "09926def15b6d041caf04004344786ba0aa42c5a22beb25cc4e31abb91c38c58"
+    },
+    {
+      "path": "lib/modules/qcom_ice.ko",
+      "payload_sha256": "da4a7c7ee2229d327744d88c0d958053a945e77187cb1bcb03c94601c3fce95b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_iommu_debug.ko",
+      "reference_base_sha256": "5f83f2bc968ecde708f76f02514e258e26dd841c6cad8a97279b1a7d362bc8ea"
+    },
+    {
+      "path": "lib/modules/qcom_iommu_util.ko",
+      "payload_sha256": "670b78f13a48b63c4f74e7a774839428659c95e8b5f96f1cd01904b3b7edb102",
+      "reference_base_sha256": "5c50090280e82bd1fe76e01923cfe93e734973eb426fc974c1ff6143794cdfcb"
+    },
+    {
+      "path": "lib/modules/qcom_ipc_lite.ko",
+      "reference_base_sha256": "8375949e2242a7b2fd5f479b08c33d5c4e13a2ad268278eb148532a3a7a03ec2"
+    },
+    {
+      "path": "lib/modules/qcom_ipc_logging.ko",
+      "payload_sha256": "d04845a1b3c09ac5911c626236504d34c2c104a00a8565e3e7dcccb36d50112d",
+      "reference_base_sha256": "5351a24627ea0ace864ac06dc88c6b78ccd99e677b6059217d8a9e23fb560765"
+    },
+    {
+      "path": "lib/modules/qcom_ipcc.ko",
+      "reference_base_sha256": "d76bc0e75fd00f6edc38366684887d6345d17ffefb050a7a29026637f8e69421"
+    },
+    {
+      "path": "lib/modules/qcom_llcc_pmu.ko",
+      "payload_sha256": "c70d643549307d027024bd0e1be6acf702577ae7f3d996863666451ba7c1245d",
+      "reference_base_sha256": "dbc55b6f349918f29d841d5087dfada51d717d35d2b96fa2328927116d6266b0"
+    },
+    {
+      "path": "lib/modules/qcom_logbuf_vendor_hooks.ko",
+      "reference_base_sha256": "e273a0117bedf3dca798214c2b177eaf528e9992a9c4bfd15897443632127ed7"
+    },
+    {
+      "path": "lib/modules/qcom_lpm.ko",
+      "reference_base_sha256": "81fffcb2571cb5d5d330dc154123ef5f0aca525d6d80873e4649941e335e27df"
+    },
+    {
+      "path": "lib/modules/qcom_pil_info.ko",
+      "reference_base_sha256": "4e332155149e58c1da8af6c1b06960c562b77df12c0ac07237d4ab938c141cff"
+    },
+    {
+      "path": "lib/modules/qcom_pm8008-regulator.ko",
+      "reference_base_sha256": "c2d807adbbb71cb0f5d0cb8dfb7b82517da19a0c11ce7f266bfd7cd5858dfb8d"
+    },
+    {
+      "path": "lib/modules/qcom_q6v5.ko",
+      "reference_base_sha256": "73575255fd36414682e51c5f408d0a8e6bd62ae8b7b0d06a4fbe82433c626880"
+    },
+    {
+      "path": "lib/modules/qcom_q6v5_pas.ko",
+      "reference_base_sha256": "3311d6086fa207d3683073340ed3d07416c9c1d15ac74470f5e42949c1569ae8"
+    },
+    {
+      "path": "lib/modules/qcom_ramdump.ko",
+      "reference_base_sha256": "342f15bcce3ebec48c85d4315fdfd801808cb04c96bf6439d188e61f038d86e9"
+    },
+    {
+      "path": "lib/modules/qcom_rimps.ko",
+      "reference_base_sha256": "ca23df02f8a77dba9007b036ef2cb8d8d76a67c078e7e3e3cc0902ca424883bc"
+    },
+    {
+      "path": "lib/modules/qcom_rpmh.ko",
+      "payload_sha256": "b5f4ec0af0d144253d9232e918a731630a6ca0c15912ec0479300cfdcb77117a",
+      "reference_base_sha256": "d8a63ac3240fb2367429894c44626eca9c73390d9011e10b180ab74bfa4f2ecf"
+    },
+    {
+      "path": "lib/modules/qcom_smd.ko",
+      "reference_base_sha256": "899e74f2624315890d6dc6eab25a3a73a734f2c40f8eb35b93045412b0639b53"
+    },
+    {
+      "path": "lib/modules/qcom_soc_wdt.ko",
+      "reference_base_sha256": "14ce56c2b2b2be073487b4c89bea4d2058b99e80b08615b6d74c2ccfc492e21f"
+    },
+    {
+      "path": "lib/modules/qcom_sync_file.ko",
+      "reference_base_sha256": "4ec9ef2ed2d41ca556022385b35f6c64ba4209f0c512a611b40d5f3825029fd5"
+    },
+    {
+      "path": "lib/modules/qcom_sysmon.ko",
+      "reference_base_sha256": "e3b484a21406f62e88199e71fa5c4d12f08d87a1b94ca56e78f738ef60647d3b"
+    },
+    {
+      "path": "lib/modules/qcom_tsens.ko",
+      "payload_sha256": "2858a80fb54b2b8558d9da841bd06153fb3d471b99d066e0dcd3b30e01425fef",
+      "reference_base_sha256": "4a00616dca5e0e44d897a99a2c19ea40cdc2b5c9e73fc161f736e48dba4e9a8b"
+    },
+    {
+      "path": "lib/modules/qcom_wdt_core.ko",
+      "payload_sha256": "ea42c4d7dd9689895968979b49e78d8ad57f7b5bd995e8921ad02c703b5fe111",
+      "reference_base_sha256": "0980a0f21667019da479dab0a4e8893f78ac6ac7e21a49df00617cb0937cc1e0"
+    },
+    {
+      "path": "lib/modules/qdss_bridge.ko",
+      "reference_base_sha256": "43e8d3e5d6bd2983acfad8fcb7a876dc94919d305597fea010ae6e40d1d9bafc"
+    },
+    {
+      "path": "lib/modules/qfprom-sys.ko",
+      "reference_base_sha256": "5a3894dadfa79e37b4e52ee95903fbc30b1e177f4a261a627e2d38ec31398a9e"
+    },
+    {
+      "path": "lib/modules/qmi_helpers.ko",
+      "reference_base_sha256": "6d6bf0111a4c829f00f739e2891b1ebffdda3bedb9db37393e11bb88e4223cab"
+    },
+    {
+      "path": "lib/modules/qnoc-diwali.ko",
+      "reference_base_sha256": "9775f9084eaa30103adfb8d67684b6b04ac196fcb77a939f053f91740631d40a"
+    },
+    {
+      "path": "lib/modules/qnoc-parrot.ko",
+      "reference_base_sha256": "054ebf37311b1f74a1ef15bb8fd21045574268f9ff9dc98f07a041e2df09cf52"
+    },
+    {
+      "path": "lib/modules/qnoc-qos.ko",
+      "payload_sha256": "abca127892e1a0f545da8aaa6da3c580fccbaba16236eecb9ae3494c52b2d4fb",
+      "reference_base_sha256": "344cf9c3616f18c08820813d4e2f19c778671b274d30c452d38fab5638ab2a12"
+    },
+    {
+      "path": "lib/modules/qnoc-waipio.ko",
+      "payload_sha256": "c7666d74c7b90ad2061534df866a55b325294e8ce7a2419b9e06f68e6d94f554",
+      "reference_base_sha256": "29be07aa7902c7eb107b16689875972895cfb0d6b9188257c94b7343e5dc6a39"
+    },
+    {
+      "path": "lib/modules/qpnp-amoled-regulator.ko",
+      "reference_base_sha256": "98092b888ad6eb96fbc1d4e10a78883524cdea2d0daa72b59b295aa586720f55"
+    },
+    {
+      "path": "lib/modules/qpnp-pbs.ko",
+      "reference_base_sha256": "8ebdb6371fb5215af341823047eb8abf3da28eb36ab1580cc7ba3ab86be33e43"
+    },
+    {
+      "path": "lib/modules/qrtr-gunyah.ko",
+      "reference_base_sha256": "a38e1c85afa99efdffeefe87fa4b96ac2b85a6b911abae822434fb7fd242aaad"
+    },
+    {
+      "path": "lib/modules/qrtr-mhi.ko",
+      "reference_base_sha256": "bf37d33d99606ac95fb8a517b3bc4bf16f24064ca153276c3a9c93ef636d140b"
+    },
+    {
+      "path": "lib/modules/qrtr-smd.ko",
+      "reference_base_sha256": "3979dd67effe77e7cf03d867a8d4e3d57d1c71aa41077425e65f8237b1b87e42"
+    },
+    {
+      "path": "lib/modules/qrtr.ko",
+      "payload_sha256": "41a84aba438d18c2d4ec92f9e5935cbac65a1cd2814c8458ac16693925b24741",
+      "reference_base_sha256": "439b1f0f0060bfdbf968f8ea6ccb7e7d3982926d97875aba6b61a6d6d74a9b2b"
+    },
+    {
+      "path": "lib/modules/qsee_ipc_irq_bridge.ko",
+      "reference_base_sha256": "abf4744088128abe6cd07e7446af63e707815c21d49b63e8bf271159fc853461"
+    },
+    {
+      "path": "lib/modules/qseecom-mod.ko",
+      "reference_base_sha256": "1e863dee51fb69fcea86f62119cec0089ef7922b1ccd5c69da1a0f041f621acc"
+    },
+    {
+      "path": "lib/modules/qti-adc-tm.ko",
+      "reference_base_sha256": "7c1b0590381221671dc410b44b8e94e4bf8e5f11b27e036d6b193bf93c006547"
+    },
+    {
+      "path": "lib/modules/qti-fixed-regulator.ko",
+      "payload_sha256": "9bf67e0206c9d8695bf1f724f2310b552781b38bd24f990e0381ece2f66f05cb",
+      "reference_base_sha256": "499c22583f196b9d432b460bc12d523d6073abd59e2a12630502aa03e4194460"
+    },
+    {
+      "path": "lib/modules/qti-regmap-debugfs.ko",
+      "payload_sha256": "67d058bc359492ffaf89ac9ea62c5fc8a99b28ef36ee58b513b2a16eb9ed3c96",
+      "reference_base_sha256": "cc6fa70c8bc2a917d6babc7d68d85e29d52061e3ebba80788e8561a2db4cda42"
+    },
+    {
+      "path": "lib/modules/qti_amoled_ecm.ko",
+      "reference_base_sha256": "c536ce8e5727fa7e5d738780e3f7d67443fd652a243b8fff0cf1e5a514ac0986"
+    },
+    {
+      "path": "lib/modules/qti_battery_charger_main.ko",
+      "reference_base_sha256": "f8c8890c6a26ca529ab0b6e546aa22dbb1161d4491b9db50c9ca5c9cda0f4d70"
+    },
+    {
+      "path": "lib/modules/qti_battery_debug.ko",
+      "reference_base_sha256": "4de5507bd2cc1c5fe1db060c64d3dc801a7e323a5e279d8df80202cbb8b0d3a7"
+    },
+    {
+      "path": "lib/modules/qti_cpufreq_cdev.ko",
+      "reference_base_sha256": "55cabea681b9ed122d5dccd815b7d3104588096c9ec36a4f3c79ee93933b67f2"
+    },
+    {
+      "path": "lib/modules/qti_devfreq_cdev.ko",
+      "reference_base_sha256": "539041e8ba5ccd57db71ab42a51726c454fdfd80d8f8ca75e04365c63c88cdf8"
+    },
+    {
+      "path": "lib/modules/qti_qmi_cdev.ko",
+      "reference_base_sha256": "8ed3ad11584fc9fecb7d94617007fbb3c440d153236eed6b2730612fb11e7361"
+    },
+    {
+      "path": "lib/modules/qti_qmi_sensor_v2.ko",
+      "reference_base_sha256": "d8596fac847143a4b823cf8733f5d3e9f8e23d3a21ec68c7331b42bf9805a1d5"
+    },
+    {
+      "path": "lib/modules/qti_userspace_cdev.ko",
+      "reference_base_sha256": "0091459f381eb6ac10b574d30a626c5f3e112e193a167bdd3b82ead42bd3e011"
+    },
+    {
+      "path": "lib/modules/radio-i2c-rtc6226-qca.ko",
+      "reference_base_sha256": "e838b2d345353e90a8d5ead662fcb1cea96c93cf8cce448ac5e6aad886ae2db4"
+    },
+    {
+      "path": "lib/modules/rdbg.ko",
+      "reference_base_sha256": "0a3f597f285228a3632b3f59a85ced5856ab9c36a19b09a664361f7f83b8548e"
+    },
+    {
+      "path": "lib/modules/reboot-mode.ko",
+      "payload_sha256": "8ac11123193fadf09b34f892e6d66fe73b03174b955c6f65af72564aa9985baa",
+      "reference_base_sha256": "bb4a2e2a4a50ba59333b408bd3139ef06c27f431b07531e5e229baa45a17bd99"
+    },
+    {
+      "path": "lib/modules/redriver.ko",
+      "reference_base_sha256": "00b893813c467e60c339fff5523bb1a7bc00d7b73fed5e2a62d918cdfd775631"
+    },
+    {
+      "path": "lib/modules/regmap-spmi.ko",
+      "reference_base_sha256": "72ccc942d3cbb7f429239fc19d929fabeaef9408f994d4b53857249ba9efd8d7"
+    },
+    {
+      "path": "lib/modules/repeater-i2c-eusb2.ko",
+      "reference_base_sha256": "67a519c54fbab3ec6322edecdfc24999d6e19028e289a5a2dd5648f34b00d2d7"
+    },
+    {
+      "path": "lib/modules/repeater.ko",
+      "reference_base_sha256": "9989d2fd64c5e4c8e812147e4ccd0006f37fb993d35877e1f590780864925b72"
+    },
+    {
+      "path": "lib/modules/rfkill.ko",
+      "payload_sha256": "1c1bfaa91274e41b3322b8afc2050b0b33b3309b13cf67151dfdf35034869a6c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/rimps_log.ko",
+      "reference_base_sha256": "df0f75ee9955c8b3eb9378d7bc9e16555f42e4fb885761e74158727bf0dc958d"
+    },
+    {
+      "path": "lib/modules/rpmh-regulator.ko",
+      "payload_sha256": "5ba8e572751a91d1d5eeac5dbee52312da26bdad01b58ed9a15b0a75ba7e53f6",
+      "reference_base_sha256": "370423431877e953602ff615a59fde941405bb0df51c5b212ac67855e07c2ace"
+    },
+    {
+      "path": "lib/modules/rproc_qcom_common.ko",
+      "reference_base_sha256": "773935189be9ab23325d38ff6dde2575310802b5c5dd2bd513af4564190c7647"
+    },
+    {
+      "path": "lib/modules/rq_stats.ko",
+      "reference_base_sha256": "7252ebe2540a30e6cba23b98e05dcd1569bc6f0c1eff3434de28a3c2bcb08ed9"
+    },
+    {
+      "path": "lib/modules/rtc-pm8xxx.ko",
+      "payload_sha256": "ed646e0ef193444905bb82ac6a532294a15612cc58a7529b87d0c21f036d4af3",
+      "reference_base_sha256": "6b857adc9cbeac774625882708f2d65a602f65bc26942007ae6760cf699f4911"
+    },
+    {
+      "path": "lib/modules/sched-walt.ko",
+      "payload_sha256": "5168441b9cdfe67bccf1a9d62159a26fff2f61b458c1f2284f5cf2cf304444d2",
+      "reference_base_sha256": "4a58dbd012c049164963456fcc2452124ede426d0c44c8bf5c8d5219fc7907b2"
+    },
+    {
+      "path": "lib/modules/sdhci-msm.ko",
+      "reference_base_sha256": "ad30c0f24dcf7de3252ed5ddf19aadb03471a92acee2def5e5ca18fb01268f44"
+    },
+    {
+      "path": "lib/modules/sdpm_clk.ko",
+      "reference_base_sha256": "626968a23d1d6ff826324254359a47988b70bab3cfa367fdbf95f795f59073d9"
+    },
+    {
+      "path": "lib/modules/secure_buffer.ko",
+      "payload_sha256": "098dee9dcdba2d8d16f91bc7f663311b974e09fa5e358dc40b4e9f74c281b608",
+      "reference_base_sha256": "4cdc7b5180cef0c15abf6096272daaaa82a3f42ecf0230c649684c97363619e7"
+    },
+    {
+      "path": "lib/modules/sensors_ssc.ko",
+      "reference_base_sha256": "6d87dbca8e51f32e840b182ae8ad1dd5565233ce26e32e358166bda68a188546"
+    },
+    {
+      "path": "lib/modules/sg.ko",
+      "reference_base_sha256": "005773ae7cf82af2fc138c99ce6e45d2d96431dad437dcf24a1ae2bab0a57107"
+    },
+    {
+      "path": "lib/modules/shared_rail_scmi.ko",
+      "reference_base_sha256": "dbbfe88974a0687d092e49a06e20ecea891371fa6f7cc7ce0e64ea7f96b4fc82"
+    },
+    {
+      "path": "lib/modules/shared_rail_vendor.ko",
+      "reference_base_sha256": "bfe30be57163b2ff445cd57e73811a096351993cea24bcc38b1c0a4b1a595c75"
+    },
+    {
+      "path": "lib/modules/slim-qcom-ngd-ctrl.ko",
+      "reference_base_sha256": "37b042b6c161b49174ce6749b491c673f3bfa7f7cb493948e53e4c1efefa2db1"
+    },
+    {
+      "path": "lib/modules/slimbus.ko",
+      "reference_base_sha256": "579566fef7207595418dc4dc96bbf1920e66d958843d207699f5232e848d53d3"
+    },
+    {
+      "path": "lib/modules/smcinvoke_mod.ko",
+      "reference_base_sha256": "58c230b912768bdb4ca7c6e7f47da23c1548b984a331f726413cfbef74a01c1c"
+    },
+    {
+      "path": "lib/modules/smem.ko",
+      "payload_sha256": "9364e3b4c97830d5de953b2ae73ff4e33c33d405e0bb4ef84658daf3676059ae",
+      "reference_base_sha256": "4ddf05aeb9016a32e61819dc309d08d93a929aefb8e9c02d8bfdf7ac2378d84f"
+    },
+    {
+      "path": "lib/modules/smp2p.ko",
+      "reference_base_sha256": "4f88ce489942136f38d45e1b8ecc7a69adc7849d0cb3566c413b694cc3fe4495"
+    },
+    {
+      "path": "lib/modules/smp2p_sleepstate.ko",
+      "reference_base_sha256": "32dbb659ebecd8ca486e07c195f824fd1f8d6186019d67f4005a50315162d7a0"
+    },
+    {
+      "path": "lib/modules/snd-usb-audio-qmi.ko",
+      "reference_base_sha256": "7632bf187038fa4dc469d8eb0a254d1de597aef04ee7eca9a4a9c3f54c80ab43"
+    },
+    {
+      "path": "lib/modules/soc_sleep_stats.ko",
+      "reference_base_sha256": "c033946a9e5cfab31f5b1fc708d9a5eb0a010e785bb462f14cb5558085d53893"
+    },
+    {
+      "path": "lib/modules/socinfo.ko",
+      "payload_sha256": "cc9a88d0538a32d301a11d7f0380d04c13885c1d11ce7754094637ed95f88b33",
+      "reference_base_sha256": "a4a893c86d0f1d249bfd01be9da5312d7e3fec742df081ff093d01a8b3696112"
+    },
+    {
+      "path": "lib/modules/spi-msm-geni.ko",
+      "reference_base_sha256": "8766e9038c69aad97106bd364d0e67a7a3834a1e4170b1ee39865c1cf104b82b"
+    },
+    {
+      "path": "lib/modules/spmi-glink-debug.ko",
+      "reference_base_sha256": "5dca0eb1c9231366f72b8e5e5b3c7725322c95274897b836268f3144c1006941"
+    },
+    {
+      "path": "lib/modules/spmi-pmic-arb-debug.ko",
+      "reference_base_sha256": "a2c737a37b207d5d1ebc45193093d0c079cd08253c92678f229651b2a9a33713"
+    },
+    {
+      "path": "lib/modules/spmi-pmic-arb.ko",
+      "payload_sha256": "999f8cfbda429de350ffb9cfd77aff80d0b45d5042d681963318259534536b1d",
+      "reference_base_sha256": "13c0bc5ccfd139cf385de738acd991e0d5e8e31e4476d81a40308e5147012e4b"
+    },
+    {
+      "path": "lib/modules/sps_drv.ko",
+      "reference_base_sha256": "73a5e70ee5492ceb40137d4382f06bdc5bfba11d5d86ddc8a2b93fc937259db4"
+    },
+    {
+      "path": "lib/modules/stm_console.ko",
+      "reference_base_sha256": "b89ec3b1833e3b01fe1fa645b3cb1c39dc4e1c8a8d14049e8bf4f6e012513bc9"
+    },
+    {
+      "path": "lib/modules/stm_core.ko",
+      "reference_base_sha256": "8a7d4ba1237d97df6ef5b5c63ce12095d4bf325a173ba4a812449629b07389f8"
+    },
+    {
+      "path": "lib/modules/stm_ftrace.ko",
+      "reference_base_sha256": "1d0068e10b43463d037170d353c8c1dc65269c4dcc5560183c574ef879632b96"
+    },
+    {
+      "path": "lib/modules/stm_p_basic.ko",
+      "reference_base_sha256": "06e45c9805eedf0a59a109237e1f9d49d4ba6548f58bb054295c44431eeebcfb"
+    },
+    {
+      "path": "lib/modules/stm_p_ost.ko",
+      "reference_base_sha256": "bf7a06993765532380deb098b6c227e313280ff080b744bf46f9ab12ab99650b"
+    },
+    {
+      "path": "lib/modules/stub-regulator.ko",
+      "payload_sha256": "661906b12ca0317893543327bc8129a315ffd36927e49f1332984fb3a6c7db48",
+      "reference_base_sha256": "da4aef077094a0c86cceca1cdb6a50a9c3dbcc9af2788a5e8bfd0633c9fc102b"
+    },
+    {
+      "path": "lib/modules/subsystem_sleep_stats.ko",
+      "reference_base_sha256": "589301aa58774a4a3198d3440c9e0fea8cce407c676bf0cda2cbb408aee7e4d1"
+    },
+    {
+      "path": "lib/modules/swinfo.ko",
+      "reference_base_sha256": "b6ce8cc984263d3933c8cc1103c96d97e019756da992b320c8c948fd42221de0"
+    },
+    {
+      "path": "lib/modules/synaptics_dsx.ko",
+      "reference_base_sha256": "4c8ba2b0684fe16a3100ac391b03537746feb77eba9e9676bf873346c8426aba"
+    },
+    {
+      "path": "lib/modules/synx-driver.ko",
+      "reference_base_sha256": "96093359be58acd546f18fdd9b2365dc75618783b4253009fe3692dc101771e7"
+    },
+    {
+      "path": "lib/modules/sys_pm_vx.ko",
+      "reference_base_sha256": "8486a113213b207cbd61c4f4f31e1c2dc70ccf07d5d73baf6a5f46a780a567fb"
+    },
+    {
+      "path": "lib/modules/sysmon_subsystem_stats.ko",
+      "reference_base_sha256": "3d50ec1dba737da942731b9e199288eb249aec2c466d2a4427da9c92a635e075"
+    },
+    {
+      "path": "lib/modules/thermal_pause.ko",
+      "payload_sha256": "f48de72e3ba36ec5ecc5af9d84f165719bf26db23dc81d16df4c6dc98208f40a",
+      "reference_base_sha256": "e5969dd3df18b95b8aa0acd684e3bcc076406f5413184492028bc17ae93657c2"
+    },
+    {
+      "path": "lib/modules/tmecom-intf.ko",
+      "payload_sha256": "5c2fb26092e2fe2a84db340227aee76b2a00a8fda27dffe4ec0758f2e9867c0a",
+      "reference_base_sha256": "327807a08798028ab60077e604d0ab0b38c909fc6112e748f7721cd483003bca"
+    },
+    {
+      "path": "lib/modules/tz_log.ko",
+      "reference_base_sha256": "af0d4457c241594053f418aadd9d76b04693069faddfc1b05aba2cd84691d050"
+    },
+    {
+      "path": "lib/modules/ucsi_glink.ko",
+      "reference_base_sha256": "57207fafe4d79bb335306284e47239875cd49818adc58b5c54f78c9dbdd1e66d"
+    },
+    {
+      "path": "lib/modules/ufs-qcom.ko",
+      "payload_sha256": "b524520136aff060cbe9f3f26515f578804594a9abddb5c07193bf24cbfabc1c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ufs_qcom.ko",
+      "reference_base_sha256": "24695d623129ec99c7694574e6452cabce980ed1b8c8cd7852979e52c4aab5a6"
+    },
+    {
+      "path": "lib/modules/ufshcd-crypto-qti.ko",
+      "payload_sha256": "6a8fc672a94c5c1e303a509e570aaca6a57a49ac8fdf2aea5a638a5c63997598",
+      "reference_base_sha256": "6c3bd675be9983137621f0fbdcf14aacd30eb8867728c89f4ad5ccaf690fb781"
+    },
+    {
+      "path": "lib/modules/usb_bam.ko",
+      "reference_base_sha256": "53023728559c2419edbd6e82fd47e6e37fdf0cdfd362864cd25ff5d16696d841"
+    },
+    {
+      "path": "lib/modules/usb_f_ccid.ko",
+      "reference_base_sha256": "0342ab308ee866ef25a0afd5a330064806129a479c5334a38d28154c1282ea96"
+    },
+    {
+      "path": "lib/modules/usb_f_cdev.ko",
+      "reference_base_sha256": "3c48fbcd4fcec85795a3d47b3f988189e9b405911115f71ad8cd7cdfc1e79b0c"
+    },
+    {
+      "path": "lib/modules/usb_f_diag.ko",
+      "reference_base_sha256": "3c6d05b0fe3eba40f7cd18b41455511a1f69cc6ca34acbe1b8b2e62aea6afae3"
+    },
+    {
+      "path": "lib/modules/usb_f_gsi.ko",
+      "reference_base_sha256": "a79bcd7a7b82c5e38c4c22b5b45d5c3e28c39a5eba0f4e8877cbdde018912483"
+    },
+    {
+      "path": "lib/modules/usb_f_qdss.ko",
+      "reference_base_sha256": "b5e40c18a21fedb56e770b04e1d2207cbd14189de829dd415f82cf4856bd8dcf"
+    },
+    {
+      "path": "lib/modules/videocc-diwali.ko",
+      "reference_base_sha256": "728b5590eeee1a7aa1225276a1c088ef7c4ee0ae9ae6de2d6c68089be7cfa85b"
+    },
+    {
+      "path": "lib/modules/videocc-waipio.ko",
+      "reference_base_sha256": "d39c1bbf1dc519d81df17b51a0cc1ac20cbc7a7741af86834d613ff68ec54625"
+    },
+    {
+      "path": "lib/modules/wlan_firmware_service.ko",
+      "reference_base_sha256": "50e4da268e8827c591fe92a828768ccfbb36a2e605dfefa5cb45d871adf25c36"
+    },
+    {
+      "path": "lib/modules/xiaomifp.ko",
+      "reference_base_sha256": "d5fb54b18c951de8b4f6772e2a9916832d2a990b1304fe98a0ea013a0276b5b9"
+    },
+    {
+      "path": "lib/modules/xlogchar.ko",
+      "reference_base_sha256": "a25c56dd397a73c9042b150791d1e5e59d77d934812425b3abce3e91fa941eb2"
+    },
+    {
+      "path": "lib/modules/zram.ko",
+      "reference_base_sha256": "61d68d1f82aaed39098357359f253fc612b37e81684ee75a96af66fdd4a03944"
+    },
+    {
+      "path": "lib/modules/zsmalloc.ko",
+      "reference_base_sha256": "df8b0c667acc52c884f1e3cdf33c6721a0a7dbbe8f8dbcf5cf307a8bb53a15af"
+    }
+  ],
+  "vendor_dlkm": [
+    {
+      "path": "lib/modules/6lowpan.ko",
+      "payload_sha256": "4525a881e76f26d96feff0e06fa2f07ce3f427dd042ebcadad95f1398c1941ff",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/8021q.ko",
+      "payload_sha256": "b9184dd93ed4b4b049627c1c7d578db3f6f14f18a89251817649b07bb9d65cbb",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/9pnet.ko",
+      "payload_sha256": "dd5fa3127d5cde0cfa5357643b74814657d74ff5a40b546290f197c40ed7356d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/9pnet_fd.ko",
+      "payload_sha256": "c44ccbe2546ccabe77b829f709a681681d2dab6f1dc520e644dc8d4126a2684c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/adsp_loader_dlkm.ko",
+      "payload_sha256": "3b6e77fed4c74f4a36f25ecada155d160b3f06849329e1cbb2ec686c67a6cc5a",
+      "reference_base_sha256": "f690fe31068bf57dc16161245fc0c5693cd93611fccb94bba36ace98ec00eea7"
+    },
+    {
+      "path": "lib/modules/adsp_sleepmon.ko",
+      "payload_sha256": "a76f61f1c4943646becff7a77af7c05f4ee497c4d0e3337e98b354446ae4252a",
+      "reference_base_sha256": "4642011e36613fb897b356ebddb1bde6b8f65f16905635555687901efc3e3045"
+    },
+    {
+      "path": "lib/modules/altmode-glink.ko",
+      "payload_sha256": "3fc5ae6ba84c39e0eeaf1d85dbfa8255624e78139d74a042e1741dd4d3f2c348",
+      "reference_base_sha256": "ffb502351a1e662da6da312283973b68b67a501036b805810c040bfeeee8e5d5"
+    },
+    {
+      "path": "lib/modules/aqc111.ko",
+      "payload_sha256": "768dadbdd997b882fed8776c75b53c15fcea33fea26c06e23e61cbf5b9dfb0ca",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/arm_smmu.ko",
+      "payload_sha256": "b5d9ef02545e4a5f883da73c39d30eb33d954fffb1d7d22af73d8e60f16fcfc3",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/asix.ko",
+      "payload_sha256": "9377f5e930d4f63dc923e3270b0da84ee359d747548c060b7a681a7fae8d0a6c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/atmel_mxt_ts.ko",
+      "payload_sha256": "529f73ecbf2e7ce66da6d94592a7ccc37b98fb65c67b9f2c177187bcc56db3c2",
+      "reference_base_sha256": "387221306d9c9f6ea7b704f40d461d26e0eb0cde9bbe17a74686f08fbabdec50"
+    },
+    {
+      "path": "lib/modules/audio_pkt_dlkm.ko",
+      "payload_sha256": "5eb7666dff4c9e221b2796a5755913e425cb3af345fd927c243064f9b6df7dd5",
+      "reference_base_sha256": "6b81df2c8dafe1c55887e4325bd44c053b69a1f9879e65b6cd893815c51c342f"
+    },
+    {
+      "path": "lib/modules/audio_prm_dlkm.ko",
+      "payload_sha256": "c9f0cb3c7a0862ccfe825085d2621cedca3684eef877bb1bb15dbf8b7585888a",
+      "reference_base_sha256": "055582fa5a38555c4609f094865c487d311de003e69ff958738ecf5dfeada486"
+    },
+    {
+      "path": "lib/modules/audpkt_ion_dlkm.ko",
+      "payload_sha256": "ceab76d92defd98e8532094b37472f5ccfdda03876fb100938bdf8fc642451ce",
+      "reference_base_sha256": "0f579a8af25eaa5d666cfe8c95f842e8b6e9860cdc5637bafec20942825fce57"
+    },
+    {
+      "path": "lib/modules/aw862xx_haptic.ko",
+      "payload_sha256": "41715d750cd7bd013bfd60ae8f2ab83a4ffaea0bac502ea4c0d279ded8b14b96",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/aw8697-haptic.ko",
+      "payload_sha256": "04c32497deccb40e932293f2de3568aba8e8c880479267480e1a5fc2a1952841",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/aw882xx_dlkm.ko",
+      "payload_sha256": "20847105ccf4a4852937a256e7be341e95045bb095577551d959bf4789ffe306",
+      "reference_base_sha256": "9c2f055f1dd0f8641a0b17b9f52142d41bfb9bede50ce405a362f68e314106f9"
+    },
+    {
+      "path": "lib/modules/ax88179_178a.ko",
+      "payload_sha256": "0f8128e492c33ca1df1b500985aef7a0de134423e02035e7a91d3d0d41866356",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/bam_dma.ko",
+      "payload_sha256": "d216dc4b45683eb5577773862a50d42016de6982d0ad6e461892b871ee6726b9",
+      "reference_base_sha256": "011a8db9a7ca07a66d5e0ba0ef8fc526561b8327d1a3877ce7c6ec903e8d5bdb"
+    },
+    {
+      "path": "lib/modules/bcl_pmic5.ko",
+      "payload_sha256": "e8d856d651b7609e6a8a007e567d6c20a74c5dafb0d75ce69b8021d43c666783",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/bcl_soc.ko",
+      "payload_sha256": "771e4a2da650d1bfd521f1e6677fb2b10cded314d02215226814fa7f981e7889",
+      "reference_base_sha256": "dc67f0c1a13b8658c7b5bd8bdec7e6816f621ee597bffdfe13ef8001df8d9485"
+    },
+    {
+      "path": "lib/modules/binder_gki.ko",
+      "reference_base_sha256": "219f7354412690561311d0f83e6e69b8bfb475ee2d4d42171267da22549c711b"
+    },
+    {
+      "path": "lib/modules/binder_prio.ko",
+      "reference_base_sha256": "4777223dbc1356d601f2fbeea396ae1587e998c5f35448e042ac54a57a092184"
+    },
+    {
+      "path": "lib/modules/binderinfo.ko",
+      "reference_base_sha256": "327ed047a24b1cf81a09a33566e7e356e48df2ee9fcd4ca7b49ef3e840074624"
+    },
+    {
+      "path": "lib/modules/block2mtd.ko",
+      "payload_sha256": "56bae0cdc5d25ffea7caff479961c77b6b80a5621cc077f0a9597f02faa4c741",
+      "reference_base_sha256": "256757b943cc52a90fa85c24d5b8f17bec428a402a187e2c03ba34ef3b8d2a9e"
+    },
+    {
+      "path": "lib/modules/bluetooth.ko",
+      "payload_sha256": "5855244021aaa1617a008319a8be600599d4ce8f8f7a50147d26d35f35fe0f67",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/boot_stats.ko",
+      "payload_sha256": "0db3982b50057995d3c1e7da5bee50ad5f5d36d84b3a6444600e84531bd93eac",
+      "reference_base_sha256": "93ac62c4f68cee6dfa539c72256c3cdc18202815ac306c2e07160c6a893e2039"
+    },
+    {
+      "path": "lib/modules/bsd_comp.ko",
+      "payload_sha256": "180d86e9651189f962f6229c4d7db89ee151e08ca3caa6a1d7489040342d8c29",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/bt_fm_slim.ko",
+      "payload_sha256": "1939d7babaf2591c9dec63d5924a773ccc4ae27e67a7efed2fe743a6dc52a0ce",
+      "reference_base_sha256": "ad402ed55c716f104612d7f1b96fa794074d10d4f009fb6d9f1817acdb3f07b8"
+    },
+    {
+      "path": "lib/modules/btbcm.ko",
+      "payload_sha256": "28c687182f813b92eccf7d6c5847fd439d4fed75b2956adeb2d2b7a08bb41583",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/btpower.ko",
+      "payload_sha256": "c4a42ae86c9074541615c215ce064fef092e422aef19c9168a9fbeeb3257c1c8",
+      "reference_base_sha256": "8177d4a9cb974dec55c15cd5c4e7f7714cd657c1001aa4c7b4583ba03feb0558"
+    },
+    {
+      "path": "lib/modules/btqca.ko",
+      "payload_sha256": "023ee2b64dc7679cd390c5faa6fd6084d01474abf9e251263a36fc008b8d017b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/btsdio.ko",
+      "payload_sha256": "76728a8671a9ee584aed63d4f74e3f3e100da8e5e0f8f50962214fc7d32b619d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/bwmon.ko",
+      "payload_sha256": "ebd5bb5603fa02f913d7f42eccfb714bdfd58ce41f807c197e6d37789f7fb2ee",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/camcc-diwali.ko",
+      "reference_base_sha256": "648efdbba9f9da7ce3273f64391556053f2b01beda32c8e2b0ba69e530019792"
+    },
+    {
+      "path": "lib/modules/camcc-waipio.ko",
+      "payload_sha256": "07fa2bac754009c45078f1bbb4764e03fae406da9674fbc8d29d0844c4c00c3f",
+      "reference_base_sha256": "92354f4492df349f179f580da93ac897e340173ffe48bd2d7ea826d86a1525a7"
+    },
+    {
+      "path": "lib/modules/camera.ko",
+      "payload_sha256": "a374e887575be524bb3aa31c55ff42a5f63bf18836c79d78878a9d2b97fe1dd6",
+      "reference_base_sha256": "6c8191815ce6849af1a59420339b4158062a5ca04ff561d7586e60ca41a21a13"
+    },
+    {
+      "path": "lib/modules/cameralog.ko",
+      "reference_base_sha256": "9aa6dd37f36e3d14f21746cfb46715a90690d813c3c0cc0f267e60ab6d287928"
+    },
+    {
+      "path": "lib/modules/can-bcm.ko",
+      "payload_sha256": "df57089dcfdc4d8e161f74ab67cbe7090589cf720a0f155a29cc952897295654",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/can-dev.ko",
+      "payload_sha256": "e42cc4a7025fe7011732495d27becc0f3925bdeac23174ea2c60360f839253c9",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/can-gw.ko",
+      "payload_sha256": "7584a37109a0580a77bfd2ed85f6cb3ae3746fe0ca80f7274fa400695a9b2917",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/can-raw.ko",
+      "payload_sha256": "730d3e5249428da1feb0557d4cfc5fb35634ddee2bde503aa3a170274c3a93a1",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/can.ko",
+      "payload_sha256": "34523bd1cd83e56af0ddac30a63d783a57d151848da395ecdaa3ab07676103d8",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cctrng.ko",
+      "payload_sha256": "6f715e8afea54a9ff79f79b9844f222bc8df54eb648e4e9789de51020f21ff41",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cdc-acm.ko",
+      "payload_sha256": "56d1a2dbafc973b83a62bc12d1584ee86d6d15e1d11525a041450462280393c7",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cdc_eem.ko",
+      "payload_sha256": "4c59ca04aeaf05d05383e07540bec1bb81d4db63e2687f4c140829f3e31012f8",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cdc_ether.ko",
+      "payload_sha256": "91efc42abe7f821cd7fdfdd58a25c6a28fc6c239d00b1036ffb54029a287779b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cdc_ncm.ko",
+      "payload_sha256": "d6cd07e03f36dd8fb625b310d77cbb1ccb1774bbb59312150006c9e9d71fa253",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cdsp-loader.ko",
+      "payload_sha256": "1a9a2c00ff4a9b6d0c679233b065bf489ae4f604d6cbd90ad86eb52ad545a008",
+      "reference_base_sha256": "c91830c0e14084fd5cf0f7992b1e951d960c07373b7931592915ba3d0aa96ee2"
+    },
+    {
+      "path": "lib/modules/cdsprm.ko",
+      "payload_sha256": "07d75bc9dffb6b4ac8dc5e0a6303bf1ea5523baa970fb180f3179a694e00afee",
+      "reference_base_sha256": "d94f23a9716fc5e2b4753d14910bdf83f0cac00fab50c666a0ad1d6aae4126d8"
+    },
+    {
+      "path": "lib/modules/cfg80211.ko",
+      "payload_sha256": "a97e3397b755e40cbdbd4dea10c8f74573bb6cf358df658177413752512dbc83",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/charger-ulog-glink.ko",
+      "payload_sha256": "2d80eeff4a477355e1be710c348c1c38feecbf3fff70ccae445c792de3dcae7e",
+      "reference_base_sha256": "c5d5366c90603d050669aeca820846deeab19bb4c37e3a65b9c8ad6b11c01801"
+    },
+    {
+      "path": "lib/modules/chipreg.ko",
+      "payload_sha256": "b99751582ddbc214543eedb5765233a34f1225c5c4535e073374870fa8dfe23e",
+      "reference_base_sha256": "2301c7d1cab5bc5507c66bae61caa9dd459ead7e8684088991efc45eb61036b9"
+    },
+    {
+      "path": "lib/modules/clk-dummy.ko",
+      "payload_sha256": "bda2b8b2b736790d3a3c072fba963d8802443510a3070f706c6c6cd910876451",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/clk-gate_test.ko",
+      "payload_sha256": "9e1338a3e5551474ba3e2e65a1bf2b9e82ebd9a304e95a3ab644f6cb71680df5",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/clk-qcom.ko",
+      "payload_sha256": "4fe52c6695ea670079b9324b3ef4e2b3b41dede3619a6c430ae7bffc31ba6880",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/clk-rpmh.ko",
+      "payload_sha256": "f5604874a1a01e996da5a73365e10e61b72356bad922bd5e84000d7ab5235cac",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/clk_test.ko",
+      "payload_sha256": "9b2afcfceeadda2d053bcb3c04a4c8c3b484d71f32976e7ba0c7054c86ccdb06",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cmd-db.ko",
+      "payload_sha256": "cb6cb19f6606a860e9b15858cedfe83296bbd984a402ace088fed623d98c4615",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cnss2.ko",
+      "payload_sha256": "93318d002996ea47dfeafa0a57095ae99af805c2c5d30dc1011ae224b381e0dc",
+      "reference_base_sha256": "7bc82feda1ab82fd64f101233a04f904ad9d865dea421695bc622ad3dbc412b7"
+    },
+    {
+      "path": "lib/modules/cnss_nl.ko",
+      "payload_sha256": "2107e05ccefcc00eb08798d70a7ad36d959258635ec0eb52252e0f819a067d44",
+      "reference_base_sha256": "b6ddb00e386c0a10589bf2010a430860203fcf27dfaf2ca1f2801a7ef0672d2b"
+    },
+    {
+      "path": "lib/modules/cnss_plat_ipc_qmi_svc.ko",
+      "payload_sha256": "006416bf4a106501456750463d1f2d5bb1afea79c19cc329def48c03eb25503e",
+      "reference_base_sha256": "035a3addbe4d962a61e185f3c058263e4bbba42e288758dcf1c1d928286a4779"
+    },
+    {
+      "path": "lib/modules/cnss_prealloc.ko",
+      "payload_sha256": "f527abfd886fc558491a30b70000c9fdc504fd3783e66fcff8841ec4d1121dd4",
+      "reference_base_sha256": "c7e445bc763db359e2e41656aac6bff182a28b79da2c5d6263c864e40b40668c"
+    },
+    {
+      "path": "lib/modules/cnss_utils.ko",
+      "payload_sha256": "cebb40b661203a2087a28c1b5b1f8a0a7833ddaa56a7b47a9ea03cb427c02118",
+      "reference_base_sha256": "bf0896a980c611a16a428f3714359c1784a04ba015d1a35a5eeff2a0ecb1dd33"
+    },
+    {
+      "path": "lib/modules/core_hang_detect.ko",
+      "payload_sha256": "f19610c15b1bb48ffe2ee92a3650d3fec31199d3e7b77a531a87bd3bdb750768",
+      "reference_base_sha256": "6cd93d3073b5527597b0addf13513f59417266bcd7b07c5feba9a1dd6230b5e9"
+    },
+    {
+      "path": "lib/modules/coresight-csr.ko",
+      "payload_sha256": "59dc3b9e788668936dab86642ac7874547394212906be2be5553ca67936b966a",
+      "reference_base_sha256": "cc76ecddb32f96a9d40829cb1e5b184e7b64e28f61ef8dd0c6f7998558c58d0b"
+    },
+    {
+      "path": "lib/modules/coresight-cti.ko",
+      "payload_sha256": "23f7c2657f6d8e62e6b0ac35a730f45ac125c7e2e6aae4d6c457b2aff9b3b170",
+      "reference_base_sha256": "058fbed9b3180ac1247dcf704de57025027772f158487a2a80c6150fdfd7952e"
+    },
+    {
+      "path": "lib/modules/coresight-dummy.ko",
+      "payload_sha256": "70b2469fef6882e6302a93cfd7dc7593c61ab80717bf284b92dd95bb26a566f2",
+      "reference_base_sha256": "2ff06604381b7db83fe8ac4d0ced7c80da2d77f4474936f0b41e3b45381ba7ed"
+    },
+    {
+      "path": "lib/modules/coresight-funnel.ko",
+      "payload_sha256": "a2455cb0d7a57773fa510e41af5e0dec27437f678c63c2dbdb04d0fa4fdb7874",
+      "reference_base_sha256": "8fbf8556a85456350dc64e6560d940d6a90366a0122216acdeb8b7e9d9718943"
+    },
+    {
+      "path": "lib/modules/coresight-hwevent.ko",
+      "reference_base_sha256": "86aaad292f50c930de1a41a0790f0381b609b6a1586774a4a1d8bdb021ca5661"
+    },
+    {
+      "path": "lib/modules/coresight-remote-etm.ko",
+      "payload_sha256": "f60632d903355491249d2cceee1af12c9a14f443a6d03e870b15eaf423d764cc",
+      "reference_base_sha256": "05280258a054618b94c504745e6bd2a6e83e935062cdadd13716457567f1a5e9"
+    },
+    {
+      "path": "lib/modules/coresight-replicator.ko",
+      "payload_sha256": "23acc68c7617ccfd0f2130aaf9fcd53b4940ababebebbaee57f9fa008a1e5da7",
+      "reference_base_sha256": "5fc1dbac58769529a4b533f84fa3072da780464ef3a502cc6eadf2bda6eb2270"
+    },
+    {
+      "path": "lib/modules/coresight-stm.ko",
+      "payload_sha256": "fa15d9d76b5e8af32d51023673ceb42fc4f455a02bdf1f9eecf34b9e095344ff",
+      "reference_base_sha256": "d5f0ac86a7e4dd8044bcf00249d4e2fd2f6f2e85fa53856c4364231931a9d221"
+    },
+    {
+      "path": "lib/modules/coresight-tgu.ko",
+      "payload_sha256": "b7ee0daaba843eb4d3a58ee7049bf6256757bcb8d66e3b13b2cd8433251d237e",
+      "reference_base_sha256": "d0102d0222aac5fad0701bf72fc1f4878fdc660d31b360bceb2a2ac9cab23279"
+    },
+    {
+      "path": "lib/modules/coresight-tmc-sec.ko",
+      "payload_sha256": "e11a8bf3f087e4c0fe7bb7135dcd9af2a33175d33b876e95a67346d583c7b9f4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/coresight-tmc.ko",
+      "payload_sha256": "2ca4177455db9bf08ec78823fb8711abdcb779fb3e3cc5804cde4f96a4e753c2",
+      "reference_base_sha256": "97c6538621d86227bc4ddc6e147d689fb711cb972285220f61fe4d16a26f1c39"
+    },
+    {
+      "path": "lib/modules/coresight-tpda.ko",
+      "payload_sha256": "f6410fda870b03ac9eff6b119b90a357d26f32172ae643ddb64611548c4d7cb9",
+      "reference_base_sha256": "a9cf06e87aef9f8c6fd7067bdffca4f72f5c52cc817994661a55ea6b9c5b18bc"
+    },
+    {
+      "path": "lib/modules/coresight-tpdm.ko",
+      "payload_sha256": "3b94be7f127821cb76d6d64938faa5b60c9dea906eff855cfd83585d24485b8d",
+      "reference_base_sha256": "2aed9757e3e9b5bb68469a26749cfc70c5ade388e3bc100e8fab1feea7674529"
+    },
+    {
+      "path": "lib/modules/coresight.ko",
+      "payload_sha256": "f579a8a898c0bc17aa8e96c34dcaeee64899028fe812b736a6952b12ea60261f",
+      "reference_base_sha256": "c6343764ba5e0708bdcefa7d50e6429a1179d06d40c2de93f48e23be9c457558"
+    },
+    {
+      "path": "lib/modules/cpq.ko",
+      "reference_base_sha256": "5aaf21840a7c06c55e5b61163152ea40f13946e4b02143c6efb5b970bcae7c5b"
+    },
+    {
+      "path": "lib/modules/cpu_hotplug.ko",
+      "payload_sha256": "88c8f5408f005a4620cb7b95f2b783bd878954d33accc09c9e637f20d1f17683",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cpu_voltage_cooling.ko",
+      "payload_sha256": "fb6e0e3da245b567bfca6d9b6e291cb4377d80bed8ea9d462e7e0ca2f72383e1",
+      "reference_base_sha256": "513925bb2ba83ea952d633243023a4f74f97b645af4048e7c2ae2f7192d49629"
+    },
+    {
+      "path": "lib/modules/cpucp_log.ko",
+      "payload_sha256": "dc1b5205df92703a17d1b72f6a784cf921b8297160bc1ea358c1c4d597c2889a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cqhci.ko",
+      "payload_sha256": "0803c7c241a81e07b9bb000e4ee8c0c87ad7ac36a2642b31dda1ab7c899e280d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cs35l41_dlkm.ko",
+      "payload_sha256": "37eaba3c1b7b4ea8cdfb41a8e66378b76239dfc0c4b5d33eec201d7909d216a3",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/cs35l43_dlkm.ko",
+      "reference_base_sha256": "18ebb4b86e882d349d17bb47da92ceef988ad33d9b3cd44834c5ca59543aa2e7"
+    },
+    {
+      "path": "lib/modules/dcc_v2.ko",
+      "payload_sha256": "18bbd9e008049805c46c0ff84ba8c065f24b69c53b73d7dd889c4eda9aebc0ac",
+      "reference_base_sha256": "70bcae9935d75f543105a6da3c7013804d3d714cb594bd13825ecde7dcddefb8"
+    },
+    {
+      "path": "lib/modules/dcvs_fp.ko",
+      "payload_sha256": "4ca0ff65f9dd4618bbe9d335423e8448fbbc1d61f8fbe32ca07f1707fa400c70",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ddr_cdev.ko",
+      "payload_sha256": "a97bbf75012ced71beb4519256f9a68ea4c7917b90825cd8a1337a9bf890e22c",
+      "reference_base_sha256": "a80ac3fdada8ef9637ae9f18c05bd6d7ff8b0f9dd19f9c9e8ae357853b7141c0"
+    },
+    {
+      "path": "lib/modules/debug-regulator.ko",
+      "payload_sha256": "51896ce24d1d8358d4146eebe50bdfe35c7e08d9854ef8ddb28e658933828a11",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/debug_symbol.ko",
+      "payload_sha256": "43956fa8c92027d9a9d9c4d0fdaaa6df863431a2a8119a58ef57585bd2258159",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/debugcc-diwali.ko",
+      "reference_base_sha256": "1b85054c90232fb3c979047243579fe66b3090086f00cbbaff3b5a21771403dd"
+    },
+    {
+      "path": "lib/modules/debugcc-waipio.ko",
+      "payload_sha256": "28a654f9322f1cb8a8960124fccad9724a378b89a651e123dcbc11cca635f835",
+      "reference_base_sha256": "85e3c3b7ec1dbfc81627dbcb5ef273a1e95b00948bd520fd2ff3adb0af803ac8"
+    },
+    {
+      "path": "lib/modules/dev_addr_lists_test.ko",
+      "payload_sha256": "db4bc5fef98cc9445ce64848e8fe3fa9ad49eb627ed9716e0d81b552549184d9",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/diag.ko",
+      "payload_sha256": "1026260785fb2a42f8e4e95208a08cbb5b748ae375fd095fd1aea1eda23d4e7b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/dispcc-waipio.ko",
+      "payload_sha256": "83675b1fb36d544fb54a564fd8383d3be37da0311a586daef9a51b67588c052d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/drm_display_helper.ko",
+      "payload_sha256": "fb28d88b1976f9d03e6631d080209dec4ce232d3fa7ad5a03bc70c040a8d5ba5",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/drm_dp_aux_bus.ko",
+      "payload_sha256": "889bd08d99b7bbb06f963bc6030cdfa8fbc48c5f1c11cf572b1b1d89e427a4b4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/dwc3-msm.ko",
+      "payload_sha256": "25731158f1e1f0c1b3c45e6894a0ca05a9139bfc1226032e71a43b0834e069ed",
+      "reference_base_sha256": "e7e603d3a2a1b56211b35ea27a734bedd5bbcce092692c30b79be76a248a8b6e"
+    },
+    {
+      "path": "lib/modules/ehset.ko",
+      "payload_sha256": "d9c537b68556050e5514f721ba4e2b45c5876667095cdad1b262f3812c3b9830",
+      "reference_base_sha256": "b3be6aaa9533a131b82174bf8dc1735c90eecd7abf711d58ee67e232bf7d0a4f"
+    },
+    {
+      "path": "lib/modules/ep_pcie_drv.ko",
+      "reference_base_sha256": "df1a8fa20ccd37ab413915d787c6bc75328c99c9ec4cd74bc9b78f798bd9af80"
+    },
+    {
+      "path": "lib/modules/eud.ko",
+      "payload_sha256": "a75867e758dc940ec08d64a13589bbc3882e2681ada0db1ab393d1010ccdba2a",
+      "reference_base_sha256": "c56c34d19c12789a82eddcbd7b00a7e9e9e8e1bf65a3b5db7a1f16e78bc03bfe"
+    },
+    {
+      "path": "lib/modules/ext4-inode-test.ko",
+      "payload_sha256": "e23a5e34a190bf8a1f8f42426272bd146335eb74a2130a18ae35b40c74c1a932",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/f_fs_ipc_log.ko",
+      "payload_sha256": "d79a34d4b76f1fb8918cea3cea46d3b3a167f07a56b195247a668f27e003f56b",
+      "reference_base_sha256": "1de04e9b14080250c7042d893bc8428e7e7eca4b9e603cd97aaa27a012c6b521"
+    },
+    {
+      "path": "lib/modules/fan53555.ko",
+      "payload_sha256": "de277ab62cc2e77f6d580a40dbca8918c26c8c8eb9183683d9284c4bcd4df743",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/fat_test.ko",
+      "payload_sha256": "71518e920c8eede44f9b2a7c5fc3d35ba9df287bc93aebc1edbb844220d8b8d5",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/focaltech_fts.ko",
+      "reference_base_sha256": "be64d16610bbaa0127493dd86e54a61b41a08989e9c73dcd55dfacfee63d4aed"
+    },
+    {
+      "path": "lib/modules/fpc1540.ko",
+      "payload_sha256": "1534212c289c39c234aa1838e0ce695af513f38910457ff627d13f24653bb0d4",
+      "reference_base_sha256": "561d39c75dad6c91e4fb970989f56235d61d103ae7b97ea1ce9e86ac02101550"
+    },
+    {
+      "path": "lib/modules/frpc-adsprpc.ko",
+      "payload_sha256": "6d0b9a8a731a6a1655f7ff2943ef4a30b562f136aca27788b2b180b84ace8d0e",
+      "reference_base_sha256": "28a251ee18c7e42daf99d882578163805fdd1c3bbb0dced217e87a79624f5767"
+    },
+    {
+      "path": "lib/modules/fsa4480-i2c.ko",
+      "payload_sha256": "d3fa52d54739696f39f8280e1536e89896cb07ec92c7979827426dc5e43c108f",
+      "reference_base_sha256": "a375957542574ea7ed47bb84eaba02a708b988762c19bda5bc2a2cf944d9a6a9"
+    },
+    {
+      "path": "lib/modules/ftdi_sio.ko",
+      "payload_sha256": "0b5ed6bb4c651021aad5e8f7b8fde731c3f0db4a6239556ba012c2299c88856a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/fts_touch_spi.ko",
+      "payload_sha256": "0a4547975cf6a5f1ebaf6b1af85eba9c0f459e15590acba1c607641d6fb51a41",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gcc-waipio.ko",
+      "payload_sha256": "be879ebd986211aa85931d2ff99ac9cd7db5cf898bf340859a62ca815cee71d5",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gdsc-regulator.ko",
+      "payload_sha256": "bea5d2745047486aa1956b8331bf48d0d601ca707ffa0ee4bf36a47d7f63b33b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gh_arm_drv.ko",
+      "payload_sha256": "26761da1fbb11e6986b905de45a27e2da3faa188523c2152b771952324c54e3a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gh_ctrl.ko",
+      "payload_sha256": "ea1874ba83574253eea88e6a70c8b18dd8aeaa6da43e9a72056ba83076795c2c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gh_dbl.ko",
+      "payload_sha256": "c7a48e538aae60bb8d81f71397c0478533a8208f427289ee650ecf47a848461c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gh_irq_lend.ko",
+      "payload_sha256": "8732a6a18eea6554c4ff4d0a8ac86fad58e747613abfc7bf6b1c3b933a2e4272",
+      "reference_base_sha256": "d154b3305e135c8d18c4b5728e6a4867a30f4d952bf387d5e5d7386b3858a5a0"
+    },
+    {
+      "path": "lib/modules/gh_mem_notifier.ko",
+      "payload_sha256": "331a95bdbaa4fa6de07935acdb3ce98a8de1615287ae9c9dd18daaab4c69e554",
+      "reference_base_sha256": "f3bfff2bcdec77a203c5f0b761daa56dff6460a20bb1aa44f918360291583640"
+    },
+    {
+      "path": "lib/modules/gh_msgq.ko",
+      "payload_sha256": "d7b98da34fcaab0e6168047ff9e352f403faf9b6d5ce43a3c47deeee69c43cd4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gh_rm_drv.ko",
+      "payload_sha256": "33534b2f1b482f7fd2dce797c050370701027e0e3c9e3eaeaf781f43031435ed",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gh_virt_wdt.ko",
+      "payload_sha256": "1cd9254766a0b876e0c5ba51d485c8272e17ad4eba154c66096b836ad2c51bb7",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gh_virtio_backend.ko",
+      "reference_base_sha256": "19f1a22f10e9b896ec56e3f4299565598ced19aa6495547ab43fe4f2001ba4bf"
+    },
+    {
+      "path": "lib/modules/glink_pkt.ko",
+      "payload_sha256": "5e8d85bb9ff9af5feed3af6d9f426dee99c8d44c0fd5c31b17ecdc50bfc4b51c",
+      "reference_base_sha256": "66db6a808b99d02a13a5f0c27d293839b84e6ae4cd6c2389346bcd9d9993faae"
+    },
+    {
+      "path": "lib/modules/glink_probe.ko",
+      "payload_sha256": "d90778ef080855c855c5e36774bfdf2bde2ca71c679dbd75648d1ab432cf6f8d",
+      "reference_base_sha256": "fc4ca330284f669231a852d33a988dde3977931d3d8968dfd079946d4c65f5c8"
+    },
+    {
+      "path": "lib/modules/goodix_3626.ko",
+      "reference_base_sha256": "64499afe11d14f88e94686785632c8898838f667dc859fe5bd20acdaa988a34a"
+    },
+    {
+      "path": "lib/modules/goodix_core.ko",
+      "reference_base_sha256": "6d13edd73fe7fd0d4ef6c47e31166e8ac6fdc0a5a11b4af34877a1447b48d0c3"
+    },
+    {
+      "path": "lib/modules/goodix_health.ko",
+      "reference_base_sha256": "c38128f3c59e1c709b5d8c909adf58131867efeef34b5add644dbbe32461d53a"
+    },
+    {
+      "path": "lib/modules/goodix_tee.ko",
+      "payload_sha256": "e84f6b9b312f7fa2168d0a68c6fa691679737d9e01b5587f404fcff368d85af4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/goodix_ts.ko",
+      "payload_sha256": "37afe2a8fbac36e2c173f227ffd1daa1a7e9ed6f8a4417c4357ea9bfcb9da6b4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/governor_gpubw_mon.ko",
+      "payload_sha256": "cfcd52d454d84ffb7d33822ffb098f2ba67fc75873baf893c69a528c16726999",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/governor_msm_adreno_tz.ko",
+      "payload_sha256": "7828c4bbc6319fd503baa4d9a000d3a498fa07bf32981e6b3e9614e65d7ef4ab",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gpi.ko",
+      "reference_base_sha256": "e23f8e25faef0639a157bf38b7da57aaf6b65b49b37add5595102369af3f403c"
+    },
+    {
+      "path": "lib/modules/gplaf_scmi.ko",
+      "reference_base_sha256": "ae2c086810a85ef0ee0076ae0bf83da76b8c291fe2818ff0029872efb887e8cb"
+    },
+    {
+      "path": "lib/modules/gplaf_vendor.ko",
+      "reference_base_sha256": "bb6b0d6fe5653fe34580b5ae75787e1ba1642c1632cb8f05208ea0c8283fe7af"
+    },
+    {
+      "path": "lib/modules/gpr_dlkm.ko",
+      "payload_sha256": "04dabc2ac19ce4b7df372b87e39b54c4401f55c2098f43c2529572e2ba1439a5",
+      "reference_base_sha256": "7da631a719631e4cb80061f4611da10fdaadeb8e740e5db779f60f638e99b28b"
+    },
+    {
+      "path": "lib/modules/gpucc-diwali.ko",
+      "reference_base_sha256": "385de9c1225bb8189bd51b34b1dc904a1796b4357701fe8cd22a4cf28e44b3bc"
+    },
+    {
+      "path": "lib/modules/gpucc-waipio.ko",
+      "payload_sha256": "f09661a1c148dc58cd777210f7b49a117be42faa1fdddd9622f4e6a237a52df9",
+      "reference_base_sha256": "537806d8805ec7ce41181aa9c801d4ee8be11326d2ccdc552c775f61e639f913"
+    },
+    {
+      "path": "lib/modules/gsim.ko",
+      "payload_sha256": "a75412d777a8273d18c28e1474fe9c0507169d91eca71b2984e74b4d9c4a3f5e",
+      "reference_base_sha256": "8bf82df6693b55a5996d8267581765d185e973d21e8e1d2cf825c9b133ca750b"
+    },
+    {
+      "path": "lib/modules/guestvm_loader.ko",
+      "reference_base_sha256": "2c766c6c04be1f5bc057120b3625e2769a5f8eb75df6dc5eeb2037c729e88d65"
+    },
+    {
+      "path": "lib/modules/gunyah_loader.ko",
+      "payload_sha256": "14c2448e1eee3bfc0b3f89a1e43d2ca03c1a1e128d49d677fcaaa0dfa70aca33",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/gzvm.ko",
+      "payload_sha256": "fb12918a27a7a5395cef60c130e4c8a0be8c0d66bafad07b39d1a225c5fc3af4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/hardwareinfo.ko",
+      "reference_base_sha256": "20575908425c46b65acade117397ffa97e008b2e8385ef52aceab195e23178e7"
+    },
+    {
+      "path": "lib/modules/hci_uart.ko",
+      "payload_sha256": "88a738e0cf5ef4512e2a6e31a5d7d77eec0766a1a8ef0901120ddf11a73e5bbd",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/hdcp_qseecom.ko",
+      "reference_base_sha256": "35d98e46e6fd916fc352d23f0f288b8b1f80c33d0336b093edff16ee270a27c6"
+    },
+    {
+      "path": "lib/modules/hdcp_qseecom_dlkm.ko",
+      "payload_sha256": "4132c373fdd93febd594f2066d832c4f70c5ab8a73478714550a3ae4a4c68b84",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/hdmi_dlkm.ko",
+      "payload_sha256": "e40f7e0b15600de5193d9f29daa975dc46f9f4497f9195827e6f6c71e5149cbc",
+      "reference_base_sha256": "0b7d6db4b3b7027770db854854e321c4e3e65ce3ab2bce987d58b1b9d5d36c20"
+    },
+    {
+      "path": "lib/modules/heap_mem_ext_v01.ko",
+      "payload_sha256": "86bb1f89724680489dadb3b22cc8b68d4db3ff56364216ac2fd7b88017419fa5",
+      "reference_base_sha256": "95bd9fcc87c89c7a9ec5fe60bef9dafbcdc6e0c1c5210d85ac0051eb35bbe18a"
+    },
+    {
+      "path": "lib/modules/hid-uclogic-test.ko",
+      "payload_sha256": "020f93549aa50af095d0df276582e9027583646dbc4f61fdfb03e17cf8042a1f",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/hidp.ko",
+      "payload_sha256": "ef6769027c3651e6bd86e5161dbe4acbc127ec39bf8a163fac71b8bf6c22670b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/hung_task_enh.ko",
+      "payload_sha256": "65f01aabd49742382be50281c5d9f717418b10d281b3773b869b1884905b4c4b",
+      "reference_base_sha256": "6a2102382b35016389e2b179f18a16f01fc90bd8d2725703f60bc8467534298f"
+    },
+    {
+      "path": "lib/modules/hvc_gunyah.ko",
+      "payload_sha256": "45cd8091a667ee297bcd70f416f4875502dcead69e862a933aa671edfeec2ccf",
+      "reference_base_sha256": "2560d56d08a3a731caae168e5ebf909151ffdc8ceaa5d868273c914f66909337"
+    },
+    {
+      "path": "lib/modules/hwid.ko",
+      "payload_sha256": "e53bf7ba5dd34f29276e477d4d61a0a8b50045e0137f844e7e587d19ecdd8794",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/hwmon.ko",
+      "payload_sha256": "802a0cfc12e3c4d5934595f21afa9509065111a7c2ac028a1b6ce2cf3bf45c16",
+      "reference_base_sha256": "0bb666c2a0ba071e86006769d81028efedea31370712cd0a73e0fd8a2715b1b9"
+    },
+    {
+      "path": "lib/modules/hyp_core_ctl.ko",
+      "reference_base_sha256": "0f144f7725724e5cedb46b69a1beed51229d4b80aa93bb5dd63710961e98def9"
+    },
+    {
+      "path": "lib/modules/i2c-msm-geni.ko",
+      "payload_sha256": "e1fcaedc5fa7926a10c76ccb9a96c539ab0dff799f3622bc5162abce7024da95",
+      "reference_base_sha256": "60bba23d2a8f2be12f03b3c14021d6eb960a12fde4626e816bcb31e5ca566454"
+    },
+    {
+      "path": "lib/modules/i3c-master-msm-geni.ko",
+      "payload_sha256": "f6c8770d082cfb8926ca618c926dc0d3356890403b19f8967a9374353f2fe50e",
+      "reference_base_sha256": "ff823699cf1bf47ac26ca85e496eef9a673031fb848cdcb2616c183997c7c632"
+    },
+    {
+      "path": "lib/modules/icc-bcm-voter.ko",
+      "payload_sha256": "0f82a63c6d6990a4ffa50dd92bf22f96f7187af8ea03d6de0884ced62607a4ec",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/icc-debug.ko",
+      "payload_sha256": "46a4b303bd4fe4611f5b3e729ecdb648468dacfde2a969052c0f6a0e9533f9ea",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/icc-rpmh.ko",
+      "payload_sha256": "753dc5b649c9c77fdf9a9c6b98bab0c6b7c6946d1a5a149ec2f7f20bcfeb1ccc",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/icc-test.ko",
+      "reference_base_sha256": "0264696d86f0830a2a99fbb76f89c125ae36c71f2303e4e81074159742722545"
+    },
+    {
+      "path": "lib/modules/icnss2.ko",
+      "reference_base_sha256": "e5cc6eb1e3c0ce02f294201d401a079da3e9f2e0615e421671d0cf33d0dfe6aa"
+    },
+    {
+      "path": "lib/modules/ieee802154.ko",
+      "payload_sha256": "c4e296a922426641b25d62edff8ca858b194ae875345f36994dac5bc93dd1a5e",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ieee802154_6lowpan.ko",
+      "payload_sha256": "7e98033850ef69870796ebf867449cf7da5e4ec214b20602b0a076c31ebc492a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ieee802154_socket.ko",
+      "payload_sha256": "fb7f356bab7b86acb81d65fbfc47ed9bd24dbca0decd8bd0dd71ebf008c52074",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/iio-test-format.ko",
+      "payload_sha256": "ac33b83084651a88d56eecb62d80bbd679f322544649ba8e6cf1f038e6284510",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/input_test.ko",
+      "payload_sha256": "a7cbcf488ef394148370f3cb93f9f36938e0df9d0f598a5cc10f8a741c6eed5d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/iommu-logger.ko",
+      "payload_sha256": "c8f2f20dc530d860305897c6992f455978272bd2a878c2ea307ee7d41eab335e",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ipa_clientsm.ko",
+      "reference_base_sha256": "acbda07cfb412043aa475a6814e63955ef81551095ea39575be3a7b85ff4b7b6"
+    },
+    {
+      "path": "lib/modules/ipa_fmwk.ko",
+      "reference_base_sha256": "ba03f609045f177244ac3b0d2fa61d87f387d4ad3e570e325a9b404fe94201b8"
+    },
+    {
+      "path": "lib/modules/ipam.ko",
+      "payload_sha256": "38444277a4252fd78e9ef616d1c8806f44352f7ecace9aeac4dc18fa46337ee5",
+      "reference_base_sha256": "fcb80d68e0a13e7602d8767859bd0e772d1cec0855aa066f8b2611424237c32f"
+    },
+    {
+      "path": "lib/modules/ipanetm.ko",
+      "payload_sha256": "0173dcfbeb519fb322ae8cbe3b1d9f968bde35233e7904ad518bc03893c25c89",
+      "reference_base_sha256": "df0a71170b202da153d7cf7755794bdf30c9d57c6e6a49ac4254089a1efc12ed"
+    },
+    {
+      "path": "lib/modules/ir-spi.ko",
+      "payload_sha256": "b39a42f4abc71d3421a38033e3b05e3834e16800d1f73c1530e48b51686967a6",
+      "reference_base_sha256": "0a30c156cb98fc27d6d128f53ab6584ba3977de241cecb1021f6221f253c493c"
+    },
+    {
+      "path": "lib/modules/kheaders.ko",
+      "payload_sha256": "475efb0a23a127c8a8e22821b6b0ff3928d843a1bd5cf40343c0bbb637e97622",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/kunit-example-test.ko",
+      "payload_sha256": "bf1afe08ebb764180c441d0f7fb18ca0246c60213d5c742484e1819a9ffe8aef",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/kunit-test.ko",
+      "payload_sha256": "a3cfa74fe2babd97d0a033de6d3018ca41c149925f0eb774803861ff246df684",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/kunit.ko",
+      "payload_sha256": "ebd0bd6814c61ff6275fb2d900b75f3d6041e12bd1ce1f761f49dc46ded9928e",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/l2tp_core.ko",
+      "payload_sha256": "e11de197b7af5d20fcd6ecad81bfe5fb9243b6cb6497901e9acc079ff016ea71",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/l2tp_ppp.ko",
+      "payload_sha256": "b61d6e055dacf2091e97707f3175e7b8edd38be482e3c82bdc6f32800ce10d0b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/leds-qpnp-vibrator-ldo.ko",
+      "payload_sha256": "01e04bc9cafcade70b45b90da0c81b2b07818b6384f2b5a6fbef4b5470fa1487",
+      "reference_base_sha256": "ecc15f4ba929559278f4f31b09ed1f0e4040df317a0f1aefc7604aa109609a78"
+    },
+    {
+      "path": "lib/modules/leds-qti-flash.ko",
+      "payload_sha256": "9b609edde953f0d694f25d5f7e2402c4eedd65a8f7cbcc61e260c17fb8351e68",
+      "reference_base_sha256": "184675656ca6fd3a6394e2efe8e58d37d86a10c3a79610d7ef2ebd60c74b8a5b"
+    },
+    {
+      "path": "lib/modules/leds-qti-tri-led.ko",
+      "payload_sha256": "6025c624724895b8472c5cfd7bfbc411ae3aa9e3543877005396277f58743a09",
+      "reference_base_sha256": "d749d3164c266423f1232a53301d592a92e1812c8141f8b227ccdbe5f13780c9"
+    },
+    {
+      "path": "lib/modules/lib_test.ko",
+      "payload_sha256": "578cbc9721ce1a6a8bd3321bb0eb64b8151f823d58eb69380dc7bf71f9db6c85",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/libarc4.ko",
+      "payload_sha256": "7649bb95f74d7a0daa638619c5075682703c789e5798e853fba62f03c6aa4aba",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/llcc-qcom.ko",
+      "payload_sha256": "cc13bab531e0973d33f18379ad3ada5839b784b4a217f5bc649f193053095479",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/llcc_perfmon.ko",
+      "payload_sha256": "c1a120f5ce55aaf50bd9114f7fc09bfe2c0044827f87c38f6d136b2c38b6f78b",
+      "reference_base_sha256": "9dfde9b3a11df57e70336b9f54effc8923b0f0790efd1c49687b6d6c875f8dff"
+    },
+    {
+      "path": "lib/modules/lontium-lt9611uxc.ko",
+      "payload_sha256": "4366dad1d8f9dcb87f49172592000e8abdddb66254c3dbc45a9f3fffad1494bd",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/lpass_cdc_dlkm.ko",
+      "payload_sha256": "1735f318fad564cf049d986a8dea249cc446600c548b43eb007a8f67b37b90fe",
+      "reference_base_sha256": "ae64109c7b37b1620fbfa673afeaef42363c43ac5040797ff941b73b8b69f4b9"
+    },
+    {
+      "path": "lib/modules/lpass_cdc_rx_macro_dlkm.ko",
+      "payload_sha256": "c2d708f41699dde68395d85d5e16707ba77f8250cc484dedb696865cb3b4408f",
+      "reference_base_sha256": "e5b07c4627517ce49375099964eaf89e659fc3f70b2679c39a7650344a39eb99"
+    },
+    {
+      "path": "lib/modules/lpass_cdc_tx_macro_dlkm.ko",
+      "payload_sha256": "7fbc5395c6ade41f01aa17b317ba1617a194721e28ddee0c1035f5c77c8f8c6b",
+      "reference_base_sha256": "7e58bb7c0ed2dcbbc88a2d411fc3e8f3e14309f77ad3046d01dffc63da32402f"
+    },
+    {
+      "path": "lib/modules/lpass_cdc_va_macro_dlkm.ko",
+      "payload_sha256": "658faa78556d8b82e7d0ff12227e6c221ac79f7552c5bc2345c22c79e870fd8d",
+      "reference_base_sha256": "7dce483d692cb8c728ad89c9e75084d3fffb857c1f26f9110a8c71fcc080688c"
+    },
+    {
+      "path": "lib/modules/lpass_cdc_wsa2_macro_dlkm.ko",
+      "payload_sha256": "caa7a1ea50a70ae8158bdec85be9bbb34fcb93a18bda220f768eda4fcd6cbae1",
+      "reference_base_sha256": "e975f05d0448a0c78b1e9c39adac33fe8ed9caed473e4f43b1eb150090407e53"
+    },
+    {
+      "path": "lib/modules/lpass_cdc_wsa_macro_dlkm.ko",
+      "payload_sha256": "f2949f9b12d21f1e7e4e06420582129aaaf672e46be4f2582f10ae4b14a3927d",
+      "reference_base_sha256": "132d18e1c67606eccfd6ae2207beac66a2cd1551d25e43add36dff0ce1c5d870"
+    },
+    {
+      "path": "lib/modules/lt9611uxc.ko",
+      "reference_base_sha256": "8d40cd416981ae2e07c15ff128ec9a99d2f86e68289da6ddcdbdf98067a3a063"
+    },
+    {
+      "path": "lib/modules/lvstest.ko",
+      "payload_sha256": "c1b146270ee97c39403a77cf9bff068c8f2e40eaee993b73f1cb923c75c7eb45",
+      "reference_base_sha256": "f7766029e876cd1f37b9c287323fe9dbe46d2d2ac53be91e5622964b33621ae0"
+    },
+    {
+      "path": "lib/modules/lzo-rle.ko",
+      "reference_base_sha256": "728f2cae4d40e3501c7ce9329c6ee39b5e6927a100e085a9ca71108047a19889"
+    },
+    {
+      "path": "lib/modules/lzo.ko",
+      "reference_base_sha256": "9071f2582eb89c465bcaa445d2ffbfa51b6d79382a7a406d03cb58145e5c00af"
+    },
+    {
+      "path": "lib/modules/mac80211.ko",
+      "payload_sha256": "e0b12682d76bfd181af2e99bcc961f47cc8c2ddde7087be7077a9a74ae2c2f65",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/mac802154.ko",
+      "payload_sha256": "7c41feb07719bc5611a7a0d3ea213b25b7c5ed4d6c6f5df45026af1c442cbfc1",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/machine_dlkm.ko",
+      "payload_sha256": "1d1595a2643f939bd44f982c9d50414217a24c2c006cec6b0684aea1602e5549",
+      "reference_base_sha256": "11aff0d910e2f62cf5123f85cb1467f7d167818c677d60c012c99ee209993a90"
+    },
+    {
+      "path": "lib/modules/macsec.ko",
+      "payload_sha256": "530f2e421982ac359f091a1dd8fc77874dc4f9619b08ba84e3f52c4c81e20521",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/mbhc_dlkm.ko",
+      "payload_sha256": "0a67f933dd68235a34ea30ce98ef3abc01f905d04b52a5cd0e92f80aa8d3e511",
+      "reference_base_sha256": "331118640fd976a36009f2e973603d21043a700965b9f4a6d308a5bfb48540c5"
+    },
+    {
+      "path": "lib/modules/mdt_loader.ko",
+      "payload_sha256": "1b84fa0931d2a599bd68945bf07d8a2e8c25554700284b28ce5168cd8fa1e837",
+      "reference_base_sha256": "ac049d64458f0dd5a0f59376ebaab281bd0abe3972f829342bf6c6f552992669"
+    },
+    {
+      "path": "lib/modules/mem-hooks.ko",
+      "payload_sha256": "8a8e5730455ff7c237a1d12c91e8454b94672da0aca0a9f57feafce593c95ab0",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/mem_buf.ko",
+      "payload_sha256": "8c8ccf41a9a10da3426b2da814156506ddf0e462f3f6f2e6604bc4d9438d31f8",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/mem_buf_dev.ko",
+      "payload_sha256": "87c4f84fa52c8004dd3644a49cfaf48332902141f6e9720a52e1d0146d97b259",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/memlat.ko",
+      "payload_sha256": "ecddf4996284e4c02fe90270a7df25c6e0c5591086bb8aa7a9d854e14157a0cb",
+      "reference_base_sha256": "26c1c5aa6570dde3ba0f1576ffc06adb6ae6394416d49fd66322abea6464ff0f"
+    },
+    {
+      "path": "lib/modules/memory_dump_v2.ko",
+      "payload_sha256": "782afed5aa2c64ba7ce3ddaa0576e519ea04a79fd45077d37ffc0d5a4edec617",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/mhi.ko",
+      "payload_sha256": "a082ee62e69cad1292845735b3cac58cb3777d8c2e5d16a5c9b63bbf82e62740",
+      "reference_base_sha256": "4c550dbff23ac0e2d9ec24e751ba4c3f1b53e477e3c1158e5f4f4e9780fa52cf"
+    },
+    {
+      "path": "lib/modules/mhi_cntrl_qcom.ko",
+      "reference_base_sha256": "67c8817da70e2bd0b5d2048c70d1d2445e2368eb3543f1384e4dac40590147c0"
+    },
+    {
+      "path": "lib/modules/mhi_dev_drv.ko",
+      "reference_base_sha256": "a72b362bb2fb233380527cf441f55ff5ecd7ba078ce4a2d769f12cacead6a0f3"
+    },
+    {
+      "path": "lib/modules/mhi_dev_dtr.ko",
+      "reference_base_sha256": "72e0857802becc829ce6400f8cf92209ca13732c85b6ec9b59f74697c9d99526"
+    },
+    {
+      "path": "lib/modules/mhi_dev_net.ko",
+      "reference_base_sha256": "41aeaf90caea188e8d1795c40c79b2760492b2b66556e04f25e59fffa37fe289"
+    },
+    {
+      "path": "lib/modules/mhi_dev_netdev.ko",
+      "reference_base_sha256": "c5d968291da543fc911f4a3f5d3a4980cc43152675db6563a2eab874829951e9"
+    },
+    {
+      "path": "lib/modules/mhi_dev_uci.ko",
+      "payload_sha256": "44671a6fb7f2fddb5feb6957c7b60818c9266b1eabb1b65fccc6d4ec38549d22",
+      "reference_base_sha256": "1b8a219941aad4d642741d14100d1a6b45932a3a17e80e39737509bd7b423e26"
+    },
+    {
+      "path": "lib/modules/mi_cnss_statistic.ko",
+      "reference_base_sha256": "f38ef283c48a07b7aea081ce7e83ab6eaf6f010dd9dca6b416ff99e165701100"
+    },
+    {
+      "path": "lib/modules/mi_freqwdg.ko",
+      "reference_base_sha256": "a4ba9309827bedf0672caeaeaa4b196fcd26eac76658678acb830d0f86fc99cb"
+    },
+    {
+      "path": "lib/modules/mi_thermal_interface.ko",
+      "payload_sha256": "9a8cf27f84e51e356773696553942c62df3c73a29be42735df280d2b41aba00e",
+      "reference_base_sha256": "ab1aab59b8834cd0aaf3ba76ae7f8df5041fc675d804386b9ab8af6f2c201add"
+    },
+    {
+      "path": "lib/modules/microdump_collector.ko",
+      "reference_base_sha256": "239419683442531239d28fb1b7b942ba5b5d3fdeb802b65cbe97193ee090d277"
+    },
+    {
+      "path": "lib/modules/migt.ko",
+      "reference_base_sha256": "2ffa1ca0cb6928c13483b989b434a7c89772d7a4fa582a5c1460695eee2441b8"
+    },
+    {
+      "path": "lib/modules/mii.ko",
+      "payload_sha256": "d8b05f34085e90f2ed3288e389efba197bc8d0d4c45537fda084d4f1e58fc3c5",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/miicmpfilter.ko",
+      "reference_base_sha256": "364a91e6c2272ab384dbb9e03e5110fa08ea5ebc08b28a9ad625f51c4c2df5f6"
+    },
+    {
+      "path": "lib/modules/millet_binder.ko",
+      "reference_base_sha256": "ff6b8147f2c98f42d7ae2a387c6f91c3035d7455ab2eef53b4b94ab262bb2010"
+    },
+    {
+      "path": "lib/modules/millet_core.ko",
+      "reference_base_sha256": "94472b9f34fa9492ec159b3fbb081cf0ced5d3f3d429302eae77ec83ab0fcee5"
+    },
+    {
+      "path": "lib/modules/millet_hs.ko",
+      "reference_base_sha256": "3891df61cf54c38a100edcf1b67971580233f8a6f77d1623544c7b0ee6d47269"
+    },
+    {
+      "path": "lib/modules/millet_oem_cgroup.ko",
+      "reference_base_sha256": "c921b9d024ffdf34e74dd0340f9cebe955f713e6ada9cecfea2fe5b4dabb6efc"
+    },
+    {
+      "path": "lib/modules/millet_pkg.ko",
+      "reference_base_sha256": "0b2694c70f8ddb250822c5d803a9bd85901f12278ce7eaf0b2df9dd53f56f490"
+    },
+    {
+      "path": "lib/modules/millet_sig.ko",
+      "reference_base_sha256": "67712216d69c151ba38dd96885be7f16e6374b416846bc128bb3f5b1ce0edc2b"
+    },
+    {
+      "path": "lib/modules/minet.ko",
+      "reference_base_sha256": "5511962ebcfe04f6ab0edb17ca23f206143d4b3be9cb097152f089619f9df36c"
+    },
+    {
+      "path": "lib/modules/minidump.ko",
+      "payload_sha256": "e86ade69a8a2e872abe09326b0032ba567ccdf7ed991f3b075df2714cec0cd02",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/miwill.ko",
+      "reference_base_sha256": "6e27461d15c8cac60b8d0ade7bbcb8aeb06d613f670a1ea1bcf4686bc27d7c91"
+    },
+    {
+      "path": "lib/modules/miwill_mode_redudancy.ko",
+      "reference_base_sha256": "7c398b6717e8cd533ac94de7a71c614a91e066ceac82dd7746a89411a9fdc918"
+    },
+    {
+      "path": "lib/modules/mmrm_test_module.ko",
+      "reference_base_sha256": "705359ab9409744cb425119f7477722a3e6ae58b04fce9ab904fa557e6b52f96"
+    },
+    {
+      "path": "lib/modules/modules.alias",
+      "payload_sha256": "a6d67c922d6c2ca6c778aebd9b8468435298601bdadb6d56d271768c5b2481c3",
+      "reference_base_sha256": "bc4b2d0eff1284240aa456aef99752b65b50d06f13a05aa3801200d679454309"
+    },
+    {
+      "path": "lib/modules/modules.blocklist",
+      "payload_sha256": "5638fe1e09453e8e667be3105f1537ad57048ef469671df6698761d8dd53afbf",
+      "reference_base_sha256": "1fd4e3e5e5a13920c2fa75f0cdb7149869ceef6c194f2516ce977c0e492cb706"
+    },
+    {
+      "path": "lib/modules/modules.dep",
+      "payload_sha256": "bdb954ff36bb8be00540fffa83ac27022979d6c93bd0a56226134981ad79fc04",
+      "reference_base_sha256": "842a9c2948d7459b91f7df6ae9fcf12afca287334e004eb91a18d70a4618f05a"
+    },
+    {
+      "path": "lib/modules/modules.load",
+      "payload_sha256": "14dc36320c49b92ddee1d9d4b9a1b131898275e51b5e667121e0df8aa8ebda7f",
+      "reference_base_sha256": "1c159d69dc8ebb9ec5cc7eb5103f6f57934168b3a08b7ccbaf19c5a90878e719"
+    },
+    {
+      "path": "lib/modules/modules.load.gki",
+      "payload_sha256": "a7ea6d6bf988a196087c4e9eba9ba6b04b70c5c1532d8e40b39e3e6ba9e7c5a4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/modules.softdep",
+      "payload_sha256": "f665e65550a5ac38ea75adc62c187cf9c50fe9970ffc52c836ad2cbd3282a996",
+      "reference_base_sha256": "76cfe17e85bfe693f125d3150143c4422b3a2236bc073747d4de74a62ebbb02e"
+    },
+    {
+      "path": "lib/modules/msm-cvp.ko",
+      "reference_base_sha256": "f626818be27e594caa1be13f5385f58ea47eff22c8fb8afa8adb6ae3d0cb0cbe"
+    },
+    {
+      "path": "lib/modules/msm-eva.ko",
+      "payload_sha256": "fabbc420aa09fbde9392fbcb80b7734ccd6c166935a16e22185fd32a224e6482",
+      "reference_base_sha256": "87acf115f6a8fba7358f0b2819b2a0c09888a1d6a38fff640404759db74e5407"
+    },
+    {
+      "path": "lib/modules/msm-mmrm.ko",
+      "payload_sha256": "0229bb523bdf16239e7fcc3e260e30231ae876b8a224bc233dca8caccea6b49a",
+      "reference_base_sha256": "ad085462226f6cfab44610cf2eea538747bb5caa922c6a7f062ac23c43a58beb"
+    },
+    {
+      "path": "lib/modules/msm_dma_iommu_mapping.ko",
+      "payload_sha256": "1373c36e456e7b0e8639895ed40480844f19594ad3fe8bb01c035860dd1a84e4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/msm_drm.ko",
+      "payload_sha256": "8085a4fae6632a35f60fe1cb1c751662782792c64e7a95fcb61b0fe87ca618e9",
+      "reference_base_sha256": "ddfc9e55e8dd8a7931fbd7067ea95bb76445f8b81011d8eb1e4e0b22f68fb735"
+    },
+    {
+      "path": "lib/modules/msm_ext_display.ko",
+      "payload_sha256": "b972ded1ed711088c1ee904a438204478c3336fe890c826d12d3e18f1d8f41a5",
+      "reference_base_sha256": "5819509d977acd55f4c56836822c11053ffcac811487551a8ba002b02b3c761f"
+    },
+    {
+      "path": "lib/modules/msm_geni_serial.ko",
+      "payload_sha256": "7deecfba2a92d06b81e82aef77866aa07cb53611dfc740728e6d4758411af9dd",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/msm_gpi.ko",
+      "payload_sha256": "a883f86f469fcf43899add2324b3961cbd3907f32ae32c6ef5c45fbdde71143a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/msm_kgsl.ko",
+      "payload_sha256": "0ca12e61d8b19c10d949717aed3f56de723365b5e537789c1f9f052ae6f04b8d",
+      "reference_base_sha256": "debf973e8ca6704bb840310d3026d64a38e8aaf09935cd0c465f4eee0c87980b"
+    },
+    {
+      "path": "lib/modules/msm_lmh_dcvs.ko",
+      "payload_sha256": "d6342da59e76bffff37603ceeb75d0baeafeabae373e9cf44e5df947ce58a29d",
+      "reference_base_sha256": "9ec4f3fe169e82797d7410ee44e27366e0ccecfb26b73df1e238d103230a1185"
+    },
+    {
+      "path": "lib/modules/msm_memshare.ko",
+      "payload_sha256": "067b6a071d9291f62275cf4cf973de7b343476d5b931a855baf50f83a802d1a4",
+      "reference_base_sha256": "554b006cb00bf559de457b8edfcd86bbadd01ca72505af8b70d8f231538b87e5"
+    },
+    {
+      "path": "lib/modules/msm_performance.ko",
+      "payload_sha256": "ac64aedf24304ad09ba403a891083543f87c74f3e0a9cfb7aed4e4e142ca4547",
+      "reference_base_sha256": "9ff77e33a081b8e16ff0ca399a463a4593ed16129b0fe4a12467625fd1c8795c"
+    },
+    {
+      "path": "lib/modules/msm_qmp.ko",
+      "payload_sha256": "59beee55dfb7b455555ae16120fa5ab25e4ec2d95569b066868711f47d26cfc8",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/msm_rng.ko",
+      "reference_base_sha256": "67a8bb352cf3526dacf8e96a58b70cd47872d415d854e75e32f9f69796192c2a"
+    },
+    {
+      "path": "lib/modules/msm_sharedmem.ko",
+      "payload_sha256": "dac8738a244850d23a13afc651fa938588b6047f39ea93faa56f30de784ffb5f",
+      "reference_base_sha256": "1e5303be2f15d79d2087cb60795a37027f0a8308595de34b5de02b8a56e132dd"
+    },
+    {
+      "path": "lib/modules/msm_show_epoch.ko",
+      "payload_sha256": "fdf24d42a6a44273c9dfd7d354aa0c017959977bf0e492c98791ba4b14047c9e",
+      "reference_base_sha256": "183ce39d30f67bc34bc98cfabb84835d51ac156fdd779e69522db09f65fba93b"
+    },
+    {
+      "path": "lib/modules/msm_show_resume_irq.ko",
+      "payload_sha256": "ba780dcd2be35e80eecee967c97881ba96fffcdd7ea8829fdb8cf305d75f269c",
+      "reference_base_sha256": "f4206a6e40eab64b9c0a8be77d5c96e7097cc84ed52de64b7a2bb5620056bb1b"
+    },
+    {
+      "path": "lib/modules/msm_sysstats.ko",
+      "payload_sha256": "6fd34cf2bd68acf470ef9d57ff48de7a1f9ea55bd100bde204990051593a8d71",
+      "reference_base_sha256": "125f466ddebc475f34377b1913482ae5d3dfd8fbca7393b6cda7e1bb2cac27b4"
+    },
+    {
+      "path": "lib/modules/msm_video.ko",
+      "payload_sha256": "0114970f218937aa0a17f5108328dc72110d0b1fa9c4e21beb6c51a812f9ea9e",
+      "reference_base_sha256": "44672c33583a25258a384c9cf07a58c8499c264755858f4cbb91ea2ea7686c26"
+    },
+    {
+      "path": "lib/modules/mtd.ko",
+      "payload_sha256": "69cfc5a1b72da06db7e87f1874c25caaadb9d63dfb40ee637b50b56259f2c244",
+      "reference_base_sha256": "15c297690de6ec5b70226c8409320c5fd983a50c6e61561f4d12e8e19713d226"
+    },
+    {
+      "path": "lib/modules/mtd_blkdevs.ko",
+      "payload_sha256": "2f773083328574fee4981cf59f794530e0e54fc17cd1db015fb8ea9c648ddb59",
+      "reference_base_sha256": "3c2ca9ea728b5265fa52763350bb65a74c00b141763fe70ff084ab6b99487b8f"
+    },
+    {
+      "path": "lib/modules/mtdblock.ko",
+      "payload_sha256": "fc8cf4b7a59bf88a2df85c997a45ea1132e3bcb1130cccecf7d6cd942959cdc6",
+      "reference_base_sha256": "df052f70631913a9d330705d8d8bb441612b72b13ec8692c50dcc779d0aef428"
+    },
+    {
+      "path": "lib/modules/mtdoops.ko",
+      "payload_sha256": "533ac1859bc1ec293de76b8f42c7f99cefa934e3d21e7c64af8e1db102d21dc5",
+      "reference_base_sha256": "d4a76fc2fee70041519f90f5a4a5673bae5ddda535856078fcf69bd7261ed030"
+    },
+    {
+      "path": "lib/modules/nb7vpq904m.ko",
+      "payload_sha256": "9a117af5b9cc1ef9a1b01c19542ca6c950d6b635ab8166bb66eba0202b10acea",
+      "reference_base_sha256": "221f9fff305ab394da8957cd642ab4cf0f0bfc3a8b192755581fea180c2ff721"
+    },
+    {
+      "path": "lib/modules/nfc.ko",
+      "payload_sha256": "3d03086db43b983a3a2921fb20b9d5142a9d99b9b6e58a1bc1fc1ea606a5dca7",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nhc_dest.ko",
+      "payload_sha256": "004f0f358539e009dc91addc93ca33ab23e4a40ae0d9c65617315c86134e440f",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nhc_fragment.ko",
+      "payload_sha256": "685e87d70365ea129e660c5a972346040382b1970bfefdf2157c49473f5f359c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nhc_hop.ko",
+      "payload_sha256": "43a7ab822f0018a5e8c493b9b7b3de5e95dd59f29ca7ad73703b8a432fe32542",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nhc_ipv6.ko",
+      "payload_sha256": "bf3a577acde94e6fb235c0d632511d7f2a52661b4706c3e667d9f716ac4adde1",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nhc_mobility.ko",
+      "payload_sha256": "d37f19ff595c45d28fec88e9b86ca2a374c59406aa53cff22bc58e8bbf225fcc",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nhc_routing.ko",
+      "payload_sha256": "de61164c30ab3b62f74f6a59dfabe0acbb3218e2b75fc01362bc708795e95173",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nhc_udp.ko",
+      "payload_sha256": "53a57be38626685c89dfce58859e81ade71de4e3d4182c632169eece222cea15",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nt36xxx-i2c.ko",
+      "reference_base_sha256": "be3eba7f244d8b7f41138659e3632e8848db9b7104889f6d64f7b3ab25078377"
+    },
+    {
+      "path": "lib/modules/nt36xxx-spi.ko",
+      "reference_base_sha256": "8b9e97a7ea4a95422506d3e238602c2eb83bb47e144a433491c5f9a330a83d15"
+    },
+    {
+      "path": "lib/modules/nvmem_qcom-spmi-sdam.ko",
+      "payload_sha256": "004deaa836cbf3df10339d81bcaee98c04c189ed7b20afb97b94bf4ede4187dd",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/nvmem_qfprom.ko",
+      "payload_sha256": "d9ebb5d5c2f88995249639003da9dfa3f355b46d3fb4d49c2162a2da452b123c",
+      "reference_base_sha256": "67402941d9d9fd0bd18636060ef4cee07a826c02b8cd2f4dc646a4c0177930aa"
+    },
+    {
+      "path": "lib/modules/nxp-nci.ko",
+      "payload_sha256": "f7dc13a6b9eb01320bfb09ba8d15acef9fef884989a1d25e57ea926bc0435030",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ofpart.ko",
+      "payload_sha256": "70878e04d23899971d848cdd12d9653ccda46a08d16049d8ca680f0f0cc6c337",
+      "reference_base_sha256": "e421ba59655e15202378aaf3139f71e85a39df62c9c3f2d5e103630b20b2a89a"
+    },
+    {
+      "path": "lib/modules/open-dice.ko",
+      "payload_sha256": "77bbd04aa1142e966f8ea04f6184d8330562f4235118f6a86ef577fb807d2562",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/panel_event_notifier.ko",
+      "payload_sha256": "8e9c80d045d7d51a67a7227e80846a773aba0bac6b73d971d415805641886df7",
+      "reference_base_sha256": "744314425df0670eec0d00e311534eb3df71f50b4f205e57fe170dd1c2286312"
+    },
+    {
+      "path": "lib/modules/pci-edma.ko",
+      "reference_base_sha256": "bbd8971e51ea24c7fc0caefb1b80c2d99b5e6981439db6fc67f98221a6085dcd"
+    },
+    {
+      "path": "lib/modules/pci-msm-drv.ko",
+      "payload_sha256": "ea049eaf87597d4d2911333cb7d862782351498e4c7c8c9be2e88a95a25cc535",
+      "reference_base_sha256": "0812197d8c15db8178e72403b0133c3d2787f62d7a3c10ffc6c0be6b810d5e16"
+    },
+    {
+      "path": "lib/modules/pdr_interface.ko",
+      "payload_sha256": "9d92eb5a44308acb2ff7af7d96bd67ddd303d97282ba11f744fe51420de2e965",
+      "reference_base_sha256": "bb3efa881da28d0cc84dab4f378ecd5756a5ba2dc2f1515bb235a7156031ddfd"
+    },
+    {
+      "path": "lib/modules/perf_helper.ko",
+      "reference_base_sha256": "e968530a96cd0d8233ec599bdd134f2e0b2b353d7267ff2a4eb098e7a767218f"
+    },
+    {
+      "path": "lib/modules/phy-generic.ko",
+      "payload_sha256": "8aea7d7d3062f73e17d529c3f2359bdf1831bf2d6ef8f1438994434eb575b03d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/phy-msm-snps-eusb2.ko",
+      "payload_sha256": "a7af9764a587c6b2aa9c6c4c4326daa95f1d5583ef03405f86e716e48fdf2ebf",
+      "reference_base_sha256": "ab549c921d48e099343c402329426ffcd3d5533f7fc409163167096c118fe92a"
+    },
+    {
+      "path": "lib/modules/phy-msm-snps-hs.ko",
+      "payload_sha256": "e39ab22d5b653bc321500a897f8580c5b719a6f4fbeb93c1a77d92d37901c828",
+      "reference_base_sha256": "8657a91f3639bad6f852ac6dae769bd5e6fb238c451b3c25243bbb6555884535"
+    },
+    {
+      "path": "lib/modules/phy-msm-ssusb-qmp.ko",
+      "payload_sha256": "569444a18a3ed05d37d178aea7254e815d1c967dc96100a46e32b45d83748648",
+      "reference_base_sha256": "4213b315369fe6b564d0e750b71b91c25302f32c7661eb656e33813c00e03432"
+    },
+    {
+      "path": "lib/modules/phy-qcom-emu.ko",
+      "payload_sha256": "ba31e95d215da37453d5f6dc17621038b6e07643bb63225c41cff01240379418",
+      "reference_base_sha256": "cf8f3919ecbfc531e8e65468c8400ffefe2e8566fdc1df5dc9e2754a9478eece"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-14nm.ko",
+      "reference_base_sha256": "c3589527789ec6fd48dbc226bf2cc2e8d4825ecea8d938875751f674d23ac0ea"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v3.ko",
+      "reference_base_sha256": "22b8dbb5cab5e1ce079107a504bbced986dfa40ec9549baa8bda1e27ce12812c"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-anarok.ko",
+      "reference_base_sha256": "a2ff95528ed7fd84bcdd1c2998421323c444d2f8c2ee2336bc61d331c57bc8c1"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-cape.ko",
+      "payload_sha256": "7dad259489c62796e7ed07b2c9fb7b6e45d560f605821f087ec8f502ef24ce0e",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-lahaina.ko",
+      "reference_base_sha256": "acb2c7e1bdbf6d3f5a8a0d1e99a51ee75a423f28afa795d04b73f8e7d34eeee0"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-parrot.ko",
+      "reference_base_sha256": "1ab5ee4a87c0d2492e92b61226def9d49dea85d4173155cea7e6ca81eccad853"
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs-qmp-v4-waipio.ko",
+      "payload_sha256": "a13feda50af41eb8608d67f37a2494791b3b0a33da6b2b010fb29c30a01ba88a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/phy-qcom-ufs.ko",
+      "payload_sha256": "ca2e10ce3c06d4a39cf90699ee46becc51d223039f89911609fd37f25a63a29d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/pinctrl-msm.ko",
+      "payload_sha256": "698d6c114c1f60cab8a992875b929e524d78e28268b18bfec8e6b541ae1f74b0",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/pinctrl-spmi-gpio.ko",
+      "payload_sha256": "a8bcb03a340ffc1469d96d003a93219305e7b60665031a6dab5be4c0e0e1e87a",
+      "reference_base_sha256": "c9ae05ae94d825d17b98c4431ed573f8a6677f7977ea2039a291d2f2d3859dd0"
+    },
+    {
+      "path": "lib/modules/pinctrl-spmi-mpp.ko",
+      "payload_sha256": "8b3d0233dd3bc603a205feb6479ab625b465b1bcd0aa07f2a8c29132cc5ed3b3",
+      "reference_base_sha256": "50811d1a68ea1a565a54850396067eef065199ce28337df326c82f933e2e1e99"
+    },
+    {
+      "path": "lib/modules/pinctrl-waipio.ko",
+      "payload_sha256": "2c288668f3f6dc15bee96347f1b17f3e70b3b70e996be3f0640eedff74d81a9c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/pinctrl_lpi_dlkm.ko",
+      "payload_sha256": "bbeb334bd792226ae4b7310cf12a34b7996ce85299a8dc07ee442f402f6af794",
+      "reference_base_sha256": "311216d6a62ab2f2a650ae54dcf90998830f8f14b65554297e12547710a57c50"
+    },
+    {
+      "path": "lib/modules/plh_scmi.ko",
+      "reference_base_sha256": "66204ab15023e2f70eb1b8632c4a1b52581a794292139d2592b287e9f8f3045f"
+    },
+    {
+      "path": "lib/modules/plh_vendor.ko",
+      "reference_base_sha256": "53fb2d2a04b5617d7fdbeaa1bcef348860c9660b617149626b177db0713273c6"
+    },
+    {
+      "path": "lib/modules/pm8941-pwrkey.ko",
+      "payload_sha256": "e6b7eae29f13e3ae21ddb4328391bc5f2f3a48615556c766ed0b051935f64749",
+      "reference_base_sha256": "81d090f8c827b8219e067994cdffa68dbdf0b3f6a90637ba7219668c08d0f1a3"
+    },
+    {
+      "path": "lib/modules/pmic-pon-log.ko",
+      "payload_sha256": "c8bb8384b8f7fb4a159164b3650c9bb267b398873d75e189719369369dfe4dd4",
+      "reference_base_sha256": "85a6817b1370baeb0eae4436af6a0083810b502f5445dfd7d0b22e140c37dd15"
+    },
+    {
+      "path": "lib/modules/pmic_glink.ko",
+      "reference_base_sha256": "605da7bc207d94a6fea778deef552b0cb95ee402da60f4a88d20bd81b99bacf7"
+    },
+    {
+      "path": "lib/modules/policy_engine.ko",
+      "payload_sha256": "87c8c43e84ef13cabfb46fda1a5abfeaeecf2fbc899ec226def8dcf968b4f021",
+      "reference_base_sha256": "6690c3d4af2311aee99796b95811636a4029fab0a7cd6fc65d7c2f299cee43a5"
+    },
+    {
+      "path": "lib/modules/ppp_deflate.ko",
+      "payload_sha256": "d2770091202769dd9935866f2e5cc3a567a0758c085203879f84c7c586c9b2b9",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ppp_generic.ko",
+      "payload_sha256": "9f912fdcc95ef3afb1f0ed0b975572d499d3f64559a8b9ab7ca85e80ae44b815",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ppp_mppe.ko",
+      "payload_sha256": "b72dd5e38775cec266b610a17a813291ed4dc01342918f4ca620d8151d76a2da",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/pppox.ko",
+      "payload_sha256": "34750bb139721c88494a33652c54fd9dbdcad5cf833ba27a29fb9cbd8d5d397c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/pps_core.ko",
+      "payload_sha256": "c90e3c137fdd0c407b66b120061253f911a46db12272d8abc274f6ab9a69689f",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/pptp.ko",
+      "payload_sha256": "16ca37226e3bbd31df382264cf57942f2269bf4a5fe9a97346ba2275baae7389",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/proxy-consumer.ko",
+      "payload_sha256": "529e828346e7af6945a4c31eff6ba34ca8163993b3bdedb416cd2a3909e3644a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ptp.ko",
+      "payload_sha256": "8a25a1857a2ccfdc7deaa1748e66698542325eae913b2037b311734e05da4ae1",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ptp_kvm.ko",
+      "payload_sha256": "2c0cb67be20f86f6942ac2fbacaaf450510f153d4198d20ad3809bde6746b168",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/pwm-qti-lpg.ko",
+      "payload_sha256": "4ac3cb2d3e04b3f063a919b21bf52fa4aee902e38cf500cc62594a718c93d144",
+      "reference_base_sha256": "861144282bb25a408a6abf2fe6184519075ac2c38196258702805e686a195d5c"
+    },
+    {
+      "path": "lib/modules/q6_dlkm.ko",
+      "payload_sha256": "128820690e14a7ad9628161e3567e3ebd222bc7913e0a41f5948343d618e5a6f",
+      "reference_base_sha256": "f6935e56e49c1a2f5473ca334532254aca4670ed1212de328982bf977c21aee8"
+    },
+    {
+      "path": "lib/modules/q6_notifier_dlkm.ko",
+      "payload_sha256": "5ffb9ab10346b022627a6f5b4ab28c18f1300b84d811c4f1aa7dae2e9a7cbbe8",
+      "reference_base_sha256": "869a42669c81342e5c565d7d2831dae805b73043bdf2da2f762af8a123a82459"
+    },
+    {
+      "path": "lib/modules/q6_pdr_dlkm.ko",
+      "payload_sha256": "944ceaba94be033760ae0b8c8064a07bbd83efd30276fc72b8bdc0e93efc4e37",
+      "reference_base_sha256": "ae14839449f2b134d4e2c22f1285c82c023bf7ece57a99c217d51a03184192ed"
+    },
+    {
+      "path": "lib/modules/qbt_handler.ko",
+      "reference_base_sha256": "b311a5c9493b624e118323e91bf9a2f6e7a9e2d3083d9fec2e5f72b247ce705c"
+    },
+    {
+      "path": "lib/modules/qca_cld3_qca6490.ko",
+      "payload_sha256": "8dbee04e01cf8cad1a8b359d7b7982f84eab09d9aabab902d07d43d689f7f834",
+      "reference_base_sha256": "d6821e2419f31b9894ffefa4fc17569d1b09074332f5b813e1bd63f2db3f64d1"
+    },
+    {
+      "path": "lib/modules/qca_cld3_qca6750.ko",
+      "reference_base_sha256": "c50e4eb2a480432501edb80a01b33c8388ba98ac2fb2d671d4298a64de4a8318"
+    },
+    {
+      "path": "lib/modules/qce50.ko",
+      "reference_base_sha256": "d51bb32dce564db0446afbe10f0c6f1309c5c09372c3be5e5748801aa6e58382"
+    },
+    {
+      "path": "lib/modules/qce50_dlkm.ko",
+      "payload_sha256": "0906e9d2d327341fc8bd3993b8f6c5cb9521293a230ba3178b68fd0462ad398c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcedev-mod.ko",
+      "reference_base_sha256": "c44b64efdd6fa2897e1882a22458b24d7ccade85fee0a89b1ed036d5bae697fa"
+    },
+    {
+      "path": "lib/modules/qcedev-mod_dlkm.ko",
+      "payload_sha256": "14f8343a4dd906d5cd4533379dd2cf16d4b9299a31c25792bb23b9da73b7b176",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-amoled-regulator.ko",
+      "payload_sha256": "64b8b7c89b53192acaa0d953edfa5cec9e864058e60baaf80c77544cbbfde053",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-cpufreq-hw-debug.ko",
+      "payload_sha256": "d5b41eb79c4b65e96b37e706d2ea51d603d7ef638d98a99857258577e6832558",
+      "reference_base_sha256": "4b8fbc4b150d58b25cd68b768996d8320a1ac07510eefbe8c83bceac0b645f66"
+    },
+    {
+      "path": "lib/modules/qcom-cpufreq-hw.ko",
+      "payload_sha256": "4083a4ab1434d54498a219a3543580f0977789d9dd6e17bd4804ae76c9514bd3",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-dcvs.ko",
+      "payload_sha256": "471de351ec8c284c86bbb07a6801bef5995e811a9bd30a496460ba7dc7db6072",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-dload-mode.ko",
+      "payload_sha256": "a27963cbaf3634ba27fb219c7d3d9a619a31c912dfdf1deb1576633a19235e21",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-hv-haptics.ko",
+      "payload_sha256": "29647a60c644ff7f2c24f8915d62dfc8227db87ef8b07434579966906438684e",
+      "reference_base_sha256": "495fc9014430bd92ad4a4626399f1e89671325b634f19c6f5cf8ae0165baf08a"
+    },
+    {
+      "path": "lib/modules/qcom-i2c-pmic.ko",
+      "payload_sha256": "6f109d8bde8b8664bc5152f95c2ae20ab7ab4698ef2806fcf8dbefcb807f9180",
+      "reference_base_sha256": "e5541e79eb4a86ebbcbacf5e9bf0ceae68580fa4c519e3e6992fa2c4fb8a4774"
+    },
+    {
+      "path": "lib/modules/qcom-ipcc.ko",
+      "payload_sha256": "4b5d2fd6cbe9650742260ea9b7650801a8f5292b9131c502c3fc53a0af35b6ee",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-pdc.ko",
+      "payload_sha256": "4b82846395eb830df183f7b29c303b458dd1e2d71bc6508873b2cff77b896b4e",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-pmu-lib.ko",
+      "payload_sha256": "83b1fed6ce38c4b5e66e98f5bc5bc664f166250ba16756405af1eea158c8605a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-pon.ko",
+      "payload_sha256": "89c6d9df4f3810c620e3c94f3f078e5350e042fa2147b5c6f15fb02ff9fbb874",
+      "reference_base_sha256": "62bfea72b3cbb6840c2ec0edafcb59a5cde55c624a9ac5df9adf2ef7729f870a"
+    },
+    {
+      "path": "lib/modules/qcom-reboot-reason.ko",
+      "payload_sha256": "0a9c3526b3d6eb46d2d856a544d76a3bf9a9eead3c5db53064593bc0a53e728b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-rng.ko",
+      "payload_sha256": "654f67cb56fe71eace7d739fa540c02ebba095082f828e8bd9729072f631ca9a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-scm.ko",
+      "payload_sha256": "f0e73f7dc05ec92a04a285c68c82399031e413be8f879ab481d0fc23672c9112",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-spmi-adc-tm5.ko",
+      "payload_sha256": "7240e72fcbdf39e857e000bda44e474cb320656e883805134717f442bf6ca737",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-spmi-adc5.ko",
+      "payload_sha256": "8235f44b4a67b1bbb1b801e7dfd3bfd143596b944d90529a5190d0387ae0cd6d",
+      "reference_base_sha256": "90be4c958deeeaffb3368fb766c94fff244b3cc8741c9ccb35cf43db868b833d"
+    },
+    {
+      "path": "lib/modules/qcom-spmi-pmic.ko",
+      "payload_sha256": "50ffe941e6c08ab7b4ef4c8239ab94da93b2395103b12972ae1d2f7627fc2c66",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom-spmi-temp-alarm.ko",
+      "payload_sha256": "3d189b227d57ac94ff3bd1eb20e9e331e245ebce4256ba2e2d95a903a625c0be",
+      "reference_base_sha256": "5d0a8c2a342de74007408f62b99a3a74ca82618e110f4f36b453a0d9b218e129"
+    },
+    {
+      "path": "lib/modules/qcom-vadc-common.ko",
+      "payload_sha256": "b11abe3f40d2d46a6813d9ec4c30f9fd61168c2dca74141b545740ff50263ebf",
+      "reference_base_sha256": "e7b7cca3a9f1eb8bf64222f6c16823e90feeb7d3d79fc367050fcb9dd5eacf64"
+    },
+    {
+      "path": "lib/modules/qcom_aoss.ko",
+      "payload_sha256": "7339be8459dfd1dda12a7580607a142bfea9f05b290f512e9c0eb02e76a0da82",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_cpu_vendor_hooks.ko",
+      "payload_sha256": "1b147d054400d1161236ca7259fa2cd2ec644bd2287dac20a2281e1ff609e58e",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_cpucp.ko",
+      "payload_sha256": "3b23cd0ebf7bc49c9ee25e9e51c1a038421c9e9bf5488e55d83342b43204aafe",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_cpuss_sleep_stats.ko",
+      "payload_sha256": "d7fa951f594f8ea6a10d6b9e21e7a2e6dc5d46bace2f8648a45acf2ba3498d7c",
+      "reference_base_sha256": "cf72bf2587602478ec98c845187725501e512a3c78fc9e3e9b53c52b87c0a7c8"
+    },
+    {
+      "path": "lib/modules/qcom_dma_heaps.ko",
+      "payload_sha256": "a4dd101f9a8a53ace548f33e7e1b595ec4c5849377ec174c333d564eedfaad25",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_edac.ko",
+      "payload_sha256": "44237602cb145f5988098e5b4f5db551c933f756a6fcbf5ab265d7595fbfea0a",
+      "reference_base_sha256": "04dd6f421c095e5338d6894eb48b1bcbfc1fff2f80083d6f0d2f9e1a8874bf00"
+    },
+    {
+      "path": "lib/modules/qcom_esoc.ko",
+      "reference_base_sha256": "f462e02af5ab059d0a37d539b70f8101dcc22b38644a516e3d4acfea8b6ca13d"
+    },
+    {
+      "path": "lib/modules/qcom_glink.ko",
+      "payload_sha256": "ea3ab4775bbba1746e8cb91687f19dd86fa5228a8946e73db7c1e3ed9a44f73e",
+      "reference_base_sha256": "03196dc94717922fc1c09b1ef9a6c90425fc9c2dcd7cf581d3959317aa727f0c"
+    },
+    {
+      "path": "lib/modules/qcom_glink_smem.ko",
+      "payload_sha256": "69c63a2f42e0562cf78feabadb76df128e6b0bf0984a7fc3df4d9857be0fd2eb",
+      "reference_base_sha256": "4113c35607f9ae018a5667298f3ae80d5ea09dd29380069b0308fca37a2670d4"
+    },
+    {
+      "path": "lib/modules/qcom_glink_spss.ko",
+      "payload_sha256": "c0514f6bb06e794844864eac79243788ea6ef2ec35dc55444c3866f70e043df2",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_hwspinlock.ko",
+      "payload_sha256": "f2e0f14d3ee2381041ee6510f467fafae011c6ba71709d9bd802466c04ebe64b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_ice.ko",
+      "payload_sha256": "da4a7c7ee2229d327744d88c0d958053a945e77187cb1bcb03c94601c3fce95b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_iommu_debug.ko",
+      "payload_sha256": "be0e87a916323438dc31d1850bfd51c9cb2b2866d7a989ee8aefe8c06f73516a",
+      "reference_base_sha256": "5f83f2bc968ecde708f76f02514e258e26dd841c6cad8a97279b1a7d362bc8ea"
+    },
+    {
+      "path": "lib/modules/qcom_iommu_util.ko",
+      "payload_sha256": "670b78f13a48b63c4f74e7a774839428659c95e8b5f96f1cd01904b3b7edb102",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_ipc_lite.ko",
+      "payload_sha256": "c80ab7eaa7994539cc3169e233080a4ab65c14a388ecfa32aaf770cb5ab142ae",
+      "reference_base_sha256": "8375949e2242a7b2fd5f479b08c33d5c4e13a2ad268278eb148532a3a7a03ec2"
+    },
+    {
+      "path": "lib/modules/qcom_ipc_logging.ko",
+      "payload_sha256": "d04845a1b3c09ac5911c626236504d34c2c104a00a8565e3e7dcccb36d50112d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_llcc_pmu.ko",
+      "payload_sha256": "c70d643549307d027024bd0e1be6acf702577ae7f3d996863666451ba7c1245d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_logbuf_vendor_hooks.ko",
+      "payload_sha256": "758865361c64382a2db534f862eef3b8bf9fa4ec1eacb755b56d6de7d0b44d60",
+      "reference_base_sha256": "e273a0117bedf3dca798214c2b177eaf528e9992a9c4bfd15897443632127ed7"
+    },
+    {
+      "path": "lib/modules/qcom_lpm.ko",
+      "payload_sha256": "1c914ff36d877582a3197728c409a5692655e7e55875db922da2688de528ce4d",
+      "reference_base_sha256": "81fffcb2571cb5d5d330dc154123ef5f0aca525d6d80873e4649941e335e27df"
+    },
+    {
+      "path": "lib/modules/qcom_pd_mapper.ko",
+      "payload_sha256": "519dbad15f103b2f1167512e1cffd8de7d0bb617bc216bef3b2cf74f7ed6aa5d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_pdr_msg.ko",
+      "payload_sha256": "f818ed3ade976d3119afb8dcadaeb17e044d44fd68be184e5f7ee96f12224f19",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_pil_info.ko",
+      "payload_sha256": "d7cdaaefda0d040a841d7b3187ecbed2b9bb4890ae02b405662d1b8c5445151f",
+      "reference_base_sha256": "4e332155149e58c1da8af6c1b06960c562b77df12c0ac07237d4ab938c141cff"
+    },
+    {
+      "path": "lib/modules/qcom_pm8008-regulator.ko",
+      "payload_sha256": "31e973320deb4445c5fe3bc4ca430cdfb411b8b19f94d179116db6c724224085",
+      "reference_base_sha256": "c2d807adbbb71cb0f5d0cb8dfb7b82517da19a0c11ce7f266bfd7cd5858dfb8d"
+    },
+    {
+      "path": "lib/modules/qcom_q6v5.ko",
+      "payload_sha256": "1c7479b997ca75c4521545302a6bce63cffbebc6c258f38e39b27e378b313c2b",
+      "reference_base_sha256": "73575255fd36414682e51c5f408d0a8e6bd62ae8b7b0d06a4fbe82433c626880"
+    },
+    {
+      "path": "lib/modules/qcom_q6v5_pas.ko",
+      "payload_sha256": "605e0e7e4525e330b40b6ada0e1bf1c50654f3ba70f60d7dd0f2b862d26134c6",
+      "reference_base_sha256": "3311d6086fa207d3683073340ed3d07416c9c1d15ac74470f5e42949c1569ae8"
+    },
+    {
+      "path": "lib/modules/qcom_ramdump.ko",
+      "payload_sha256": "8f7f75cec1b8d8d6de1694fe84b71c108816107dd10c4f68c052ef2adf5f8529",
+      "reference_base_sha256": "342f15bcce3ebec48c85d4315fdfd801808cb04c96bf6439d188e61f038d86e9"
+    },
+    {
+      "path": "lib/modules/qcom_rpmh.ko",
+      "payload_sha256": "b5f4ec0af0d144253d9232e918a731630a6ca0c15912ec0479300cfdcb77117a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_smd.ko",
+      "payload_sha256": "0906427bd18b1917f08932e3f8d53f3664e6a7527d29c5bdb51de5ed92b6c430",
+      "reference_base_sha256": "899e74f2624315890d6dc6eab25a3a73a734f2c40f8eb35b93045412b0639b53"
+    },
+    {
+      "path": "lib/modules/qcom_soc_wdt.ko",
+      "payload_sha256": "bf5fe0d2b16d41fc29c9177414c91a2e94ee8d90795b49bc2a84b79acfe52127",
+      "reference_base_sha256": "14ce56c2b2b2be073487b4c89bea4d2058b99e80b08615b6d74c2ccfc492e21f"
+    },
+    {
+      "path": "lib/modules/qcom_spss.ko",
+      "payload_sha256": "3d6ceb8affe7625b94ed30c62ed6e887d34f37c197b58c395bbcc7764eeefaec",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_stats.ko",
+      "payload_sha256": "e1e1960bd1c18ea7d9dd9b1d41995c717d0a0d68fa9145b2fd098a01aa8ea056",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_sync_file.ko",
+      "reference_base_sha256": "4ec9ef2ed2d41ca556022385b35f6c64ba4209f0c512a611b40d5f3825029fd5"
+    },
+    {
+      "path": "lib/modules/qcom_sysmon.ko",
+      "payload_sha256": "d75a1c2c6ee374bf7a53bc97baec742eeae223f5f981713ff4528f611d54e39a",
+      "reference_base_sha256": "e3b484a21406f62e88199e71fa5c4d12f08d87a1b94ca56e78f738ef60647d3b"
+    },
+    {
+      "path": "lib/modules/qcom_tsens.ko",
+      "payload_sha256": "2858a80fb54b2b8558d9da841bd06153fb3d471b99d066e0dcd3b30e01425fef",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qcom_wdt_core.ko",
+      "payload_sha256": "ea42c4d7dd9689895968979b49e78d8ad57f7b5bd995e8921ad02c703b5fe111",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qdss_bridge.ko",
+      "reference_base_sha256": "43e8d3e5d6bd2983acfad8fcb7a876dc94919d305597fea010ae6e40d1d9bafc"
+    },
+    {
+      "path": "lib/modules/qfprom-sys.ko",
+      "reference_base_sha256": "5a3894dadfa79e37b4e52ee95903fbc30b1e177f4a261a627e2d38ec31398a9e"
+    },
+    {
+      "path": "lib/modules/qmi_helpers.ko",
+      "payload_sha256": "a1c1657fe4990b2e546c55102c3063659209797ce5c67ef3b6948c281731d1e7",
+      "reference_base_sha256": "6d6bf0111a4c829f00f739e2891b1ebffdda3bedb9db37393e11bb88e4223cab"
+    },
+    {
+      "path": "lib/modules/qnoc-parrot.ko",
+      "reference_base_sha256": "054ebf37311b1f74a1ef15bb8fd21045574268f9ff9dc98f07a041e2df09cf52"
+    },
+    {
+      "path": "lib/modules/qnoc-qos.ko",
+      "payload_sha256": "abca127892e1a0f545da8aaa6da3c580fccbaba16236eecb9ae3494c52b2d4fb",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qnoc-waipio.ko",
+      "payload_sha256": "c7666d74c7b90ad2061534df866a55b325294e8ce7a2419b9e06f68e6d94f554",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qpnp-amoled-regulator.ko",
+      "reference_base_sha256": "98092b888ad6eb96fbc1d4e10a78883524cdea2d0daa72b59b295aa586720f55"
+    },
+    {
+      "path": "lib/modules/qpnp-pbs.ko",
+      "payload_sha256": "2d6d2d4b1c9f26305073fe1debdd7aac77f7ff2a77c482e22accecc134d0fec5",
+      "reference_base_sha256": "8ebdb6371fb5215af341823047eb8abf3da28eb36ab1580cc7ba3ab86be33e43"
+    },
+    {
+      "path": "lib/modules/qrtr-gunyah.ko",
+      "payload_sha256": "8044c44d5f4df3ed9c19545dd9158e5d3d4afcdf17d61ee56975556dc5da3fbf",
+      "reference_base_sha256": "a38e1c85afa99efdffeefe87fa4b96ac2b85a6b911abae822434fb7fd242aaad"
+    },
+    {
+      "path": "lib/modules/qrtr-mhi.ko",
+      "payload_sha256": "23fdfa249bd3f26e6f43e203630654c747dc05f9dd48a58944cfc1a0c6ff5975",
+      "reference_base_sha256": "bf37d33d99606ac95fb8a517b3bc4bf16f24064ca153276c3a9c93ef636d140b"
+    },
+    {
+      "path": "lib/modules/qrtr-smd.ko",
+      "payload_sha256": "ce1e621713b2fd5c2dd7450d0f65bc9a54c4fd543c7e1c59392c23fd716f5ebb",
+      "reference_base_sha256": "3979dd67effe77e7cf03d867a8d4e3d57d1c71aa41077425e65f8237b1b87e42"
+    },
+    {
+      "path": "lib/modules/qrtr.ko",
+      "payload_sha256": "41a84aba438d18c2d4ec92f9e5935cbac65a1cd2814c8458ac16693925b24741",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qsee_ipc_irq_bridge.ko",
+      "payload_sha256": "d3eaa14a077794b36737f19f958f3dcf6face70ca7a4ac0a9a1893c87a029baa",
+      "reference_base_sha256": "abf4744088128abe6cd07e7446af63e707815c21d49b63e8bf271159fc853461"
+    },
+    {
+      "path": "lib/modules/qseecom-mod.ko",
+      "reference_base_sha256": "1e863dee51fb69fcea86f62119cec0089ef7922b1ccd5c69da1a0f041f621acc"
+    },
+    {
+      "path": "lib/modules/qseecom_dlkm.ko",
+      "payload_sha256": "77d2e20ea713dea57df8c0bb3206ee6809236d1b007f0ed639b1db29fa0b5c70",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qti-adc-tm.ko",
+      "reference_base_sha256": "7c1b0590381221671dc410b44b8e94e4bf8e5f11b27e036d6b193bf93c006547"
+    },
+    {
+      "path": "lib/modules/qti-fixed-regulator.ko",
+      "payload_sha256": "9bf67e0206c9d8695bf1f724f2310b552781b38bd24f990e0381ece2f66f05cb",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qti-regmap-debugfs.ko",
+      "payload_sha256": "67d058bc359492ffaf89ac9ea62c5fc8a99b28ef36ee58b513b2a16eb9ed3c96",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qti_amoled_ecm.ko",
+      "payload_sha256": "a1adb1146752c68fe7ac13a191dc920407e0a3aa485712b28513537924488be7",
+      "reference_base_sha256": "c536ce8e5727fa7e5d738780e3f7d67443fd652a243b8fff0cf1e5a514ac0986"
+    },
+    {
+      "path": "lib/modules/qti_battery_charger_main.ko",
+      "payload_sha256": "04a46f573e88f58b471dcf052ae3bc0fefc7f5906014f6754fb71c3146368bb3",
+      "reference_base_sha256": "f8c8890c6a26ca529ab0b6e546aa22dbb1161d4491b9db50c9ca5c9cda0f4d70"
+    },
+    {
+      "path": "lib/modules/qti_battery_debug.ko",
+      "payload_sha256": "a0dbbc4ccd4b3ca5a33c4567cffdb37a4fee4711da1d13f63eb38b16315506c8",
+      "reference_base_sha256": "4de5507bd2cc1c5fe1db060c64d3dc801a7e323a5e279d8df80202cbb8b0d3a7"
+    },
+    {
+      "path": "lib/modules/qti_cpufreq_cdev.ko",
+      "payload_sha256": "fc0d742357299217945c5c28d90bcf263cea3d218bfbcd2c4c8722598da58119",
+      "reference_base_sha256": "55cabea681b9ed122d5dccd815b7d3104588096c9ec36a4f3c79ee93933b67f2"
+    },
+    {
+      "path": "lib/modules/qti_devfreq_cdev.ko",
+      "payload_sha256": "ebddb005681764267b8a1870af307161460d9ba77d0a2d47f1a67a0ff2605c13",
+      "reference_base_sha256": "539041e8ba5ccd57db71ab42a51726c454fdfd80d8f8ca75e04365c63c88cdf8"
+    },
+    {
+      "path": "lib/modules/qti_pmic_glink.ko",
+      "payload_sha256": "c921bf8941997b355c9ffb7ca559a5ad912919b7f4733e2111758ff59cb16130",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/qti_qmi_cdev.ko",
+      "payload_sha256": "d0ad14979a5eb8ec9103555df4e028912a31d0364e789270770576cc5933c883",
+      "reference_base_sha256": "8ed3ad11584fc9fecb7d94617007fbb3c440d153236eed6b2730612fb11e7361"
+    },
+    {
+      "path": "lib/modules/qti_qmi_sensor_v2.ko",
+      "payload_sha256": "fc93dfe28a264978f43d6fbb8c9fcc2a31908c848973717b557fc5020390dad4",
+      "reference_base_sha256": "d8596fac847143a4b823cf8733f5d3e9f8e23d3a21ec68c7331b42bf9805a1d5"
+    },
+    {
+      "path": "lib/modules/qti_userspace_cdev.ko",
+      "payload_sha256": "fbc75c2db43fba3e5db2e2750bf4003b1257002e851d6585b5d72a1ebcd381af",
+      "reference_base_sha256": "0091459f381eb6ac10b574d30a626c5f3e112e193a167bdd3b82ead42bd3e011"
+    },
+    {
+      "path": "lib/modules/qts.ko",
+      "payload_sha256": "da39bfd71847e55ceb734ffd39c046fc25e6eeaeb76e1984528ae082e085e58f",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/r8152.ko",
+      "payload_sha256": "6efed4dc4ebda371c20a5c31f085078e16efb9a557dcef63472978eac7fcf207",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/r8153_ecm.ko",
+      "payload_sha256": "ea972da500b90fabd1751566fc386842679f2a1eb3d65a8f8ea8625168891123",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/radio-i2c-rtc6226-qca.ko",
+      "reference_base_sha256": "e838b2d345353e90a8d5ead662fcb1cea96c93cf8cce448ac5e6aad886ae2db4"
+    },
+    {
+      "path": "lib/modules/rdbg.ko",
+      "payload_sha256": "9cdc72aa089fa217cc7abbd3ab7afe4e000c50ec224679cf37f0c84da31dbebe",
+      "reference_base_sha256": "0a3f597f285228a3632b3f59a85ced5856ab9c36a19b09a664361f7f83b8548e"
+    },
+    {
+      "path": "lib/modules/reboot-mode.ko",
+      "payload_sha256": "8ac11123193fadf09b34f892e6d66fe73b03174b955c6f65af72564aa9985baa",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/redriver.ko",
+      "payload_sha256": "5edcdbe17936ad3309b1c936918d39652aa8d74bd2e2914aa7545be964bf5eb0",
+      "reference_base_sha256": "00b893813c467e60c339fff5523bb1a7bc00d7b73fed5e2a62d918cdfd775631"
+    },
+    {
+      "path": "lib/modules/regmap-kunit.ko",
+      "payload_sha256": "07e632a3b3a7933e0da815a1df16c9bb17669588c25c76da0c340c280359a0c4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/regmap-ram.ko",
+      "payload_sha256": "380f9826978f50cbc2c4ae8e374a0fe17d16d658be8135ee1b7f505149b812eb",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/regmap-raw-ram.ko",
+      "payload_sha256": "c3d6f17baad28b42351293bf262ac4dbf635ec0255ae4cc09bebbe320017d4ae",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/repeater-i2c-eusb2.ko",
+      "payload_sha256": "6c0077f4af799c414d3b203964711804eec682386450784f4074415cfc4485b5",
+      "reference_base_sha256": "67a519c54fbab3ec6322edecdfc24999d6e19028e289a5a2dd5648f34b00d2d7"
+    },
+    {
+      "path": "lib/modules/repeater.ko",
+      "payload_sha256": "31ac7c12053437ca44939337b1f7a3ec595dd0edba0cbf355a6e04bf1fd044fc",
+      "reference_base_sha256": "9989d2fd64c5e4c8e812147e4ccd0006f37fb993d35877e1f590780864925b72"
+    },
+    {
+      "path": "lib/modules/rfcomm.ko",
+      "payload_sha256": "23a209f8ae17887cf307dbe6a8ac7b2a846ff4a80d88d5bca61743cf829d13ee",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/rfkill.ko",
+      "payload_sha256": "1c1bfaa91274e41b3322b8afc2050b0b33b3309b13cf67151dfdf35034869a6c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/rimps_log.ko",
+      "reference_base_sha256": "df0f75ee9955c8b3eb9378d7bc9e16555f42e4fb885761e74158727bf0dc958d"
+    },
+    {
+      "path": "lib/modules/rmnet_aps.ko",
+      "payload_sha256": "a1b9e2b8860fd6c7f133b6efd05defe25531c65ac5220a56a53b0724bc4a331a",
+      "reference_base_sha256": "3188b7540897081bfd08b6a8ef7340e43775a7a50ab7a3c1f4358f5182abe401"
+    },
+    {
+      "path": "lib/modules/rmnet_core.ko",
+      "payload_sha256": "d6a4e0da8a6615d1781c0a659005814ee64b8bb26cd5fb50e40e040dcab43910",
+      "reference_base_sha256": "18dafc738d692f9d3db4fecf4bbb56c35b6adea9f3ea74500eaed9edf424c92c"
+    },
+    {
+      "path": "lib/modules/rmnet_ctl.ko",
+      "payload_sha256": "34beb876a96b1ef87299919ea3af32d0148d7b3966b66ccbe165f6f56b9cae10",
+      "reference_base_sha256": "0e17d688e94a5efa379bb9fbe3d10da42bf82ee5c2138bc930da0c0a6c5e34f5"
+    },
+    {
+      "path": "lib/modules/rmnet_mem.ko",
+      "payload_sha256": "1a4b17f33fb1a99d8a033bca9b4651cf8902e31e9e2b5f6ebe274fa88808c73f",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/rmnet_offload.ko",
+      "payload_sha256": "90a121a5688fe87962449f1c6d90bf2375bcd7296885a2a00d9f4262e503bef6",
+      "reference_base_sha256": "966348755c3b58f847d54d993038eb5ac9127823a66e938a44ff9b257e76ee36"
+    },
+    {
+      "path": "lib/modules/rmnet_perf.ko",
+      "payload_sha256": "b2590237bbd2df9cfa4035164cd0b02c2561e99df5e9109143d215ee1928da81",
+      "reference_base_sha256": "1a8ee9b5f674bf5749db7be74e32ff4edb40d972bdd5015d9ab47b865eca5126"
+    },
+    {
+      "path": "lib/modules/rmnet_perf_tether.ko",
+      "payload_sha256": "55767967fa52d813d3fc00488643f0ff0deafeab31f665fa27da875a9d5ce725",
+      "reference_base_sha256": "a99109617943361da6f708c8bb486b9d94674f453cab2fa55c957d37ebb48e68"
+    },
+    {
+      "path": "lib/modules/rmnet_sch.ko",
+      "payload_sha256": "5c79330038718332d308368b65f60dba91795b48f635850c5759b7a250b26fd2",
+      "reference_base_sha256": "91987cf0faa75b68356912783f4789b42926445ea87de0fac971188a32916461"
+    },
+    {
+      "path": "lib/modules/rmnet_shs.ko",
+      "payload_sha256": "7d2c28d3832255879c22b1d5730f790bf53892e59345a299331fc0fd51822ed9",
+      "reference_base_sha256": "e05ed7f5372de94d10d14c6aa37e7a34fbd7554384af9da6132c626bff09bb02"
+    },
+    {
+      "path": "lib/modules/rmnet_wlan.ko",
+      "payload_sha256": "522431d2f4db3b4f89a0e660df0a6abbcad017ec0f6f414bfd24e8b706e034f6",
+      "reference_base_sha256": "4f6a7f8e5b8688b7355cc053ce0b5ce5e658d4dfd12ef62c492fb1655133d38b"
+    },
+    {
+      "path": "lib/modules/rndisipam.ko",
+      "reference_base_sha256": "c0c5f7d9dedfe12eaef37999ae3010ccae9195910e4528d985739a65ec224306"
+    },
+    {
+      "path": "lib/modules/rpmh-regulator.ko",
+      "payload_sha256": "5ba8e572751a91d1d5eeac5dbee52312da26bdad01b58ed9a15b0a75ba7e53f6",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/rproc_qcom_common.ko",
+      "payload_sha256": "6f45a9b6e30c97c50aa1bbef2bf303dc1b18d551e1d57f0d65f674e11dc9a836",
+      "reference_base_sha256": "773935189be9ab23325d38ff6dde2575310802b5c5dd2bd513af4564190c7647"
+    },
+    {
+      "path": "lib/modules/rq_stats.ko",
+      "payload_sha256": "3472f4995c3ef264db2aecea68e417373c149e7c2459eec998ac1a1b5926b1c4",
+      "reference_base_sha256": "7252ebe2540a30e6cba23b98e05dcd1569bc6f0c1eff3434de28a3c2bcb08ed9"
+    },
+    {
+      "path": "lib/modules/rtc-pm8xxx.ko",
+      "payload_sha256": "ed646e0ef193444905bb82ac6a532294a15612cc58a7529b87d0c21f036d4af3",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/rtl8150.ko",
+      "payload_sha256": "882cfcb6a2653707978bb0736e8c28e6e1148586f2ab7dafec92afdeb9ca4859",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/sched-walt.ko",
+      "payload_sha256": "5168441b9cdfe67bccf1a9d62159a26fff2f61b458c1f2284f5cf2cf304444d2",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/sdhci-msm.ko",
+      "payload_sha256": "65cace82f842f63afdd7796af4f675d1dbacb63369a34154871f435f417ac2fb",
+      "reference_base_sha256": "ad30c0f24dcf7de3252ed5ddf19aadb03471a92acee2def5e5ca18fb01268f44"
+    },
+    {
+      "path": "lib/modules/sdpm_clk.ko",
+      "payload_sha256": "25705d4fbd7a2562cbc21eebb62fb6ac3cea5025c348898493f6ced81e5baca5",
+      "reference_base_sha256": "626968a23d1d6ff826324254359a47988b70bab3cfa367fdbf95f795f59073d9"
+    },
+    {
+      "path": "lib/modules/secure_buffer.ko",
+      "payload_sha256": "098dee9dcdba2d8d16f91bc7f663311b974e09fa5e358dc40b4e9f74c281b608",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/sensors_ssc.ko",
+      "payload_sha256": "cc02d4ad5ef3347be9ce5f9c7f4b40df902879dce7b0acef672ac7f05d42f5f5",
+      "reference_base_sha256": "6d87dbca8e51f32e840b182ae8ad1dd5565233ce26e32e358166bda68a188546"
+    },
+    {
+      "path": "lib/modules/sg.ko",
+      "payload_sha256": "16e715442f57364a06eb176abc64341144fd0be7a909a010a84b3358d7d6a966",
+      "reference_base_sha256": "005773ae7cf82af2fc138c99ce6e45d2d96431dad437dcf24a1ae2bab0a57107"
+    },
+    {
+      "path": "lib/modules/shared_rail_scmi.ko",
+      "reference_base_sha256": "dbbfe88974a0687d092e49a06e20ecea891371fa6f7cc7ce0e64ea7f96b4fc82"
+    },
+    {
+      "path": "lib/modules/shared_rail_vendor.ko",
+      "reference_base_sha256": "bfe30be57163b2ff445cd57e73811a096351993cea24bcc38b1c0a4b1a595c75"
+    },
+    {
+      "path": "lib/modules/sla.ko",
+      "reference_base_sha256": "c34b76be63293d15852e6d4c8304d5905d1b7d4ba2ddf6b9b1507379d2a88c1f"
+    },
+    {
+      "path": "lib/modules/slcan.ko",
+      "payload_sha256": "8c85cb9e82e0466d34e9b16b68d0cfb57ad0e9d0bc80b6a4444d5af2e5c4abac",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/slhc.ko",
+      "payload_sha256": "da66c0030db9282232accfd12aa83761d288b289b9a9807bdf6d971b905b6f72",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/slim-qcom-ngd-ctrl.ko",
+      "payload_sha256": "61982cbc902264bfa4875bf2d3874a2f85a1fd3355d18215df6c6411c50e7fcb",
+      "reference_base_sha256": "37b042b6c161b49174ce6749b491c673f3bfa7f7cb493948e53e4c1efefa2db1"
+    },
+    {
+      "path": "lib/modules/slimbus.ko",
+      "payload_sha256": "d8306d59f5d547ba7ede1b5f1a19a5e3b354a5057c6aae0364183567571b6b45",
+      "reference_base_sha256": "579566fef7207595418dc4dc96bbf1920e66d958843d207699f5232e848d53d3"
+    },
+    {
+      "path": "lib/modules/smcinvoke_dlkm.ko",
+      "payload_sha256": "b54ea41c388c9d09d387c66d1406f0c580f65196390f561b233866190b2fa9db",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/smcinvoke_mod.ko",
+      "reference_base_sha256": "58c230b912768bdb4ca7c6e7f47da23c1548b984a331f726413cfbef74a01c1c"
+    },
+    {
+      "path": "lib/modules/smem.ko",
+      "payload_sha256": "9364e3b4c97830d5de953b2ae73ff4e33c33d405e0bb4ef84658daf3676059ae",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/smp2p.ko",
+      "payload_sha256": "1d80c98946c38f3a169e02b0a0cffbf2c96db3723184da6fc5080b611770023b",
+      "reference_base_sha256": "4f88ce489942136f38d45e1b8ecc7a69adc7849d0cb3566c413b694cc3fe4495"
+    },
+    {
+      "path": "lib/modules/smp2p_sleepstate.ko",
+      "payload_sha256": "94f0118223720869ee65e72433b46b37362c2229d7d4d26c828f5631cdd8c0ce",
+      "reference_base_sha256": "32dbb659ebecd8ca486e07c195f824fd1f8d6186019d67f4005a50315162d7a0"
+    },
+    {
+      "path": "lib/modules/snd-soc-hdmi-codec.ko",
+      "payload_sha256": "1c71f544fd40853233c0f8837be28f12d922699c8c35ff8ee50862ac14be1931",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/snd-usb-audio-qmi.ko",
+      "payload_sha256": "749c69710a16fc11dac058f30dd4e1ea90a1fce9f9a0c6fd533d3c2820bec384",
+      "reference_base_sha256": "7632bf187038fa4dc469d8eb0a254d1de597aef04ee7eca9a4a9c3f54c80ab43"
+    },
+    {
+      "path": "lib/modules/snd_event_dlkm.ko",
+      "payload_sha256": "cc91e90bbbfcfdffbcd1256d0de4dc5b03e379307a508289473f71ed0ec51b4e",
+      "reference_base_sha256": "6baa3ae651c9a59569ea6fe69772d05d30825ae9203b60161d9eb835a30cbe02"
+    },
+    {
+      "path": "lib/modules/soc-topology-test.ko",
+      "payload_sha256": "46f7913334b54181faa3b52d99b38a54426ba98ae0119f4a61f85992e9cb1570",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/soc-utils-test.ko",
+      "payload_sha256": "e4415dfb6b6122bfa7620e6a9a3a72a1932f0f5660545bc5a059670227a55522",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/soc_sleep_stats.ko",
+      "reference_base_sha256": "c033946a9e5cfab31f5b1fc708d9a5eb0a010e785bb462f14cb5558085d53893"
+    },
+    {
+      "path": "lib/modules/socinfo.ko",
+      "payload_sha256": "cc9a88d0538a32d301a11d7f0380d04c13885c1d11ce7754094637ed95f88b33",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/spcom.ko",
+      "payload_sha256": "df6d4dbd90c212c7e803b5082a9efdbded2793996bd42d93688b508d50497be9",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/spf_core_dlkm.ko",
+      "payload_sha256": "bc09aac1a8cd8cef65ca57beb44b96fd7526e33bf3c6467d6a7e6729e59098ba",
+      "reference_base_sha256": "a22a49445d701d1d9b531dbb8379e3a8ab42926041a86a5d160a79765c4ac212"
+    },
+    {
+      "path": "lib/modules/spi-msm-geni.ko",
+      "payload_sha256": "948b6d8e276d1e64fcc4ec6d98c518e065c47e5cf96608dfca49ca636c83d2df",
+      "reference_base_sha256": "8766e9038c69aad97106bd364d0e67a7a3834a1e4170b1ee39865c1cf104b82b"
+    },
+    {
+      "path": "lib/modules/spmi-glink-debug.ko",
+      "reference_base_sha256": "5dca0eb1c9231366f72b8e5e5b3c7725322c95274897b836268f3144c1006941"
+    },
+    {
+      "path": "lib/modules/spmi-pmic-arb-debug.ko",
+      "payload_sha256": "b87dedb6c830dd1eb5238f1ce166b3285748b0e6f68071e9978e148972fc36a6",
+      "reference_base_sha256": "a2c737a37b207d5d1ebc45193093d0c079cd08253c92678f229651b2a9a33713"
+    },
+    {
+      "path": "lib/modules/spmi-pmic-arb.ko",
+      "payload_sha256": "999f8cfbda429de350ffb9cfd77aff80d0b45d5042d681963318259534536b1d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/sps_drv.ko",
+      "payload_sha256": "ff415b27931e82b13782a08307203bfb690eba45999006163d29471066496e8e",
+      "reference_base_sha256": "73a5e70ee5492ceb40137d4382f06bdc5bfba11d5d86ddc8a2b93fc937259db4"
+    },
+    {
+      "path": "lib/modules/spss_utils.ko",
+      "payload_sha256": "73a060ce6251dc276ccef94a2596096509283b37939320f5accc8a6bb547799b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/stm_console.ko",
+      "payload_sha256": "0d73f6b6b2ad03fba291be0f0685c1d0df0bbd1cd704413ce7e37e8b21fdf142",
+      "reference_base_sha256": "b89ec3b1833e3b01fe1fa645b3cb1c39dc4e1c8a8d14049e8bf4f6e012513bc9"
+    },
+    {
+      "path": "lib/modules/stm_core.ko",
+      "payload_sha256": "99b50ff002b9045b5f1151c345c0a59bb9659007ee2f944e91c2a4d9f9b3a00f",
+      "reference_base_sha256": "8a7d4ba1237d97df6ef5b5c63ce12095d4bf325a173ba4a812449629b07389f8"
+    },
+    {
+      "path": "lib/modules/stm_ftrace.ko",
+      "payload_sha256": "21e383a72dc1e953fd79ba94ae97cdf5f02f83b340232945418e2f0843839f30",
+      "reference_base_sha256": "1d0068e10b43463d037170d353c8c1dc65269c4dcc5560183c574ef879632b96"
+    },
+    {
+      "path": "lib/modules/stm_p_basic.ko",
+      "payload_sha256": "4ca9cc4a50b251b4e6f0fc352619a898542b5786c9adb24dcb0937507f2a07a6",
+      "reference_base_sha256": "06e45c9805eedf0a59a109237e1f9d49d4ba6548f58bb054295c44431eeebcfb"
+    },
+    {
+      "path": "lib/modules/stm_p_ost.ko",
+      "payload_sha256": "8906b92988aa1c26029d1546bb25f1edee84fb9ca3b26b289b5a191eea79f926",
+      "reference_base_sha256": "bf7a06993765532380deb098b6c227e313280ff080b744bf46f9ab12ab99650b"
+    },
+    {
+      "path": "lib/modules/stmvl53l5.ko",
+      "payload_sha256": "56d9ea233aafa7d041e59be282f0c30824917e0149131182b1a76ef8ccf30ea4",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/stub-regulator.ko",
+      "payload_sha256": "661906b12ca0317893543327bc8129a315ffd36927e49f1332984fb3a6c7db48",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/stub_dlkm.ko",
+      "payload_sha256": "64e3c9f08ba4f74b0f4edbc787921149ca92f6f425bc3a8c6980623cbc45ac2c",
+      "reference_base_sha256": "b292dc0a3fd62d4dda78cd2abd6881f53d4d274e1199ee18aad06886ec592352"
+    },
+    {
+      "path": "lib/modules/subsystem_sleep_stats.ko",
+      "reference_base_sha256": "589301aa58774a4a3198d3440c9e0fea8cce407c676bf0cda2cbb408aee7e4d1"
+    },
+    {
+      "path": "lib/modules/swr_ctrl_dlkm.ko",
+      "payload_sha256": "25144fd2640026a253c95a39608965c377333018ec966944e9f09a19b2f142ed",
+      "reference_base_sha256": "935c0281ed05b6fbe74f6d5bb36384f356e49da243fe112ba4be25615d69f198"
+    },
+    {
+      "path": "lib/modules/swr_dlkm.ko",
+      "payload_sha256": "805a560deb3d38beefecdd793d3426909070eaafa884b866afc16941d8bef6a7",
+      "reference_base_sha256": "8ac7e90e17370ad769ca647aa2486ec50fc0f55b72f1b4d7016e4f7e18d81c66"
+    },
+    {
+      "path": "lib/modules/swr_dmic_dlkm.ko",
+      "payload_sha256": "ae0533446f3d1453d81d2003de96a4791085b68839cff61fdba5c55d600ff458",
+      "reference_base_sha256": "d49ad9bdd8bd2703742fa688e204bbe708b8eb18b4a6bcbd536a95984f0cdb97"
+    },
+    {
+      "path": "lib/modules/swr_haptics_dlkm.ko",
+      "payload_sha256": "e024e89a91f32936aac9f024d0a68d629ed01d7e6c1fabdaa33ebcdc06151c5a",
+      "reference_base_sha256": "c38cf6734915e89154f35d790ad4f0b797ceef84cb0e15950c4941607a77c41d"
+    },
+    {
+      "path": "lib/modules/synaptics_dsx.ko",
+      "reference_base_sha256": "4c8ba2b0684fe16a3100ac391b03537746feb77eba9e9676bf873346c8426aba"
+    },
+    {
+      "path": "lib/modules/synaptics_tcm_core_module.ko",
+      "payload_sha256": "1f0558be2101735858ba1246cf69aefaba7b1acf473e6c3e9bf998c8914526d7",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/synaptics_tcm_reflash.ko",
+      "payload_sha256": "b7c3a55e4059ed930986520d7cc845bc6e49a988b82b8a54ee59963c135b1d63",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/synaptics_tcm_spi.ko",
+      "payload_sha256": "b78719373eb1fe93ed152d937b98fb1a034bb41a2f33b308dd019aeaa7699c9d",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/sync_fence.ko",
+      "payload_sha256": "b8ab87a5703d45abb17c0ca7d8d4ccb48f36ee1f7383585d9cf6149fae0722b8",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/synx-driver.ko",
+      "payload_sha256": "dd367303ad1dbe745ad1e3c7fc0198ba6543a937e2bd2c9537a1f67a395cf4f0",
+      "reference_base_sha256": "96093359be58acd546f18fdd9b2365dc75618783b4253009fe3692dc101771e7"
+    },
+    {
+      "path": "lib/modules/sys_pm_vx.ko",
+      "payload_sha256": "3a55e033cd6f564637695de1b591983b745f3feac3b859fbfbbb3e9022c2d1c1",
+      "reference_base_sha256": "8486a113213b207cbd61c4f4f31e1c2dc70ccf07d5d73baf6a5f46a780a567fb"
+    },
+    {
+      "path": "lib/modules/sysmon_subsystem_stats.ko",
+      "payload_sha256": "202003dfb370d4a82f77283082dc1bb4f882f1cfed1d2d619dda8805d8478ac6",
+      "reference_base_sha256": "3d50ec1dba737da942731b9e199288eb249aec2c466d2a4427da9c92a635e075"
+    },
+    {
+      "path": "lib/modules/thermal_pause.ko",
+      "payload_sha256": "f48de72e3ba36ec5ecc5af9d84f165719bf26db23dc81d16df4c6dc98208f40a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/time_test.ko",
+      "payload_sha256": "1b53ebe00d4cd4b11a9099375b6fdf661e14ce637831bedef49c2d3848d0d825",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/tipc.ko",
+      "payload_sha256": "ec9fbe4db83e1e7a8f82bc69b3a1b5bcb7f49ced16c852c3ab09953d94660865",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/tmecom-intf.ko",
+      "payload_sha256": "5c2fb26092e2fe2a84db340227aee76b2a00a8fda27dffe4ec0758f2e9867c0a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/tz_log.ko",
+      "reference_base_sha256": "af0d4457c241594053f418aadd9d76b04693069faddfc1b05aba2cd84691d050"
+    },
+    {
+      "path": "lib/modules/tz_log_dlkm.ko",
+      "payload_sha256": "895e45a13ec1a8c5aa95779ba856f65241dd62fd5062100cb2518720d7699e1b",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ucsi_glink.ko",
+      "reference_base_sha256": "57207fafe4d79bb335306284e47239875cd49818adc58b5c54f78c9dbdd1e66d"
+    },
+    {
+      "path": "lib/modules/ucsi_qti_glink.ko",
+      "payload_sha256": "48e5aa5a796418a14860182d24f532670252639706818c9591355e1e5bb17609",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ufs-qcom.ko",
+      "payload_sha256": "b524520136aff060cbe9f3f26515f578804594a9abddb5c07193bf24cbfabc1c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/ufshcd-crypto-qti.ko",
+      "payload_sha256": "6a8fc672a94c5c1e303a509e570aaca6a57a49ac8fdf2aea5a638a5c63997598",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/usb_bam.ko",
+      "payload_sha256": "607605b47835e74428b91d2f573e82bf773b2e6211c55e5f435fede62010a7df",
+      "reference_base_sha256": "53023728559c2419edbd6e82fd47e6e37fdf0cdfd362864cd25ff5d16696d841"
+    },
+    {
+      "path": "lib/modules/usb_f_ccid.ko",
+      "payload_sha256": "94b95b9becd45ab9aeec9fed5f6b6d0a2b6718a6090b684487e3b29371a2abcb",
+      "reference_base_sha256": "0342ab308ee866ef25a0afd5a330064806129a479c5334a38d28154c1282ea96"
+    },
+    {
+      "path": "lib/modules/usb_f_cdev.ko",
+      "payload_sha256": "38d0bc01c6d6a58a62a49f6c2b1f62d7801d0b48ecc938c2d91a9f8a1690e000",
+      "reference_base_sha256": "3c48fbcd4fcec85795a3d47b3f988189e9b405911115f71ad8cd7cdfc1e79b0c"
+    },
+    {
+      "path": "lib/modules/usb_f_diag.ko",
+      "reference_base_sha256": "3c6d05b0fe3eba40f7cd18b41455511a1f69cc6ca34acbe1b8b2e62aea6afae3"
+    },
+    {
+      "path": "lib/modules/usb_f_gsi.ko",
+      "payload_sha256": "8a41fdfdbd86f81bce89e80c3cd2d02660b6f1e86c7e2127087b1d1adccd0136",
+      "reference_base_sha256": "a79bcd7a7b82c5e38c4c22b5b45d5c3e28c39a5eba0f4e8877cbdde018912483"
+    },
+    {
+      "path": "lib/modules/usb_f_qdss.ko",
+      "payload_sha256": "7f353d61dfca1c6f26515b1f1d8b5d401aa18798a680e5178c7f67d354034b25",
+      "reference_base_sha256": "b5e40c18a21fedb56e770b04e1d2207cbd14189de829dd415f82cf4856bd8dcf"
+    },
+    {
+      "path": "lib/modules/usbmon.ko",
+      "payload_sha256": "f32f8ddb03c122e6f6c929368bf379667d54c6417d77445f98720abeff0c31cc",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/usbnet.ko",
+      "payload_sha256": "9fb0583c35bbf1b4e8307ae3645f5fb06b5f297ee6977fb7590bbbbb866d3db0",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/usbserial.ko",
+      "payload_sha256": "f94e004b243ad1b42fdc324a0b2e99030713e8d2f0aba61b19ffb24d902c3243",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/vcan.ko",
+      "payload_sha256": "06d1991110bf1740c58a2821d995ecd40b596b54e35064bbfe79d867a5029923",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/vcpu_stall_detector.ko",
+      "payload_sha256": "a1a7464451879a58a69291a65d02e149fee2ee519fafeba51f69c233398b0384",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/videocc-diwali.ko",
+      "reference_base_sha256": "728b5590eeee1a7aa1225276a1c088ef7c4ee0ae9ae6de2d6c68089be7cfa85b"
+    },
+    {
+      "path": "lib/modules/videocc-waipio.ko",
+      "payload_sha256": "cda1fb6aa23025e7aef37865fd5df5acd66174740dce8b65f25fb088cee22186",
+      "reference_base_sha256": "d39c1bbf1dc519d81df17b51a0cc1ac20cbc7a7741af86834d613ff68ec54625"
+    },
+    {
+      "path": "lib/modules/virtio_balloon.ko",
+      "payload_sha256": "66a8a39592f77e8af304987c3717dd1c9492e46e04553ebda3b1ddb060f1c020",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/virtio_blk.ko",
+      "payload_sha256": "bb4b09cd8aee69b130e28672bc6a7ed910189d0d3e76bc206ad0c6e06d755339",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/virtio_console.ko",
+      "payload_sha256": "5cdecb28d33f5892b803ba5f2798df18b512d817317678e034bfc9bce0fcf264",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/virtio_pci.ko",
+      "payload_sha256": "c2c28a3a59a804484e494ee1eec71ead22908d8c0e372797c42d9b6904bc9a11",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/virtio_pci_legacy_dev.ko",
+      "payload_sha256": "b11315de249df98de9f9f886ce2058baee69f5b1c379e8eccf6492d76658a8e5",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/virtio_pci_modern_dev.ko",
+      "payload_sha256": "fb9d880cc1a699b6f01c3eb4a34bb407e0f7de20d24551daa22c57b0515837a6",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/vmw_vsock_virtio_transport.ko",
+      "payload_sha256": "af0765deaf3bb0c2eac949c76cc8aae1de2605a4481fff93128d1d56cfa6b332",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/wcd937x_dlkm.ko",
+      "reference_base_sha256": "d1861a339001ea66366487dff1c9f66a9614b1f5ed95467edfa4e2d772947932"
+    },
+    {
+      "path": "lib/modules/wcd937x_slave_dlkm.ko",
+      "reference_base_sha256": "a70d24f9ae6537bdb3ddf99d357eed0910b3aa5bf254792edc5a731d47467644"
+    },
+    {
+      "path": "lib/modules/wcd938x_dlkm.ko",
+      "payload_sha256": "7a1525223f61dd3530fdfdde29ffc21eb37bc523f35eb9232ccc03bfb05e6f3f",
+      "reference_base_sha256": "e7da514714d1439a789f85e39208779de3ef65ef7b2d5a7813c84195fcf2ae17"
+    },
+    {
+      "path": "lib/modules/wcd938x_slave_dlkm.ko",
+      "payload_sha256": "9a4e58967e7c12a1da5bf6cf452befdc332aba12d023b78985bb05593c23a100",
+      "reference_base_sha256": "84b840216375bbc28b52a025022d1c2df592fee365598220d239ebedd083b198"
+    },
+    {
+      "path": "lib/modules/wcd9xxx_dlkm.ko",
+      "payload_sha256": "4eca2de7d8ca07f868d571b11c99674697a84c8d8edf03bade32baabd4c32572",
+      "reference_base_sha256": "2f6be78aac9ccefb8bcf4967760b5e98fda075884355e2d59f60d5a653db13d3"
+    },
+    {
+      "path": "lib/modules/wcd_core_dlkm.ko",
+      "payload_sha256": "5ca36c65855e24fbed04002c3225774c851c112f790d4957728098b7d7dc431d",
+      "reference_base_sha256": "a7cfe75576b7d79b1c4b5fc466cc419518fe0cfaac978b600a660b2510adfbe8"
+    },
+    {
+      "path": "lib/modules/wl2866d.ko",
+      "payload_sha256": "d1d26cacbfd652b2162575ee9b979becffac9007d1906a0f2a595edc754133da",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/wl2866d_ldo.ko",
+      "payload_sha256": "6ea925e884a308250eeca630ea23f52b79217dffc409f061af8fc59869b3b77c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/wlan_firmware_service.ko",
+      "payload_sha256": "dc82019e149d391336a1b783b3942ab9f61c5a32b9ad5441681c26f7f5eaae75",
+      "reference_base_sha256": "50e4da268e8827c591fe92a828768ccfbb36a2e605dfefa5cb45d871adf25c36"
+    },
+    {
+      "path": "lib/modules/wsa881x_dlkm.ko",
+      "reference_base_sha256": "6875c68b9154a4bf4ca652c2e14afe56ddd52b9c9c35128aadcc2c1abf7a9557"
+    },
+    {
+      "path": "lib/modules/wsa883x_dlkm.ko",
+      "payload_sha256": "2a3646822683848965985d17d6cb7a4c9cc65d10d69c14c3bf437c885dec5b99",
+      "reference_base_sha256": "1024bf26d317c936509e389d8af9ffba8384e712078ca43099369d2ade3e6871"
+    },
+    {
+      "path": "lib/modules/wwan.ko",
+      "payload_sha256": "454928a1a0cf8c16ee460194a3da03113b6b9b4d06d41777002082473c68588c",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/xhci-pci-renesas.ko",
+      "payload_sha256": "3abd7f4b0f4500e01f2a3e0ebd90af2f29de75ae02f97427abbb763eb1f969f2",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/xhci-pci.ko",
+      "payload_sha256": "3394b1a12c91dd9946241593ab7a55fd89386c988fea837c59dd5f0fc7e1c315",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/xhci-sideband.ko",
+      "payload_sha256": "37994da523ff9896366f07b49428679d4247e14f6e8324736e07a35ab569274a",
+      "reference_base_sha256": null
+    },
+    {
+      "path": "lib/modules/xiaomi_touch.ko",
+      "payload_sha256": "b8157258e4c525427c80ea55d190fb40ba0dca58827f314debdf5e0df9c70ffe",
+      "reference_base_sha256": "2fc2215d272ca8af85b6d6ac90de4680a8da5468dcfe69a865ff199da3b404a5"
+    },
+    {
+      "path": "lib/modules/xiaomifp.ko",
+      "reference_base_sha256": "d5fb54b18c951de8b4f6772e2a9916832d2a990b1304fe98a0ea013a0276b5b9"
+    },
+    {
+      "path": "lib/modules/xlogchar.ko",
+      "reference_base_sha256": "a25c56dd397a73c9042b150791d1e5e59d77d934812425b3abce3e91fa941eb2"
+    },
+    {
+      "path": "lib/modules/zram.ko",
+      "payload_sha256": "3dbf093b286eb4fbca7fad939482ed549085437136d89a95d3ee2be0db955979",
+      "reference_base_sha256": "61d68d1f82aaed39098357359f253fc612b37e81684ee75a96af66fdd4a03944"
+    },
+    {
+      "path": "lib/modules/zsmalloc.ko",
+      "payload_sha256": "9a2d24a9cbddc263577dcb42a5b422fd81a0b865d6f362205d747e6a3529e632",
+      "reference_base_sha256": "df8b0c667acc52c884f1e3cdf33c6721a0a7dbbe8f8dbcf5cf307a8bb53a15af"
+    }
+  ]
+}

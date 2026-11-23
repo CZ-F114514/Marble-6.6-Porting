@@ -1,0 +1,140 @@
+--- a/drivers/ufs/host/ufs-qcom.c
++++ b/drivers/ufs/host/ufs-qcom.c
+@@ -637,13 +637,8 @@
+ 	if (host->hba->caps & UFSHCD_CAP_CRYPTO) {
+ 		err = qcom_ice_resume(host->ice);
+ 
+-		if (err) {
+-			dev_warn(
+-				host->hba->dev,
+-				"ICE could not be resumed err=%d. Disabling inline encryption support.\n",
+-				err);
+-			host->hba->caps &= ~UFSHCD_CAP_CRYPTO;
+-		}
++		if (err)
++			dev_err(host->hba->dev, "ICE resume failed: %d\n", err);
+ 		return err;
+ 	}
+ 	return 0;
+@@ -2098,20 +2093,33 @@
+ static int ufs_qcom_resume(struct ufs_hba *hba, enum ufs_pm_op pm_op)
+ {
+ 	struct ufs_qcom_host *host = ufshcd_get_variant(hba);
++	bool lanes_were_enabled = host->is_lane_clks_enabled;
+ 	int err;
+ 
+ 	if (host->vddp_ref_clk && (hba->rpm_lvl > UFS_PM_LVL_3 ||
+-				   hba->spm_lvl > UFS_PM_LVL_3))
+-		ufs_qcom_enable_vreg(hba->dev,
+-				      host->vddp_ref_clk);
+-
+-	if (host->parent_vreg)
+-		ufs_qcom_enable_vreg(hba->dev, host->parent_vreg);
+-
+-	ufs_qcom_ice_resume(host);
++				   hba->spm_lvl > UFS_PM_LVL_3)) {
++		err = ufs_qcom_enable_vreg(hba->dev, host->vddp_ref_clk);
++		if (err) {
++			dev_err(hba->dev, "UFS resume ref-clock supply: %d\n", err);
++			return err;
++		}
++	}
++
++	if (host->parent_vreg) {
++		err = ufs_qcom_enable_vreg(hba->dev, host->parent_vreg);
++		if (err) {
++			dev_err(hba->dev, "UFS resume parent supply: %d\n", err);
++			return err;
++		}
++	}
++
+ 	err = ufs_qcom_enable_lane_clks(host);
+ 	if (err)
+ 		return err;
++
++	err = ufs_qcom_ice_resume(host);
++	if (err && !lanes_were_enabled)
++		ufs_qcom_disable_lane_clks(host);
+ 
+ 	ufs_qcom_log_str(host, "$,%d,%d,%d,%d,%d,%d\n",
+ 			pm_op, hba->rpm_lvl, hba->spm_lvl, hba->uic_link_state,
+@@ -2119,7 +2127,7 @@
+ 	if (host->dbg_en)
+ 		trace_ufs_qcom_resume(dev_name(hba->dev), pm_op, hba->rpm_lvl, hba->spm_lvl,
+ 				hba->uic_link_state, hba->curr_dev_pwr_mode, err);
+-	return 0;
++	return err;
+ }
+ 
+ static int ufs_qcom_icc_set_bw(struct ufs_qcom_host *host, u32 mem_bw, u32 cfg_bw)
+@@ -2486,6 +2494,25 @@
+ 	return lvl >= 0 && lvl < UFS_PM_LVL_MAX;
+ }
+ 
++#ifdef MARBLE_UFS_SPM_LEVEL2
++static bool ufs_qcom_is_marble(void)
++{
++	struct device_node *root;
++	const char *model;
++	bool marble;
++
++	root = of_find_node_by_path("/");
++	if (!root)
++		return false;
++
++	marble = of_device_is_compatible(root, "qcom,ukee") &&
++		 !of_property_read_string(root, "model", &model) &&
++		 !strcmp(model, "Marble based on Qualcomm Technologies, Inc SM7475");
++	of_node_put(root);
++	return marble;
++}
++#endif
++
+ static void ufs_qcom_parse_pm_levels(struct ufs_hba *hba)
+ {
+ 	struct device *dev = hba->dev;
+@@ -2502,6 +2529,13 @@
+ 		ufshcd_is_valid_pm_lvl(spm_lvl))
+ 		hba->spm_lvl = spm_lvl;
+ 
++#ifdef MARBLE_UFS_SPM_LEVEL2
++	/* Keep the UniPro link active during system suspend for the A/B test. */
++	if (ufs_qcom_is_marble()) {
++		hba->spm_lvl = UFS_PM_LVL_2;
++		dev_info(dev, "Marble UFS diagnostic: system PM level 2\n");
++	}
++#endif
+ }
+ 
+ static void ufs_qcom_override_pa_tx_hsg1_sync_len(struct ufs_hba *hba)
+@@ -2765,11 +2799,12 @@
+ 
+ 			if (!host->ref_clki->enabled) {
+ 				err = clk_prepare_enable(host->ref_clki->clk);
+-				if (!err)
+-					host->ref_clki->enabled = on;
+-				else
++				if (err) {
+ 					dev_err(hba->dev, "%s: Fail dev-ref-clk enabled, ret=%d\n",
+ 						__func__, err);
++					return err;
++				}
++				host->ref_clki->enabled = true;
+ 			}
+ 
+ 			if (!host->core_unipro_clki->enabled) {
+--- a/drivers/soc/qcom/ice.c
++++ b/drivers/soc/qcom/ice.c
+@@ -323,7 +323,11 @@
+ 
+ 	qcom_ice_enable_standard_mode(ice);
+ 	qcom_ice_hwkm_init(ice);
+-	return qcom_ice_wait_bist_status(ice);
++
++	err = qcom_ice_wait_bist_status(ice);
++	if (err && ice->handle_clks)
++		clk_disable_unprepare(ice->core_clk);
++	return err;
+ }
+ EXPORT_SYMBOL_GPL(qcom_ice_resume);
+ 

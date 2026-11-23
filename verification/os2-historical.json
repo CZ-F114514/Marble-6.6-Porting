@@ -1,0 +1,63 @@
+{
+  "clean_hypert_fixture": false,
+  "device_tested": false,
+  "disabled_source_fixture": false,
+  "images": {
+    "nova": {
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "69db6584465b1061dbecfea825dc0b22d163e5c466f06a5d86e01b5a711c82bb"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "5d9f08e2b809aab5afe39431dfd6abfed751fdc0085ddef40dd0b2bdeafcc000"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "d53ab31449340d6432191fa56d91b638042038bcb5ca57029b93407bbf26f103"
+      },
+      "vendor": {
+        "bytes": 1645318144,
+        "sha256": "c5309d14ac93f451202076bf7b5e759ce58980941b9fa57cf93f2ad1a37dfe62"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "0735aa6bf308d974c12c1b548311c1705bdfa457125d8e0963f6b8e59574e13f"
+      },
+      "vendor_dlkm": {
+        "bytes": 296747008,
+        "sha256": "14069f7196522f7b30a7a5f1f755787bbe3ca669dd71dad60a0d813fce84678d"
+      }
+    },
+    "rootless": {
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "7b4984e6b8fd2cf23f50437d1c4dbbf4f8959acc31fdf5907dce983a3a338c07"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "5d9f08e2b809aab5afe39431dfd6abfed751fdc0085ddef40dd0b2bdeafcc000"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "7f2c2cb502954a589fed16f4afdb2df064e13323235661464c62da1b2ff6ae00"
+      },
+      "vendor": {
+        "bytes": 1645318144,
+        "sha256": "cdb0d53a8cda6502c0c6a462e9d972fe4e20703ceb1dbf5f6187159ca3008039"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "0735aa6bf308d974c12c1b548311c1705bdfa457125d8e0963f6b8e59574e13f"
+      },
+      "vendor_dlkm": {
+        "bytes": 296747008,
+        "sha256": "6df8223c486a890e82717850289fb4d98161897d0c722d7a120945d95786e712"
+      }
+    }
+  },
+  "package_sha256": "bdcb97137b3219c680f2d369d9193c6ae0c9fb3e07f13ff7005652d73887985d",
+  "retained_vbmeta": [],
+  "rom_profile": "os2-215-marble",
+  "vbmeta_flags": 3
+}

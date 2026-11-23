@@ -1,0 +1,41 @@
+{
+  "package_sha256": "bdcb97137b3219c680f2d369d9193c6ae0c9fb3e07f13ff7005652d73887985d",
+  "kernels": {
+    "rootless": {
+      "sha256": "7067a98c2517bc72144bebf683aed4b6d4c60a64305844601423d7fac3e13d1a",
+      "release": "6.6.144-4k-marble-r1",
+      "all_import_crcs_match": true,
+      "embedded_signer": true,
+      "pid_ns": true
+    },
+    "nova": {
+      "sha256": "301600a1d4c86fa626928ac1e8c260232f9e2a8cea50f99c6bf65cd516f92e89",
+      "release": "6.6.144-4k-marble-r1",
+      "all_import_crcs_match": true,
+      "embedded_signer": true,
+      "pid_ns": true
+    }
+  },
+  "modules": {
+    "lib/modules/smcinvoke_dlkm.ko": {
+      "sha256": "b54ea41c388c9d09d387c66d1406f0c580f65196390f561b233866190b2fa9db",
+      "signature_verified": true,
+      "imports": 105
+    },
+    "lib/modules/qseecom_dlkm.ko": {
+      "sha256": "77d2e20ea713dea57df8c0bb3206ee6809236d1b007f0ed639b1db29fa0b5c70",
+      "signature_verified": true,
+      "imports": 109
+    }
+  },
+  "dependencies": {
+    "load_first": "/vendor_dlkm/lib/modules/qseecom_dlkm.ko",
+    "consumer": "/vendor_dlkm/lib/modules/smcinvoke_dlkm.ko",
+    "affected_rows": [
+      "/vendor_dlkm/lib/modules/hdcp_qseecom_dlkm.ko",
+      "/vendor_dlkm/lib/modules/msm_drm.ko",
+      "/vendor_dlkm/lib/modules/smcinvoke_dlkm.ko"
+    ],
+    "modules_dep_sha256": "bdb954ff36bb8be00540fffa83ac27022979d6c93bd0a56226134981ad79fc04"
+  }
+}

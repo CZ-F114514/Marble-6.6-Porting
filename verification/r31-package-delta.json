@@ -1,0 +1,22 @@
+{
+  "base_sha256": "851bf774ac276e0b8c537c214ea114a89fc44661d6a092adcf2806350c30d287",
+  "modified_components": [
+    "lib/modules/modules.dep",
+    "lib/modules/qseecom_dlkm.ko",
+    "lib/modules/smcinvoke_dlkm.ko"
+  ],
+  "modified_outer_members": [
+    "components.zip",
+    "overwrite.json",
+    "profile.json",
+    "stage/recipes.py"
+  ],
+  "protected_unchanged_sha256": {
+    "hardware/dtbo": "1415e798070b18ce7bb19ea8d087ee3299a116127a0b78caf7094ecfd1c53442",
+    "install.sh": "265635437e97709295ac85f19f28647a5dfecdfe3cd7f15bbce25a4a7b385a42",
+    "kernels/nova": "301600a1d4c86fa626928ac1e8c260232f9e2a8cea50f99c6bf65cd516f92e89",
+    "kernels/rootless": "7067a98c2517bc72144bebf683aed4b6d4c60a64305844601423d7fac3e13d1a",
+    "module-layout.json": "b9ae33969bd004ec34b7728f29576daba6ca791848ae9f93a47baefed2825861"
+  },
+  "release_sha256": "bdcb97137b3219c680f2d369d9193c6ae0c9fb3e07f13ff7005652d73887985d"
+}

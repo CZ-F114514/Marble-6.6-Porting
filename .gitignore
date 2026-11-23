@@ -1,0 +1,13 @@
+/local-inputs/
+/build/
+/out/
+__pycache__/
+*.img
+*.bin
+*.zip
+*.ko
+*.so
+*.pem
+*.key
+*.p12
+*.pkcs12

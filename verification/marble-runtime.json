@@ -1,0 +1,32 @@
+{
+  "release": "6.6.144-4k-marble-r1",
+  "slot": "_a",
+  "tainted": 4612,
+  "out_of_tree_flagged_modules": 81,
+  "avb_flags": 3,
+  "verifiedbootstate": "orange",
+  "flash_locked": 0,
+  "partition_sha256": {
+    "boot": "b14e2678c2d9511d10326e040f144606f54f551add84102bf9a335d02fb59c4e",
+    "vendor_boot": "81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698",
+    "vendor_dlkm": "3c922f75a4295570af68ece4a93b41961eabfe642a052d44468aad002d0670f4",
+    "vbmeta": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+  },
+  "selinux_mode": "Enforcing",
+  "permissive_types": [
+    "ksu"
+  ],
+  "policy_sha256": "64b6af52dfd7296649561f470d308a4a529f20d26a6d0c56b0905a59334b366b",
+  "mounts": {
+    "shell": {
+      "overlay_entries": 188,
+      "debugfs_count": 1
+    },
+    "init": {
+      "overlay_entries": 188,
+      "debugfs_count": 1
+    }
+  },
+  "vendor_dlkm": "erofs,ro",
+  "runtime_modified": false
+}

@@ -1,0 +1,60 @@
+{
+  "release": "bdcb97137b3219c680f2d369d9193c6ae0c9fb3e07f13ff7005652d73887985d",
+  "installer_checks": 38,
+  "kernels": {
+    "rootless": {
+      "fresh_compile": "Image and in-tree modules",
+      "compiled_image_sha256": "e7681ff867520e7b267165e99c30ffb20b740deb00eb57c0466e7172db473b98",
+      "r31_payload_sha256": "7067a98c2517bc72144bebf683aed4b6d4c60a64305844601423d7fac3e13d1a",
+      "same_image_as_r31": false,
+      "config_sha256": "2ed41db882119d70b14e24cf754f6b9ac3af4a9cd3a4d7e86923f75f971ca4e2",
+      "module_symvers_sha256": "9beccfe3e10496dbaa049f87b94d71109d722f876a52a1b29f4d7fdaa72cc1b8",
+      "symbol_table_matches_archive": true,
+      "public_signer_sha256": "390ae2ce5b05f9cef460a454b383b16dc0fc89acdade92eae066012f6fefab67",
+      "image_check": {
+        "release": "6.6.144-4k-marble-r1",
+        "dirty": false,
+        "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5)",
+        "android_config": [
+          "CONFIG_ARM64_4K_PAGES",
+          "CONFIG_BOOT_CONFIG",
+          "CONFIG_PID_NS",
+          "CONFIG_ANDROID_BINDER_IPC",
+          "CONFIG_ANDROID_BINDERFS",
+          "CONFIG_SECCOMP_FILTER",
+          "CONFIG_SECURITY_SELINUX",
+          "CONFIG_MODVERSIONS",
+          "CONFIG_MODULE_SIG"
+        ],
+        "ksu": false
+      }
+    },
+    "nova": {
+      "fresh_compile": "Image and in-tree modules",
+      "compiled_image_sha256": "8de4b3e439b4f30eb17fe414e6deb98bef863c578976ffb5ee2382e5f1219a92",
+      "r31_payload_sha256": "301600a1d4c86fa626928ac1e8c260232f9e2a8cea50f99c6bf65cd516f92e89",
+      "same_image_as_r31": false,
+      "config_sha256": "35ae894c485208b6f4067f71a90e4a568c7f18d7a590c4581d658daea91f6dcf",
+      "module_symvers_sha256": "9beccfe3e10496dbaa049f87b94d71109d722f876a52a1b29f4d7fdaa72cc1b8",
+      "symbol_table_matches_archive": true,
+      "public_signer_sha256": "390ae2ce5b05f9cef460a454b383b16dc0fc89acdade92eae066012f6fefab67",
+      "image_check": {
+        "release": "6.6.144-4k-marble-r1",
+        "dirty": false,
+        "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5)",
+        "android_config": [
+          "CONFIG_ARM64_4K_PAGES",
+          "CONFIG_BOOT_CONFIG",
+          "CONFIG_PID_NS",
+          "CONFIG_ANDROID_BINDER_IPC",
+          "CONFIG_ANDROID_BINDERFS",
+          "CONFIG_SECCOMP_FILTER",
+          "CONFIG_SECURITY_SELINUX",
+          "CONFIG_MODVERSIONS",
+          "CONFIG_MODULE_SIG"
+        ],
+        "ksu": true
+      }
+    }
+  }
+}

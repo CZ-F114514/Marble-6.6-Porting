@@ -1,0 +1,99 @@
+--- a/kernel/sched/core.c
++++ b/kernel/sched/core.c
+@@ -3406,7 +3406,8 @@
+ }
+ 
+ static int
+-__sched_setaffinity(struct task_struct *p, struct affinity_context *ctx);
++__sched_setaffinity(struct task_struct *p, struct affinity_context *ctx,
++		     bool diagnose_relax);
+ 
+ /*
+  * Restore the affinity of a task @p which was previously restricted by a
+@@ -3427,7 +3428,7 @@
+ 	 * Try to restore the old affinity mask with __sched_setaffinity().
+ 	 * Cpuset masking will be done there too.
+ 	 */
+-	ret = __sched_setaffinity(p, &ac);
++	ret = __sched_setaffinity(p, &ac, true);
+ 	WARN_ON_ONCE(ret);
+ }
+ 
+@@ -8510,10 +8511,13 @@
+ #endif
+ 
+ static int
+-__sched_setaffinity(struct task_struct *p, struct affinity_context *ctx)
+-{
++__sched_setaffinity(struct task_struct *p, struct affinity_context *ctx,
++		     bool diagnose_relax)
++{
++	const char *phase = "deadline_check";
++	cpumask_var_t cpus_allowed, new_mask, requested;
++	bool have_request = false;
+ 	int retval;
+-	cpumask_var_t cpus_allowed, new_mask;
+ 
+ 	if (!alloc_cpumask_var(&cpus_allowed, GFP_KERNEL))
+ 		return -ENOMEM;
+@@ -8523,6 +8527,16 @@
+ 		goto out_free_cpus_allowed;
+ 	}
+ 
++	/* Snapshot the saved user mask with its publisher's lock for diagnostics. */
++	if (diagnose_relax && alloc_cpumask_var(&requested, GFP_KERNEL)) {
++		unsigned long irqflags;
++
++		raw_spin_lock_irqsave(&p->pi_lock, irqflags);
++		cpumask_copy(requested, task_user_cpus(p));
++		raw_spin_unlock_irqrestore(&p->pi_lock, irqflags);
++		have_request = true;
++	}
++
+ 	cpuset_cpus_allowed(p, cpus_allowed);
+ 	cpumask_and(new_mask, ctx->new_mask, cpus_allowed);
+ 
+@@ -8533,6 +8547,7 @@
+ 	if (retval)
+ 		goto out_free_new_mask;
+ 
++	phase = "submit_mask";
+ 	retval = __set_cpus_allowed_ptr(p, ctx);
+ 	if (retval)
+ 		goto out_free_new_mask;
+@@ -8560,11 +8575,26 @@
+ 			if (WARN_ON_ONCE(empty))
+ 				cpumask_copy(new_mask, cpus_allowed);
+ 		}
++		phase = "cpuset_race";
+ 		__set_cpus_allowed_ptr(p, ctx);
+ 		retval = -EINVAL;
+ 	}
+ 
+ out_free_new_mask:
++	if (have_request && retval == -EINVAL) {
++		char comm[TASK_COMM_LEN];
++
++		get_task_comm(comm, p);
++		pr_info_ratelimited("marble-affinity: pid=%d comm=%s phase=%s ret=%d requested=%*pbl cpuset=%*pbl target=%*pbl active=%*pbl online=%*pbl\n",
++				    task_pid_nr(p), comm, phase, retval,
++				    cpumask_pr_args(requested),
++				    cpumask_pr_args(cpus_allowed),
++				    cpumask_pr_args(new_mask),
++				    cpumask_pr_args(cpu_active_mask),
++				    cpumask_pr_args(cpu_online_mask));
++	}
++	if (have_request)
++		free_cpumask_var(requested);
+ 	free_cpumask_var(new_mask);
+ out_free_cpus_allowed:
+ 	free_cpumask_var(cpus_allowed);
+@@ -8631,7 +8661,7 @@
+ 		.flags     = SCA_USER,
+ 	};
+ 
+-	retval = __sched_setaffinity(p, &ac);
++	retval = __sched_setaffinity(p, &ac, false);
+ 	trace_android_rvh_sched_setaffinity(p, in_mask, &retval);
+ 	kfree(ac.user_mask);
+ 

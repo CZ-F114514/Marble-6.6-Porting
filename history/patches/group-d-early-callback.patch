@@ -1,0 +1,90 @@
+--- a/smcinvoke/compat/smcinvoke.c
++++ b/smcinvoke/compat/smcinvoke.c
+@@ -1731,6 +1731,9 @@
+ 	hash_add(srvr_info->reqs_table, &cb_txn->hash, cb_txn->txn_id);
+ 	mutex_unlock(&g_smcinvoke_lock);
+ 
++	pr_info_ratelimited("MarbleD queue pid=%d tgid=%d server=%u txn=%u op=%u counts=%#x\n",
++			    current->pid, current->tgid, server_id,
++			    cb_txn->txn_id, cb_req->hdr.op, cb_req->hdr.counts);
+ 	trace_process_tzcb_req_wait(cb_req->hdr.tzhandle, cbobj_retries, cb_txn->txn_id,
+ 			current->pid, current->tgid, srvr_info->state, srvr_info->server_id,
+ 			cb_reqs_inflight);
+@@ -1992,6 +1995,12 @@
+ 					out_paddr, out_buf_len, &req->result,
+ 					&response_type, &data, in_shm, out_shm);
+ 
++			if ((!retry_count && ret == -EBUSY) ||
++			    (!ret && is_inbound_req(response_type)))
++				pr_info_ratelimited("MarbleD scm pid=%d tgid=%d cmd=%#x rc=%d type=%#llx\n",
++						    current->pid, current->tgid, cmd, ret,
++						    ret ? 0 : response_type);
++
+ 			if (ret == -EBUSY) {
+ 				smci_err_ratelimited("Secure side is busy, retry_count = %d\n",
+ 						retry_count);
+@@ -2021,9 +2030,13 @@
+ 		/* process listener request */
+ 		if (response_type == QSEOS_RESULT_INCOMPLETE ||
+ 				response_type == QSEOS_RESULT_BLOCKED_ON_LISTENER) {
++			pr_info_ratelimited("MarbleD qsee-handoff pid=%d tgid=%d type=%#llx listener=%u\n",
++					    current->pid, current->tgid, response_type, data);
+ 			ret = qseecom_process_listener_from_smcinvoke(
+ 					&req->result, &response_type, &data);
+ 
++			pr_info_ratelimited("MarbleD qsee-return pid=%d tgid=%d rc=%d type=%#llx data=%u\n",
++					    current->pid, current->tgid, ret, response_type, data);
+ 			trace_prepare_send_scm_msg(response_type, req->result);
+ 
+ 			if (!req->result &&
+@@ -2821,6 +2834,9 @@
+ 		cb_txn = find_cbtxn_locked(server_info, user_args.txn_id,
+ 				SMCINVOKE_REQ_PROCESSING);
+ 		mutex_unlock(&g_smcinvoke_lock);
++		pr_info_ratelimited("MarbleD reply pid=%d tgid=%d legacy=%u server=%u txn=%llu matched=%u\n",
++				    current->pid, current->tgid, legacy, server_obj->server_id,
++				    user_args.txn_id, !!cb_txn);
+ 		/*
+ 		 * cb_txn can be null if userspace provides wrong txn id OR
+ 		 * invoke thread died while server was processing cb req.
+@@ -2836,6 +2852,8 @@
+ 		}
+ 		ret = marshal_out_tzcb_req(&user_args, cb_txn,
+ 				cb_txn->filp_to_release, legacy);
++		pr_info_ratelimited("MarbleD reply-marshal pid=%d tgid=%d txn=%llu rc=%d\n",
++				    current->pid, current->tgid, user_args.txn_id, ret);
+ 		/*
+ 		 * if client did not set error and we get error locally,
+ 		 * we return local error to TA
+@@ -2927,6 +2945,10 @@
+ 			kref_put(&cb_txn->ref_cnt, delete_cb_txn_locked);
+ 			mutex_unlock(&g_smcinvoke_lock);
+ 
++			if (legacy)
++				pr_info_ratelimited("MarbleD delivery pid=%d tgid=%d server=%u txn=%llu op=%u counts=%#x\n",
++						    current->pid, current->tgid, server_obj->server_id,
++						    user_args.txn_id, user_args.op, user_args.counts);
+ 			trace_process_accept_req_placed(current->pid, current->tgid);
+ 
+ 			if (!legacy)
+@@ -3190,6 +3212,11 @@
+ {
+ 	long ret = 0;
+ 
++	if (cmd == SMCINVOKE_IOCTL_LEGACY_INVOKE_REQ &&
++	    !memcmp(current->group_leader->comm, "ssgtzd", sizeof("ssgtzd")))
++		pr_info_ratelimited("MarbleD legacy-invoke pid=%d tgid=%d cmd=%#x\n",
++				    current->pid, current->tgid, cmd);
++
+ 	switch (cmd) {
+ 	case SMCINVOKE_IOCTL_LEGACY_INVOKE_REQ:
+ 	case SMCINVOKE_IOCTL_INVOKE_REQ:
+@@ -3206,6 +3233,8 @@
+ 	case SMCINVOKE_IOCTL_LEGACY_ACK_LOCAL_OBJ:
+ 	case SMCINVOKE_IOCTL_ACK_LOCAL_OBJ:
+ 		ret = process_ack_local_obj(filp, cmd, arg);
++		pr_info_ratelimited("MarbleD ack pid=%d tgid=%d cmd=%#x rc=%ld\n",
++				    current->pid, current->tgid, cmd, ret);
+ 		break;
+ 	case SMCINVOKE_IOCTL_LOG:
+ 		ret = process_log_info(filp, cmd, arg);

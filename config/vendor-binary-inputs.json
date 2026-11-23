@@ -1,0 +1,146 @@
+[
+  {
+    "base_sha256": "c69ec2a201f0db9bd940b290e60a8af19ff069ae1287f5c37bd8762723f6f520",
+    "bytes": 71185,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/bin/hw/vendor.xiaomi.hw.touchfeature@1.0-service",
+    "payload_sha256": "00fc664ab24c28f7d4736eb6e11904451a426aa02153c239e3c6229da6c6fc73",
+    "purpose": "touch"
+  },
+  {
+    "base_sha256": "389d551584b569fab32321bbb6156ed000c1bab3c94b02f57bc23233039532b8",
+    "bytes": 1869,
+    "origin_status": "derive_from_rom_configuration",
+    "path": "vendor/bin/vendor_modprobe.sh",
+    "payload_sha256": "521f75f7c5796bf588902561aa1973ec155b4abcf5d1960d984a426208e25620",
+    "purpose": "init"
+  },
+  {
+    "base_sha256": "3a44fdf3c9d920b1eee875d3dbc859b788a438e99feff8899b485a47e31d84bb",
+    "bytes": 118045,
+    "origin_status": "derive_from_rom_configuration",
+    "path": "vendor/etc/selinux/vendor_file_contexts",
+    "payload_sha256": "260502c01df2293931e392d236adb73545e5346231429ae8937ca35bed3e24d7",
+    "purpose": "selinux"
+  },
+  {
+    "base_sha256": "62476865da5b81f9c252fdc14441811c71e95d69b8acfbcaca5d13d866ea2c83",
+    "bytes": 29252,
+    "origin_status": "derive_from_rom_configuration",
+    "path": "vendor/etc/ueventd.rc",
+    "payload_sha256": "2208ba341e4dc47ee7fe46c7475611ad3f36c1846af04168df4819c85226cf62",
+    "purpose": "ueventd"
+  },
+  {
+    "base_sha256": "16b0c39b9c3e3043ec56e11967a8e29c391941b1a86a86b1efb421e6aaee58cf",
+    "bytes": 752984,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib/hw/vendor.xiaomi.sensor.citsensorservice@2.0-impl.so",
+    "payload_sha256": "05fc028d54987682ca5a12fa7d88695eaa4200608520d5bd887a61a11098e1ef",
+    "purpose": "sensors"
+  },
+  {
+    "base_sha256": null,
+    "bytes": 15096,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib64/android.hardware.common-V2-ndk.so",
+    "payload_sha256": "68171fb9c45d85e915b528c8954613ded3034ad7bf86530c2a478e2991e9057d",
+    "purpose": "fastrpc"
+  },
+  {
+    "base_sha256": "9161157bc7b63e956c5f70c3419ece29b8fe9927900d47e6e9d08114fed43880",
+    "bytes": 6792,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib64/hw/consumerir.qcom.so",
+    "payload_sha256": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+    "purpose": "infrared"
+  },
+  {
+    "base_sha256": "19e280e1a9a496acf2bcda22a403f7cf2137e6c503c281b68ac239a591847ebb",
+    "bytes": 145880,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so",
+    "payload_sha256": "71124334caffb630934692e823fd45af09326f69c7cc1c506d63b398c8084511",
+    "purpose": "nfc"
+  },
+  {
+    "base_sha256": "186d5f610b9eb996242151b28f21c64d14b5452bd513fe57df019ae184a66577",
+    "bytes": 821936,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib64/hw/vendor.xiaomi.sensor.citsensorservice@2.0-impl.so",
+    "payload_sha256": "c963f64932a08145d16ff0b9a071f2faa4279a099a546dc8bb20e926d58d2b06",
+    "purpose": "sensors"
+  },
+  {
+    "base_sha256": "5aad0db4516644c55adcb3d1921f81a1978eab309be0d0b8d28fad43b2a5bc87",
+    "bytes": 497592,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib64/libadsprpc.so",
+    "payload_sha256": "8d1b6d94809e54f0592bab85350d0b9bd437a3560cb5df9173e4354791a99ddd",
+    "purpose": "fastrpc"
+  },
+  {
+    "base_sha256": "16e1c5b4d523cb2a53c5859f2a75f4efdb310b9028ac7b1f39de72db9a0bc738",
+    "bytes": 497592,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib64/libcdsprpc.so",
+    "payload_sha256": "b043faa34779c3c82264e3415a66b96db5ce55024d270ad80dc8bd55ac4107f7",
+    "purpose": "fastrpc"
+  },
+  {
+    "base_sha256": null,
+    "bytes": 4368,
+    "origin_status": "requires_compatible_build_or_author_input",
+    "path": "vendor/lib64/libmarble_touch_compat.so",
+    "payload_sha256": "98738b7805bc2829c8004e7baa29d9d9b005504cc2b33457d302443a96396d1a",
+    "purpose": "touch"
+  },
+  {
+    "base_sha256": null,
+    "bytes": 11456,
+    "origin_status": "requires_compatible_build_or_author_input",
+    "path": "vendor/lib64/libmb_blfix.so",
+    "payload_sha256": "418b94e82414929f5529059df278f018244b965ab8ee17655b8c01ae7ca3fd4f",
+    "purpose": "brightness"
+  },
+  {
+    "base_sha256": null,
+    "bytes": 85520,
+    "origin_status": "requires_compatible_build_or_author_input",
+    "path": "vendor/lib64/libmink_marble_66.so",
+    "payload_sha256": "c5b6624a779069dac5cc03e9b0de53b368e8bc585ffb9310f5fa6ee4476669f1",
+    "purpose": "nfc"
+  },
+  {
+    "base_sha256": null,
+    "bytes": 3360,
+    "origin_status": "requires_compatible_build_or_author_input",
+    "path": "vendor/lib64/libmrpc_heap.so",
+    "payload_sha256": "6fbecb6ffdf7c2ab247fa6bfee47ab99db18eadec0e9cdb56eb514a8facf79a5",
+    "purpose": "fastrpc"
+  },
+  {
+    "base_sha256": "58850fb4ddfd874803b3f430981c36ebc252dd1130245b923b36ea3272244e0d",
+    "bytes": 862976,
+    "origin_status": "historical_patched_binary",
+    "path": "vendor/lib64/libsdmcore.so",
+    "payload_sha256": "4d22ad51207b668088821c1ce1aa012d775b9a1cf8d98de6e8130aac2ba56b4b",
+    "purpose": "brightness"
+  },
+  {
+    "base_sha256": "39964fc1ebf22d4cd1c2231645df8db8e218726b6dd3f0e1819c19abd0779567",
+    "bytes": 497600,
+    "origin_status": "verify_exact_provider",
+    "path": "vendor/lib64/libsdsprpc.so",
+    "payload_sha256": "fcd0aa04f243faaa7231e78fa2176d220ad1896f5a60d3e526b30e9084a0efe5",
+    "purpose": "fastrpc"
+  },
+  {
+    "base_sha256": null,
+    "bytes": 85728,
+    "origin_status": "matched_pixelos_reference_archive",
+    "path": "vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so",
+    "payload_sha256": "b9c0fd3e797881de57dc76735834d2eda73f6ab4cc45e9bbeee6cbb8e34b605b",
+    "purpose": "fastrpc"
+  }
+]

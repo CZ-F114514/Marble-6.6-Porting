@@ -1,0 +1,11 @@
+--- a/msm/dsi/dsi_display_legacy_als.c
++++ b/msm/dsi/dsi_display_legacy_als.c
+@@ -241,7 +241,7 @@
+ 	rc = cdev_add(&als_cdev, als_devt, 1);
+ 	if (rc)
+ 		goto release_class;
+-	device = device_create(als_class, NULL, als_devt, NULL, "disp_feature");
++	device = device_create(als_class, NULL, als_devt, NULL, "light_events");
+ 	if (!IS_ERR(device))
+ 		return 0;
+ 

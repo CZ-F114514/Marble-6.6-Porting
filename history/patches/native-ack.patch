@@ -1,0 +1,24 @@
+--- a/smcinvoke/compat/smcinvoke.c
++++ b/smcinvoke/compat/smcinvoke.c
+@@ -2532,13 +2532,17 @@
+ 	int32_t local_obj = SMCINVOKE_USERSPACE_OBJ_NULL;
+ 	struct smcinvoke_file_data *filp_data = filp->private_data;
+ 
+-	if (_IOC_SIZE(cmd) != sizeof(int32_t))
++	s64 user_obj;
++
++	if (_IOC_SIZE(cmd) != sizeof(user_obj))
+ 		return -EINVAL;
+ 
+-	ret = copy_from_user(&local_obj, (void __user *)(uintptr_t)arg,
+-			sizeof(int32_t));
+-	if (ret)
++	if (copy_from_user(&user_obj, (void __user *)(uintptr_t)arg,
++			   sizeof(user_obj)))
+ 		return -EFAULT;
++	if ((s64)(s32)user_obj != user_obj)
++		return -EOVERFLOW;
++	local_obj = (s32)user_obj;
+ 
+ 	mutex_lock(&g_smcinvoke_lock);
+ 	if (UHANDLE_IS_CB_OBJ(local_obj))

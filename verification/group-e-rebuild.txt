@@ -1,0 +1,6 @@
+PASS smcinvoke-server-E.ko: same ELF after masking build ID, same CRCs, valid signature
+  tested  b54ea41c388c9d09d387c66d1406f0c580f65196390f561b233866190b2fa9db
+  rebuilt ec1b05a440031b1f99ea0cbdc2736b31766fcf15d53040ec207180fc26ee0618
+PASS qseecom-listener-E.ko: same ELF after masking build ID, same CRCs, valid signature
+  tested  77d2e20ea713dea57df8c0bb3206ee6809236d1b007f0ed639b1db29fa0b5c70
+  rebuilt 9c86a789e33247dad957141b85857a1a3e5e4c07417318100c244c04e291df4c

@@ -1,0 +1,33 @@
+--- a/qseecom/qseecom.c
++++ b/qseecom/qseecom.c
+@@ -2616,6 +2616,9 @@
+ 					status = QSEOS_RESULT_FAILURE;
+ 					goto err_resp;
+ 				}
++				if (lstnr == 10)
++					pr_info_ratelimited("QSEE10 phase=queue app=%u resp_type=%u cache_wrapper_rc=%d\n",
++							    data->client.app_id, resp->resp_type, ret);
+ 				wake_up_interruptible(&ptr_svc->rcv_req_wq);
+ 				break;
+ 			}
+@@ -2729,11 +2732,20 @@
+ 		if (ptr_svc) {
+ 			ret = qseecom_dmabuf_cache_operations(ptr_svc->dmabuf,
+ 						QSEECOM_CACHE_CLEAN);
++			if (lstnr == 10)
++				pr_info_ratelimited("QSEE10 phase=reply-cache app=%u status=%d cache_wrapper_rc=%d\n",
++						    data->client.app_id, status, ret);
+ 			if (ret)
+ 				goto exit;
+ 
+ 			ret = qseecom_scm_call(SCM_SVC_TZSCHEDULER, 1,
+ 					cmd_buf, cmd_len, resp, sizeof(*resp));
++			if (lstnr == 10)
++				pr_info_ratelimited("QSEE10 phase=reply-scm app=%u ret=%d state=%u resp_type=%u listener=%u\n",
++						    data->client.app_id, ret,
++						    ret ? 0 : resp->result,
++						    ret ? 0 : resp->resp_type,
++						    ret ? 0 : resp->data);
+ 			ptr_svc->listener_in_use = false;
+ 			__qseecom_clean_listener_sglistinfo(ptr_svc);
+ 			wake_up_interruptible(&ptr_svc->listener_block_app_wq);
