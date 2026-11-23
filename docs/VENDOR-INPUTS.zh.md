@@ -14,8 +14,9 @@
 | --- | --- |
 | 从合法配套 ROM／供方取得对应的 HAL 或 RPC 库，并按历史载荷 SHA 核对确切文件；表中同名出厂文件可能仅匹配基线哈希。 | TouchFeature 服务、双位数架构的 CIT 传感器实现、红外 HAL、QTEE connector、`libadsprpc.so`、`libcdsprpc.so`、`libsdsprpc.so`、`android.hardware.common-V2-ndk.so` |
 | 以许可允许的来源取得。历史载荷与 PixelOS 来源归档字节一致。 | `vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so` |
-| 从作者取得有权使用的对应构建，或用有来源的可用源码重建并验收。单纯从出厂 OS3 提取无法得到这些改版兼容文件。 | `libmarble_touch_compat.so`、`libmb_blfix.so`、`libmink_marble_66.so`、`libmrpc_heap.so` |
-| 历史版为与独立 ALS 接口配套的替换版。若只有出厂版，需具备相同接口的获授权用户态组件，再验证自动亮度。 | `libsdmcore.so` |
+| 三个兼容层可以从本仓库的 [MIT 源码](USERSPACE-COMPAT.zh.md)构建。背光与 FastRPC 链接所需的 ROM 库自行准备。 | `libmarble_touch_compat.so`、`libmb_blfix.so`、`libmrpc_heap.so` |
+| 早期卡包配对来自 PixelOS 附带的 Mink 库；历史 r31 的配套 QTEE connector 仍引用这份库。Group E 的 Widevine 修复沿用原厂 Mink。 | `libmink_marble_66.so` |
+| 以原厂显示库为基线，实现 [兼容层加载、生命周期和背光回退行为](USERSPACE-COMPAT.zh.md#原厂显示库需要达到的行为)，再复测手动亮度与自动亮度。 | `libsdmcore.so` |
 | 从目标 ROM 的原配置出发重建，保持本机已有条目和正确标签。 | `vendor_modprobe.sh`、`vendor_file_contexts`、`ueventd.rc`。Group E 需由 `modules.dep` 声明先加载 `qseecom_dlkm`；光线用 `/dev/mi_display/light_events`，RPC 与红外各自保留设备节点、服务权限和标签。 |
 
-历史兼容库的完整对应源码与逐个供方版本仍有缺口，对应行已标识。配套文件缺失时，可独立复现 Group E、seccomp、UFS/ICE、CWB 等已留源码的修复。触控、自动亮度、卡包和相机的全套结果要待找到兼容用户态输入后重新验收。上述流程只做正常解包、文件提取及哈希校验。
+三个自有兼容层的源码和构建入口已收录。历史改版厂商文件和配套供方版本仍有缺口，对应行已标识。配套文件缺失时，可独立复现 Group E、seccomp、UFS/ICE、CWB 等已留源码的修复。触控、自动亮度、卡包和相机的全套结果要待找到兼容用户态输入后重新验收。上述流程只做正常解包、文件提取及哈希校验。

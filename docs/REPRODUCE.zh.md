@@ -63,7 +63,7 @@ modinfo -F depends "$SSG/smcinvoke_dlkm.ko"
 - Group E 模块必须一起编译或让消费者以提供者的符号表参与 MODPOST。参考导出 CRC 是 `0x3eb297e8`。对每种内核分别核对模块签名、vermagic、105/109 个导入 CRC 和对应提供者。模块 strip 在签名前执行，通过内核 `scripts/sign-file` 按自身配置签名。重新生成完整 `modules.dep`，QSEECom 在 SMCInvoke 前可用。 [历史签名和依赖记录](../verification/r31-module-verification.json)
 - 其余 Android 驱动按[历史 28 组构建次序](../config/platform-build-plan.json)及[模块放置](../config/module-layout-reference.json)重建。将命令内的 `<KERNEL_SRC>` 等占位替换为本机目录，`KBUILD_EXTRA_SYMBOLS` 由本次上游依赖编译生成。`platform-waipio.patch` 已含早期 Synx Kbuild 选择，单独的 Synx patch 用于审阅。相机加 `CONFIG_MSM_GLOBAL_SYNX=y`、`-DCONFIG_MSM_GLOBAL_SYNX=1`，包含 Synx v1 的 `msm/synx`、`include`、`include/uapi`、`include/uapi/synx`。音频单独以 `TARGET_PRODUCT=marble`、`MODNAME=audio_dlkm` 构建，核对 `CONFIG_TARGET_PRODUCT_MARBLE` 和双方放大器。 [平台源码差异](../verification/platform-source-diff.json)
 - Android 显示采用 `patches/drivers/als/` 的 C/头文件及 hook，编译 `MARBLE_LEGACY_ALS=y`，设备节点为 `light_events`。Sixzone/CWB 在对应 `qcom/opensource/display-drivers` 上分别核对上下文。软依赖补丁前半从顶层应用到 `modules/`，末段依赖历史独立 pinctrl-waipio 构建输入。切勿将不匹配的 pinctrl 模块作为通用替代。
-- DTB/DTBO 必须对应目标 ROM、模块及板级配置。锁定的设备树提交用于溯源，历史配套 DTB/DTBO 的哈希在 [reference-build.json](../config/reference-build.json)。还需 [准备本地 vendor 文件](VENDOR-INPUTS.zh.md)。其中未取得可用源码或精确供应版本的改版用户态组件，是完整复现的外部依赖。
+- DTB/DTBO 必须对应目标 ROM、模块及板级配置。锁定的设备树提交用于溯源，历史配套 DTB/DTBO 的哈希在 [reference-build.json](../config/reference-build.json)。还需 [准备本地 vendor 文件](VENDOR-INPUTS.zh.md)。触控、背光与 FastRPC 的自有用户态兼容层见[构建方法](USERSPACE-COMPAT.zh.md)。其中未取得可用源码或精确供应版本的改版用户态组件，是完整复现的外部依赖。
 
 ## 3. 离线组合和实机验收顺序
 

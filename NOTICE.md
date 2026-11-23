@@ -4,6 +4,10 @@
 
 本仓库由 **ZeroArch** 授权发布的原创说明与验证资料采用 **Creative Commons Attribution 4.0 International（CC BY 4.0）**。适用范围为 `README.md`、`NOTICE.md`、`docs/` 中的原创说明，`verification/` 中整理的测试记录与摘要，以及 `config/` 中的原创清单编排。复用时请署名 ZeroArch、附上许可链接并注明修改。[官方许可原文](LICENSES/CC-BY-4.0.txt) · [Creative Commons](https://creativecommons.org/licenses/by/4.0/)
 
+## 用户态兼容层
+
+`userspace/` 下的三个兼容层、符号导出表及构建脚本采用 [MIT 许可](LICENSES/MIT.txt)。请以该目录文件的 SPDX 标识为准。链接用的厂商组件由使用者提供，其许可按各自条款处理。
+
 ## 内核与驱动
 
 - `patches/kernel/` 及 Linux 衍生补丁按目标文件的上游许可分发，包括适用的 Linux 系统调用例外。[Linux COPYING](LICENSES/Linux-COPYING.txt) · [GPL v2 原文](LICENSES/GPL-2.0.txt) · [Linux 系统调用例外](LICENSES/Linux-syscall-note.txt)
