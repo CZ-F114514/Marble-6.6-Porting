@@ -65,6 +65,20 @@ modinfo -F depends "$SSG/smcinvoke_dlkm.ko"
 - Android 显示采用 `patches/drivers/als/` 的 C/头文件及 hook，编译 `MARBLE_LEGACY_ALS=y`，设备节点为 `light_events`。Sixzone/CWB 在对应 `qcom/opensource/display-drivers` 上分别核对上下文。软依赖补丁前半从顶层应用到 `modules/`，末段依赖历史独立 pinctrl-waipio 构建输入。切勿将不匹配的 pinctrl 模块作为通用替代。
 - DTB/DTBO 必须对应目标 ROM、模块及板级配置。锁定的设备树提交用于溯源，历史配套 DTB/DTBO 的哈希在 [reference-build.json](../config/reference-build.json)。还需 [准备本地 vendor 文件](VENDOR-INPUTS.zh.md)。触控、背光与 FastRPC 的自有用户态兼容层见[构建方法](USERSPACE-COMPAT.zh.md)。其中未取得可用源码或精确供应版本的改版用户态组件，是完整复现的外部依赖。
 
+## Marble M16T 面板物理 DPI
+
+OriginOS 7 Stage 89 沿用的 Qualcomm SDM 以 0.1 mm 为单位读取 `36_0d_0b` 面板的物理宽高。6.6 配套设备树的 `70 × 154` 使 SDM 报告 `3918.86 × 3958.44` DPI。把 Marble 板级节点改为原厂值 `695 × 1545` 后，Stage 89 实机的 DisplayManager 回到 `394.705 × 394.563` DPI。
+
+如果目标 ROM 使用同样的 SDM 尺寸约定，在 [锁定的设备树源码树](../config/upstream-lock.json)应用 [板级补丁](../patches/device-trees/marble-m16t-stock-sdm-physical-size.patch)。裸 GKI 和 Nova 各使用与目标底包配对的修正版 DTBO。使用标准毫米语义的 HAL 保留原设备树值。其他面板按实测核对尺寸。
+
+~~~sh
+PATCH="$AUDIT/patches/device-trees/marble-m16t-stock-sdm-physical-size.patch"
+git -C "$DEVICE_TREES" apply --check "$PATCH"
+git -C "$DEVICE_TREES" apply "$PATCH"
+~~~
+
+重建 DTBO 后，按目标 ROM 的设备树表核对实际选中的条目和面板节点。Stage 89 的实测索引为 2，其他 ROM 的索引可能不同。用 `fdtget -t u` 确认两个属性分别为 `695` 和 `1545`，再重签 DTBO 并更新同一套 `vbmeta` 中的 DTBO 描述符。两版均核对完整 AVB 链、分区容量和回读哈希。启动后用 `adb shell dumpsys display` 核对实际 DPI，并重测图片查看器的缩放。
+
 ## 3. 离线组合和实机验收顺序
 
 1. 从目标 ROM 只读导出 `vendor`、`vendor_boot`、`vendor_dlkm` 及启动和 AVB 链输入。对照 [历史布局](../config/module-layout-reference.json)选同 ABI 的模块集，保留 ROM 的目录、文件元数据与加载规则，避免混合 5.10/6.6 模块。按 [vendor 清单](../config/vendor-binary-inputs.json)查本地配套文件。

@@ -13,6 +13,7 @@
 - `patches/kernel/` 及 Linux 衍生补丁按目标文件的上游许可分发，包括适用的 Linux 系统调用例外。[Linux COPYING](LICENSES/Linux-COPYING.txt) · [GPL v2 原文](LICENSES/GPL-2.0.txt) · [Linux 系统调用例外](LICENSES/Linux-syscall-note.txt)
 - `patches/drivers/` 与 `history/patches/` 中的内核驱动改动以锁定版本的目标文件为准。新 ALS 实现与 Sixzone 头文件标明 `GPL-2.0-only`。WLAN `ath_procfs.c` 适用原文件的宽松许可，原声明单独保留。Group E 保留作者、提交标识与 `Signed-off-by`。Waipio 触控补丁保留原版权和 SPDX 头，其触控配置值与历史版一致。[WLAN 许可与版权](LICENSES/ath_procfs-notice.txt) · [模块上游声明](LICENSES/upstream-notices/) · [Group E](patches/drivers/0001-0002-group-e.mbox)
 - `patches/nova/` 的目标属于锁定版本的 Nova `kernel/`，按其 `GPL-2.0-only` 许可。`config/kernels/` 下的内核构建配置随所对应的 Linux／Nova 源码许可使用。[Nova 锁定版本许可](https://github.com/SukiSU-Nova/SukiSU-Nova/blob/1439545f12bffe0263690ba862139b70ee5f20cf/docs/README.md#license)
+- `patches/device-trees/` 按目标设备树上游文件的许可分发。补丁保留原文件和上游声明，来源见 [设备树版本锁定](config/upstream-lock.json)。
 - 使用 [上游锁定清单](config/upstream-lock.json) 找到对应源码和逐文件声明。上游版权、许可文本和第三方材料按各自条款使用。
 
 厂商载荷由使用者从自己有权使用的 ROM 或供方取得。文件路径和 SHA-256 用于确认来源与身份。项目发行范围见[本地二进制输入](docs/VENDOR-INPUTS.zh.md)。
